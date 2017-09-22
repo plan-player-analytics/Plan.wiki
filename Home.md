@@ -13,10 +13,14 @@ Here you can find the documentation, examples and tutorials about the usage of P
   - [[Project Setup]]
 
 ## Tutorials
-- [[Bukkit Configuration]]
+### Configuration
+- [[Bukkit Set-Up]]
 - [[Bungee Set-Up]]
+- [[Bukkit Configuration]]
+- [[Bungee Configuration]]
 - [[SSL Certificate (HTTPS) Set-Up]]
 - [[Commands & Permissions]]
+### Customization
 - [[Localization]]
 - [[Themes]]
 - [[Html Customization]]
