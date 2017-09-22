@@ -16,7 +16,7 @@ Page Version: **4.0.0**
 ## Server
 Setting | Default | Affects | Description
 -- | -- | -- | --
-IP | 0.0.0.0 | Bungee | Since Bungee does not provide a get IP method IP of the server running Bungee has to be manually set. Set this to an address or IP that connects to the Bungee server machine. **If this setting is not changed from default the plugin will not function**
+IP | 0.0.0.0 | Bungee | Since Bungee does not provide a get IP method, IP of the server running Bungee has to be manually set. Set this to an address or IP that connects to the Bungee server machine. **If this setting is not changed from default the plugin will not function**
 
 ## Bukkit Server Specific Settings (Servers)
 
