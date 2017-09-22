@@ -1,0 +1,26 @@
+![Plan Header](https://puu.sh/vQyow.jpg)
+# Bukkit Set-Up
+
+This is the Set-Up tutorial for Standalone Bukkit servers. If you're installing the plugin on a Bungee network refer to [[Bungee Set-Up]]
+
+## Setting up Plan on a Bukkit based server
+
+1. Place the .jar to the plugins folder and restart the server
+2. After the Config file is created please make sure to change the WebServer.Port to desired Port
+3. Open the port in your firewall (If you're using one), so that the webserver can be accessed using the server IP.
+4. After setting the port, reload the plugin.
+5. (Optional) To protect the website with a Login-prompt [[Set up SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
+
+## Possible additional set up
+
+### Empty IP in server.properties
+If IP in your server.properties is empty, you should change AlternativeIP to an address or IP that points to the server. After setting this set ShowAlternativeIP to true.
+
+### MySQL
+Create a new database in your MySQL with ´CREATE DATABASE _dbname_´ and change the settings in the Plan config.
+
+*If MySQL connection fails on plugin startup the plugin is disabled*
+
+### For further configuration refer to:
+- [[Bukkit Configuration]]
+- [[Commands & Permissions​]]
