@@ -1,0 +1,82 @@
+![Plan Header](https://puu.sh/vQyow.jpg)
+# Bukkit Configuration
+
+This page is about the **Bukkit** *config.yml* file and the various settings it provides.  
+For Bungee see [[Bungee Configuration]]
+
+Settings are provided with the Settings Enum class that reads the config.  
+- [Settings class](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/Settings.java)
+
+Page version: **4.0.0**
+
+# Settings
+
+## Server
+
+Setting | Default | Description
+-- | -- | --
+ServerName | 'Plan' | Name of the server, placed on the Analysis page and used to access the analysis page on Bungee WebServer
+
+## Plugin
+
+Setting | Default | Description
+-- | -- | --
+Debug | false | Logger debug mode, takes options 'true'/'both','false','console','file'.
+Locale | default | 2 letter Locale code, selects the locale used (Found inside the jar)
+WriteNewLocaleFileOnEnable | false |  Writes a new locale.txt file to plugin folder on plugin enable and sets this back to `false`.
+Bungee-Override.StandaloneMode | false | Overrides Bungee usage when connected to a Bungee network, same as running Plan on a single Bukkit server, but with Plan installed on Bungee.
+Bungee-Override.CopyBungeeConfig | true | Copies the changes made to bungee config to this one. Set to true if you want to set each server's settings individually
+
+## WebServer
+Setting | Default | Description
+-- | -- | --
+Port | 8804 | Port of the Webserver
+InternalIP | 0.0.0.0 | Internal InetAddress to start the WebServer on. 
+ExternalWebServerLinkProtocol | http | Changes the protocol in links given by the commands. SHOULD NOT BE CHANGED IF NOT USING EXTERNAL WEBSERVER.
+Security.DisplayIPsAndUUIDs | true | Toggles visibility of UUIDs and IPs on player Inspect page.
+Security.Certificate |  | [[View the tutorial on setting up a SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
+
+## Database
+Setting | Default | Description
+-- | -- | --
+Type | SQLite | 'MySQL' or 'SQLite'
+MySQL.Host | localhost | 
+MySQL.Port | 3306 | 
+MySQL.User | root | User for editing the database
+MySQL.Password | minecraft | Password of MySQL.User
+MySQL.Database | Plan | Name of the Database to use
+
+## Commands
+Setting | Default | Description
+-- | -- | --
+AlternativeIP.Enabled | false | Enables the use AlternativeIP in the URL to the WebServer
+AlternativeIP.Link | `your.ip.here:%port%` | Address to use as link in inspect and analyze commands if setting above is enabled. %port% will be replaced with the Port automatically. If you have port-forwarded an alternate address to the webserver port, %port% is not required.
+Colors | '&2', '&7', '&f' | Color codes to use for command messages
+
+## Analysis
+Setting | Default | Description
+-- | -- | --
+AutoRefreshPeriod | 60 | Refreshes Analysis results periodically (minutes)
+Export.Enabled | false | See [[External WebServer Use]] for more information
+
+## Data
+Setting | Default | Description
+-- | -- | --
+Commands.LogUnknownCommands | false | Log commands that are not registered, e.g. /bremobmreb
+Commands.CombineCommandAliases | true | Combines command aliases to the main command, e.g. /i to /give
+
+## Customization
+Setting | Default | Description
+-- | -- | --
+Formatting.DecimalPoints | '#.##' | How many decimal points should be displayed
+Formatting.TimeAmount |   | Time amounts are formatted by replacing the placeholders of these settings. If a %zero% is added to Hours, Minutes or Seconds, a zero will be added to single digit numbers, e.g. %zero%%seconds% -> 04. This allows time display of 04:43:23 for example.
+
+## Theme
+
+See [[Themes]] for more details about these settings
+
+## Plugins
+
+If you have third party plugins installed, their analysis settings will be displayed here.  
+For example if Vault is taking too long it can be disabled, or parts of it's analysis can be disabled.  
+`/plan status timings` can help figuring out what is taking all the time. (After analysis has finished)
