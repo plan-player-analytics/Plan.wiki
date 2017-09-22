@@ -33,7 +33,6 @@ Setting | Default | Description
 Port | 8804 | Port of the Webserver
 InternalIP | 0.0.0.0 | Internal InetAddress to start the WebServer on. 
 ExternalWebServerLinkProtocol | http | Changes the protocol in links given by the commands. SHOULD NOT BE CHANGED IF NOT USING EXTERNAL WEBSERVER.
-Security.DisplayIPsAndUUIDs | true | Toggles visibility of UUIDs and IPs on player Inspect page.
 Security.Certificate |  | [[View the tutorial on setting up a SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
 
 ## Database
