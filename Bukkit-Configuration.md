@@ -50,7 +50,7 @@ Setting | Default | Description
 -- | -- | --
 AlternativeIP.Enabled | false | Enables the use AlternativeIP in the URL to the WebServer
 AlternativeIP.Link | `your.ip.here:%port%` | Address to use as link in inspect and analyze commands if setting above is enabled. %port% will be replaced with the Port automatically. If you have port-forwarded an alternate address to the webserver port, %port% is not required.
-Colors | '&2', '&7', '&f' | Color codes to use for command messages
+Colors | `&2`, `&7`, `&f` | Color codes to use for command messages
 
 ## Analysis
 Setting | Default | Description
