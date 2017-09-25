@@ -51,6 +51,7 @@ Security.Certificate |  | Bungee | [[View the tutorial on setting up a SSL Certi
 
 ## Database
 Setting | Default | Affects | Description
+-- | -- | -- | --
 Host | localhost | Both | MySQL host address
 Port | 3306 | Both | MySQL host port
 User | root | Both |  User for editing the database
