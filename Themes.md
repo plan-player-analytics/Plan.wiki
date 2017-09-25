@@ -63,7 +63,7 @@ Graphs:
     Entities: Default
 ```
 
-[And voilá](http://puu.sh/xIGLR/11493d6446.png)
+![And voilá](http://puu.sh/xIGLR/11493d6446.png)
 
 This applies to all settings that accept 'Base' as an option.
 
