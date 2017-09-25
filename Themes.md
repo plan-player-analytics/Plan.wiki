@@ -80,10 +80,12 @@ This means that any setting can be set as any color.
 ## Background images
 
 Some color settings accept image URLs as input.  
-Please note that when using Background images, elements such as the Plan Icon use the `Theme.Base` color  
+Please note that when using Background images, elements such as the Plan Icon and links use the `Theme.Base` color  
 `Colors.Main: https://www.filterforge.com/filters/11635-v7.jpg` with `Theme.Base: Blaze`
 
 ![img](http://puu.sh/xIFyP/04f07a2602.png)
+
+Following settings can use a background image: Main, Main-Dark, Secondary, Secondary-Dark, Tertiary, Background, Table-Light, Table-Dark
 
 ## Changing the Font
 
