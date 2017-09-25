@@ -17,7 +17,7 @@
 
 Config.Setting | Description
 ------------------- | ---------------
-Certificate.KeyStorePath | The absolute path to the certificate file, you can directly use “KEYSTORE.FILE” if the certificate is placed in the Plan folder, if it’s elsewhere, use the direct path to it.
+Certificate.KeyStorePath | Java keystore filename in /plugins/Plan/ folder or the absolute path to the file if the certificate is placed elsewhere.
 Certificate.KeyPass | The password of the certificate
 Certificate.StorePass | The password of the keystore
 Certificate.Alias | The alias of the keystore
