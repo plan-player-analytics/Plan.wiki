@@ -32,7 +32,9 @@ If the Bukkit server is not local, open the firewall for the port.
 ## Join the Bukkit servers
 
 After installing the plugin on all the servers you want to include, join the servers.
-This will send a config update message through the plugin channel to Plan on Bungee, which will return the WebServer address. Plan on Bukkit will restart twice to change the config settings to match Bungee settings. 
+
+This will send a config update message through the plugin channel to Plan on Bungee, which will return the WebServer address.  
+Plan on Bukkit will restart twice to change the config settings to match Bungee settings.  
 Now Plan should be installed & you can start customizing.
 
 ### For further configuration refer to:
