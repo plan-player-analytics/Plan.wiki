@@ -42,4 +42,4 @@ Now Plan should be installed & you can start customizing.
 ### For further configuration refer to:
 - [[Bungee Configuration]]
 - [[Bukkit Configuration]]
-- [[Commands & Permissions​]]
+- [[Commands & Permissions]]
