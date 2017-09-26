@@ -37,6 +37,8 @@ This will send a config update message through the plugin channel to Plan on Bun
 Plan on Bukkit will restart twice to change the config settings to match Bungee settings.  
 Now Plan should be installed & you can start customizing.
 
+*Please note: you can also set the address manually in the serverInfo.yml and restart the Bukkit plugin.*
+
 ### For further configuration refer to:
 - [[Bungee Configuration]]
 - [[Bukkit Configuration]]
