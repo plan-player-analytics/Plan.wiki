@@ -31,7 +31,7 @@ If the Bukkit server is not local, open the firewall for the port.
 
 ## Set-Up Bukkit-Bungee Connection
 
-On each Bukkit server, use **/plan m setup <BungeeAddress>** command.  
+On each Bukkit server, use `/plan m setup <BungeeAddress>` command.  
 You can find BungeeAddress in the start-up log of the Plan on Bungee.  
 
 This will attempt to connect to the Bungee server, if successful the Bungee server will send it's ping, as well as config settings.
