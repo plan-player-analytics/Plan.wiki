@@ -36,6 +36,9 @@ You can find BungeeAddress in the start-up log of the Plan on Bungee.
 
 This will attempt to connect to the Bungee server, if successful the Bungee server will send it's ping, as well as config settings.
 
+**Please note:** This part was coded while very tired. In case of a set-up malfunction contact discord for support:
+[Discord Support](https://discord.gg/ZejAmkU)
+
 ### For further configuration refer to:
 - [[Bungee Configuration]]
 - [[Bukkit Configuration]]
