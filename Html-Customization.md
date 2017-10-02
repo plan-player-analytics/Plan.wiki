@@ -3,6 +3,8 @@
 The html web pages of the plugin can be completely customized.
 The way you do this is by copying and editing the files from the .jar into the /plugins/Plan folder.
 
+This means that you can add a links to important pages related to your server, change layout to some extent and more customization than bare config settings allow.
+
 ### Currently supported files:
 
 **Html:**
