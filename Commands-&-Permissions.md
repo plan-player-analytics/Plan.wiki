@@ -5,7 +5,7 @@
 - [Permissions Enum](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/Permissions.java)
 
 This page is an in depth documentation of all permissions & commands.  
-Page version: **4.0.0**
+Page version: **4.0.2**
 
 # Commands
 
@@ -14,10 +14,10 @@ Command | Permission | Default | Description
 /plan | plan.? | true | Base command, Shows help. Alias for /plan inspect [player] when used like /plan [player]
 /plan inspect | plan.inspect | true | Gives the link to player page of the player who issued the command.
 /plan inspect [player] | plan.inspect.other | OP | Gives link to player page of the given playername, CaSe-SenSiTiVe.
-/plan qinspect | plan.qinspect | OP | Displays information about the issuing player in the chatbox.
+/plan qinspect **(Disabled)** | plan.qinspect | OP | Displays information about the issuing player in the chatbox.
 /plan qinspect [player] | plan.qinspect.other | OP | Displays information about the player in the chatbox, CaSe-SenSiTiVe.
 /plan analyze | plan.analyze | OP | Gives a link to the Analysis page of the server.
-/plan qanalyze | plan.qanalyze | OP | Displays analysis information in the chatbox.
+/plan qanalyze **(Disabled)** | plan.qanalyze | OP | Displays analysis information in the chatbox.
 /plan search [argument] | plan.search | OP | Searches for matching playernames & gives the link to matching player's pages.
 /plan reload | plan.reload | OP | Reloads the plugin. (All active play-sessions will be ended & started.)
 /plan info | plan.info | OP | View version, update availability & active database
