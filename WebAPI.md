@@ -26,13 +26,13 @@ Variable | Value
 Method | POST
 Content-Type | application/x-www-form-urlencoded
 charset | ISO-8859-1
-content | See Parameters
+content | See **Parameters**
 Content-Length | actual length (characters)
 
 ### Parameters
 
 Parameters of the request go in the content of the POST Request.  
-Parameters should be defined with `parameterName=value` and separated with characters `;&' (For example `sender=someUUID;&uuid=anotherUUID`)
+Parameters should be defined with `parameterName=value` and separated with characters `;&` (For example `sender=someUUID;&uuid=anotherUUID`)
 
 ### Required Parameters
 
