@@ -24,6 +24,8 @@ Create a new database in your MySQL with `CREATE DATABASE _dbname_`
 
 ## Install Plan on the Bukkit servers
 
+**NOTE: Do not copy-paste ServerInfoFile.yml**: This file stores ServerUUID which differentiates servers from each other. Same ServerUUID will lead to Bungee sending same config settings to two servers!
+
 1. Place the .jar to the plugins folder and restart the bukkit server.
 2. Change the WebServer.Port to a free port for the API WebServer (You can change this again easier after the installation)  
 If the Bukkit server is not local, open the firewall for the port. 
