@@ -15,7 +15,7 @@
 - [[Bukkit Configuration]]
 - [[Bungee Configuration]]
 - [[SSL Certificate (HTTPS) Set-Up]]
-- [[Commands & Permissions]]
+- [Commands & Permissions](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Commands-%26-Permissions)
 ### Customization
 - [[Localization]]
 - [[Themes]]
