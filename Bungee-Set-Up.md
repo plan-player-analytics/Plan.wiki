@@ -44,4 +44,4 @@ This will attempt to connect to the Bungee server, if successful the Bungee serv
 ### For further configuration refer to:
 - [[Bungee Configuration]]
 - [[Bukkit Configuration]]
-- [[Commands & Permissions]]
+- [Commands & Permissions](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Commands-%26-Permissions)
