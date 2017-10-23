@@ -26,6 +26,10 @@ Command | Permission | Default | Description
 /plan webuser | plan.webmanage | OP | Manage web users.
 none | plan.ignore.commanduse | false | Commands issued by players with this permission will be ignored.
   
+## Bungee
+
+Currently Bungee has only one command **/planbungee** that reloads the plugin.
+
 ## Permission Groups:
 
 **plan.basic**
