@@ -3,6 +3,8 @@
 
 Theme system is a new addition in version 4.0.0. It brings a lot more flexibility for colors, backgrounds and font used on the web pages.
 
+If you want to change how the web pages look **completely** check out [[Html Customization]]
+
 ## Themes
 
 Here is a list of Themes currently available in version 4.0.0. (Click the link to view an image.)
