@@ -26,4 +26,4 @@ Create a new database in your MySQL with `CREATE DATABASE _dbname_` and change t
 
 ### For further configuration refer to:
 - [[Bukkit Configuration]]
-- [[Commands & Permissions]]
+- [Commands & Permissions](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Commands-%26-Permissions)
