@@ -73,7 +73,7 @@ Additional Parameters | webAddress | Bungee WebServer Address sent by Bungee on 
 Call | `<address>/api/configurationwebapi` | 
 Required Parameters | sender | UUID of the sending server
 Additional Parameters | accessKey | AccessKey generated on RequestSetupWebAPI-request, bypasses sender check if correct on Bukkit.  
-Additional Parameters | Config.Setting.Path (Can contain many) | Path of a setting in the config file and the value to change the setting to.
+Additional Parameters | Config.Setting.Path | Path of a setting in the config file and the value to change the setting to. (Can contain many per request)
 
 **Bungee Action**
 - Bad Request, not callable on Bungee.
