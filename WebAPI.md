@@ -38,4 +38,50 @@ Parameters should be defined with `parameterName=value` and separated with chara
 
 Every WebAPI requires at least a sender (ServerUUID) as a parameter. ServerUUID should be one in the Plan database, otherwise the request will be forbidden.
 
+### Responses
+Response | Cause
+-- | --
+200 OK | Call was successful
+400 Bad Request | API method doesn't exist, Required Variable is missing or method can not be called on this server, response body specifies reason.
+403 Forbidden | Request was denied due to invalid Sender (Not in DB) or invalid accessKey on some methods.
+404 Not Found | Used as 'false' response
+
 ## API Methods
+
+... | **PingWebAPI** | Description
+--- | --- | ---
+Call | `<address>/api/pingwebapi` | 
+Required Parameters | sender | UUID of the server sending the request.
+Additional Parameters | accessKey | AccessKey generated on RequestSetupWebAPI-request, bypasses sender check if correct on Bukkit.
+Additional Parameters | webAddress | Bungee WebServer Address sent by Bungee on connection attempt
+
+**Bungee Action**:  
+- Call method BungeeServerInfoManager#serverConnected(UUID)
+  - If Server has connected on this server instance, re-send config settings
+  - Else: If server info can be found from DB, attempt connection to Bukkit server via PingWebAPI without AccessKey.
+
+**Bukkit Action**  
+- If WebServer is not running in WebAPI mode
+  - Save new Bungee WebAddress if present
+  - Call BukkitInformationManager#updateConnection
+    - If Bungee Standalone Mode is enabled, return.
+    - Fetch Bungee WebAddress from File
+    - If Address was found, attempt connection to Bungee via PingWebAPI
+
+... | **ConfigurationWebAPI** | Description
+--- | --- | ---
+Call | `<address>/api/configurationwebapi` | 
+Required Parameters | sender | UUID of the sending server
+Additional Parameters | accessKey | AccessKey generated on RequestSetupWebAPI-request, bypasses sender check if correct on Bukkit.  
+Additional Parameters | Config.Setting.Path (Can contain many) | Path of a setting in the config file and the value to change the setting to.
+
+**Bungee Action**
+- Bad Request, not callable on Bungee.
+
+**Bukkit Action**
+- Check Bungee override settings, if config is overridden, return Success.
+- Change differing settings to new settings and restart Plan.
+- Return Success.
+
+
+**Under Construction**
