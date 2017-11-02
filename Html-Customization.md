@@ -70,6 +70,7 @@ Page used for /player/PlayerName pages
 
 ${placeholder} | Description | Example
 -- | -- | --
+refresh (unused) | Date & time page was rendered | May 30, 15:02
 playerName | Name of the Player | Rsl1122
 worldPieColors | List of World Pie colors defined in the config | "#0099C6", "#66AA00", ..., "#329262"
 gmPieColors | List of GM Drilldown colors defined in the config | "#438c99", "#639A67", "#D8EBB5", "#D9BF77"
