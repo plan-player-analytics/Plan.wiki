@@ -22,6 +22,8 @@ You can also create another CNAME entry that points directly to the Plan WebServ
 ### MySQL
 Create a new database in your MySQL with `CREATE DATABASE _dbname_` and change the settings in the Plan config.
 
+If you're using phpMyAdmin: [Creating a new Database on phpMyAdmin](http://webvaultwiki.com.au/Default.aspx?Page=Create-Mysql-Database-User-Phpmyadmin&NS=&AspxAutoDetectCookieSupport=1)
+
 *If MySQL connection fails on plugin startup the plugin is disabled*
 
 ### For further configuration refer to:
