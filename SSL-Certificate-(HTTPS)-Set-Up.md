@@ -1,6 +1,9 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # SSL Certificate (HTTPS) Set-Up
 
+This tutorial attempts to guide you through setting up HTTPS on Plan.  
+Main benefit of HTTPS is secure transmission of data, as well as user authentication when viewing the web pages.
+
 ### Contents
 - Configuration
 - Obtaining a Java Keystore file
