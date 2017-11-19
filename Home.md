@@ -11,6 +11,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
   - [[API v3.6.4|APIv3]]
 - [[Database Schema]]
 - [[WebAPI]]
+  - [[Plugin Enable Flowchart]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
 
