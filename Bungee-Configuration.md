@@ -9,7 +9,7 @@ Settings are provided with the Settings Enum class that reads the config.
 
 Most of the Bungee settings affect the state of Plan on Bukkit servers connected to it. If you want to set these settings individually for Bukkit servers set `Bungee-Override.CopyBungeeSettings` to `false` on the Bukkit server.
 
-Page Version: **4.0.0**
+Page Version: **4.1.1**
 
 # Settings
 
