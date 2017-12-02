@@ -11,7 +11,9 @@ If you want to change how the web pages look **completely** check out [[Html Cus
 
 Here is a list of Themes currently available in version 4.1.1. (Click the link to view an image.)
 
-- [Default](https://puu.sh/yxWTt/1965c90d0b.jpg)
+Default:
+![Default](https://puu.sh/yxWTt/1965c90d0b.jpg)
+
 - [Soft](https://puu.sh/yy1lv/5e3e4795f4.jpg)
 - [Mute](https://puu.sh/yxWU3/33364a6d84.jpg)
 - [Pastel](https://puu.sh/yxWUf/fa111f273b.jpg)
