@@ -7,6 +7,8 @@ In the new system colors are changed in theme.yml.
 
 If you want to change how the web pages look **completely** check out [[Html Customization]]
 
+Page version: **4.1.1**
+
 ## Themes
 
 Here is a list of Themes currently available in version 4.1.1. (Click the link to view an image.)
