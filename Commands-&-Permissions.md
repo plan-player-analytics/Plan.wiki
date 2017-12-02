@@ -14,7 +14,7 @@ Command | Permission | Default | Description
 /plan | plan.? | true | Base command, Shows help. Alias for /plan inspect [player] when used like /plan [player]
 /plan inspect | plan.inspect | true | Gives the link to player page of the player who issued the command.
 /plan inspect [player] | plan.inspect.other | OP | Gives link to player page of the given playername, CaSe-SenSiTiVe.
-/plan qinspect **(Disabled)** | plan.qinspect | OP | Displays information about the issuing player in the chatbox.
+/plan qinspect | plan.qinspect | OP | Displays information about the issuing player in the chatbox.
 /plan qinspect [player] | plan.qinspect.other | OP | Displays information about the player in the chatbox, CaSe-SenSiTiVe.
 /plan analyze | plan.analyze | OP | Gives a link to the Analysis page of the server.
 /plan search [argument] | plan.search | OP | Searches for matching playernames & gives the link to matching player's pages.
