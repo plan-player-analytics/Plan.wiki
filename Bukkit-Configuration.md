@@ -7,7 +7,7 @@ For Bungee see [[Bungee Configuration]]
 Settings are provided with the Settings Enum class that reads the config.  
 - [Settings class](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/Settings.java)
 
-Page version: **4.0.5**
+Page version: **4.1.1**
 
 # Settings
 
@@ -32,8 +32,9 @@ Setting | Default | Description
 -- | -- | --
 Port | 8804 | Port of the Webserver
 InternalIP | 0.0.0.0 | Internal InetAddress to start the WebServer on. 0.0.0.0 manages the Internal IP automatically. 
-ExternalWebServerLinkProtocol | http | Changes the protocol in links given by the commands. SHOULD NOT BE CHANGED IF NOT USING EXTERNAL WEBSERVER.
 Security.SSL-Certificate |  | [[View the tutorial on setting up a SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
+DisableWebServer | false | Disables the WebServer. This is for [[External WebServer Use]]
+ExternalWebServerAddress | https://www.example.address | Address to give to users when WebServer is offline.
 
 ## Database
 Setting | Default | Description
@@ -56,6 +57,8 @@ Colors | `&2`, `&7`, `&f` | Color codes to use for command messages
 Setting | Default | Description
 -- | -- | --
 AutoRefreshPeriod | 60 | Refreshes Analysis results periodically (minutes)
+Active |   | These settings affect the ActivityIndex
+LogProgress | true | Logs progress of Analysis to console, recommended to be set to false with high refresh period.
 Export.Enabled | false | See [[External WebServer Use]] for more information
 
 ## Data
@@ -69,6 +72,11 @@ Setting | Default | Description
 -- | -- | --
 UseServerTime | true | Force HighCharts to use Server TimeZone
 Display.SessionsAsTable | false | Replaces Session Harmonica with a Table
+Display.LargestWorldPercInSessionTitle | false | Adds most used world, eg world (94.65%) to the Session Accordion headers (Similar to session table)
+OrderWorldPieByPercentage | false | By Default WorldPie is ordered alphabetically, colors are still determined alphabetically.
+MaxSessions | 50 | How many sessions are visible on a page
+MaxPlayers | 2500 | How many players are visible on Server Analysis Playerlist, larger number takes longer to load.
+MaxPlayersPlayersPage | 25000 | How many players are visible on /players page Playerlist
 Formatting.DecimalPoints | '#.##' | How many decimal points should be displayed
 Formatting.TimeAmount |   | Time amounts are formatted by replacing the placeholders of these settings. More below.
 WorldAliases |  | List of Worlds and the aliases used in graph generation. You can lump worlds together by setting their alias as the same value.
@@ -113,5 +121,5 @@ See [[Themes]] for more details about these settings
 ## Plugins
 
 If you have third party plugins installed, their analysis settings will be displayed here.  
-For example if Vault is taking too long it can be disabled, or parts of it's analysis can be disabled.  
-`/plan status timings` can help figuring out what is taking all the time. (After analysis has finished)
+For example if Vault is taking too long it can be disabled.
+`/plan status timings` can help figuring out what is taking all the time.
