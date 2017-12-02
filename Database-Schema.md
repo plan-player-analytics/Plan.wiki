@@ -2,12 +2,15 @@
 # Database Schema
 
 Schema Version | Plan Version
--- | --
-11 | 4.0.2
+-- | -- 
+13 | 4.1.0
+11 | 4.0.2 
 10 | 4.0.0
 8 | 3.6.4
 
 This wiki article is about Schema version 10 and beyond.
+
+Page Version: **4.0.2**
 
 ## Tables in Plan database
 
