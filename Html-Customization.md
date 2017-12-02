@@ -7,27 +7,8 @@ This means that you can add a links to important pages related to your server, c
 
 ### Currently supported files:
 
-**Html:**
-- network.html (Network Page)
-- server.html (Analysis Page)
-- player.html (Inspect Page)
-- players.html (Players Page)
-- error.html (401, 403, 404, 500 error pages, as well as a couple information pages)
-
-**JavaScript:**
-- activityPie.js
-- performanceGraph.js
-- playerGraph.js
-- punchCard.js
-- resourceGraph.js
-- serverPie.js
-- tpsGraph.js
-- worldGraph.js
-- worldMap.js
-- worldPie.js
-
-**CSS:**
-- main.css
+Everything inside the web folder inside the jar:
+- [Web Resources](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/Plan/src/main/resources/web)
 
 Please note that [[Themes]] function by replacing default color variables in the .css and .html files and changing them may break the functionality.
 
