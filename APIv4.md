@@ -29,7 +29,7 @@ try {
 ### Registering your PluginData class
 
 ```
-API planAPI; // Assumed available
+// API planAPI Assumed available
 
 planAPI.addPluginDataSource(new YourPluginDataObject(...));
 ```
