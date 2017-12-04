@@ -120,7 +120,7 @@ public InspectContainer getPlayerData(UUID uuid, InspectContainer inspectContain
 ```
 Examples of Plugins adding custom Html: Factions, Towny, Kingdoms ([Supported Plugins' Classes](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/PlanPluginBridge/src/main/java/com/djrapitops/pluginbridge/plan))
 
-**Adding Tables:**
+**Adding Tables (TableContainer):**
 ```
 @Override
 public InspectContainer getPlayerData(UUID uuid, InspectContainer inspectContainer) throws Exception {
