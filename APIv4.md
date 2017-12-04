@@ -13,6 +13,7 @@ This page is about the API that is available in **version 4.1.0** and above, mai
 - [AnalysisContainer](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/data/element/AnalysisContainer.java)
 
 ## Accessing API
+Install the Plan.jar as a local dependency if you're using Maven. Add soft-depend or depend in the plugin.yml
 
 ```
 try {
