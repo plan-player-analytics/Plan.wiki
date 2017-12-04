@@ -1,7 +1,7 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # Plan API
 
-This page is about the API that is available in version 4.1.0 and above, mainly how to register data from your plugin to be displayed on the website.
+This page is about the API that is available in **version 4.1.0** and above, mainly how to register data from your plugin to be displayed on the website.
 
 **The API is only available on Bukkit!**
 
