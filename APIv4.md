@@ -73,7 +73,7 @@ public class YourPluginDataObject extends PluginData {
 
 Let's go through the example bit by bit
 
-**ContainerSize**  
+**ContainerSize-value**  
 
 ContainerSize determines how big of a box appears on the plugin tab.  
 
@@ -81,7 +81,7 @@ There are three sizes and a special case available: `THIRD`, `TWO_THIRDS`, `WHOL
 Before you go make yourself the biggest baddie on the playground, consider what a big empty box says to your users.
 It is recommended that THIRD is used, unless you add custom HTML or tables larger than 4 rows
 
-**setPluginIcon & setIconColor**  
+**setPluginIcon- & setIconColor-methods**  
 
 This icon appears on the header of your plugin box.
 
@@ -90,7 +90,7 @@ The icon color can be one of these colors: https://gurayyarar.github.io/AdminBSB
 
 If no color or icon is provided the default icon is a black cube.
 
-**return**  
+**return-value**  
 
 The container given to the method should be returned. - If nothing is added to the container or null is returned nothing is displayed on the plugins tab. (It will look like the plugin is not installed)
 
@@ -117,6 +117,7 @@ public InspectContainer getPlayerData(UUID uuid, InspectContainer inspectContain
 }
 ```
 
+**getWithIcon-method**
 > getWithIcon is a helper method in PluginData for adding icons to your values.  
 It supports similar values as setPluginIcon & setIconColor.  
 If you need an icon without color, use getWithIcon("Label", "iconName")
