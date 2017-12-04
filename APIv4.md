@@ -3,6 +3,8 @@
 
 This page is about the API that is available in version 4.1.0 and above, mainly how to register data from your plugin to be displayed on the website.
 
+**The API is only available on Bukkit!**
+
 ### Important Classes
 - [API](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/api/API.java)
 - [PluginData](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/data/plugin/PluginData.java)
@@ -19,6 +21,15 @@ try {
     // Plan has not enabled properly
 } catch (NoClassDefFoundError e) {
     // Plan is not installed
+}
+```
+
+You might want to do the API check in a separate class in case Plan is not installed - Otherwise loading the class might throw a NoClassDefFoundError
+
+In that case you should add the method above inside your separate class:
+```
+if (getPlugin("Plan") != null) {
+    new PlanHook().registerPluginData() // Just an example
 }
 ```
 
