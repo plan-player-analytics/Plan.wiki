@@ -178,6 +178,8 @@ addPlayerTableValues supports all maps with Map<UUID, ? extends Serializable>, s
 
 > If you're adding double values to the table, it is recommended to cut the decimals with FormatUtils.cutDecimals(double)
 
+> It doesn't matter if you add values to map with an UUID Plan doesn't know, it will not show up in the playerlist nor cause any issues.
+
 Examples of Plugins adding Tables: ASkyBlock, AdvancedAchievements, Factions, Towny, Kingdoms, SuperbVote, Vault, ViaVersion ([Supported Plugins' Classes](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/PlanPluginBridge/src/main/java/com/djrapitops/pluginbridge/plan))
 
 ## BanData (PluginData)
