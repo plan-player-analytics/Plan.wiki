@@ -172,7 +172,7 @@ Examples of Plugins adding Tables: ASkyBlock, AdvancedAchievements, Factions, To
 BanData interface is for Plugins that affect player's ban status.
 The data is taken into account when placing (Very Active)/(Banned) to the main Playerlist.
 
-Only PluginData objects can be added to Plan so implements BanData should be in some PluginData class.  
+Only PluginData objects can be added to Plan so `implements BanData` should be in some PluginData class.  
 If you don't want anything other than define Banned status don't add values to the inspect- or analysisContainer.
 
 Define Banned status:
