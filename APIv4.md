@@ -80,7 +80,7 @@ ContainerSize determines how big of a box appears on the plugin tab.
 
 There are three sizes and a special case available: `THIRD`, `TWO_THIRDS`, `WHOLE` & `TAB`  
 Before you go make yourself the biggest baddie on the playground, consider what a big empty box says to your users.
-It is recommended that `THIRD` is used, unless you add custom HTML or tables larger than 4 rows
+It is recommended that `THIRD` is used, unless you add custom HTML or tables larger than 4 columns
 
 **setPluginIcon- & setIconColor-methods**  
 
