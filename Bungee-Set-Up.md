@@ -32,13 +32,28 @@ If the Bukkit server is not local, open the firewall for the port.
 3. If IP in your server.properties is empty, you should change `AlternativeIP `to an address or IP that points to the server.
 
 ## Set-Up Bukkit-Bungee Connection
+### Bukkit & Bungee are located on the same machine
 
 On each Bukkit server, use `/plan m setup <BungeeAddress>` command.  
 You can find BungeeAddress in the start-up log of the Plan on Bungee.  
 
 This will attempt to connect to the Bungee server, if successful the Bungee server will send it's ping, as well as config settings.
 
-**Please note:** This part was coded while very tired. In case of a set-up malfunction contact discord for support:
+### Bukkit & Bungee are located on different machines
+
+**Ensure that:**  
+- MySQL settings on Bukkit are not using localhost
+- MySQL accepts connections from outside the machine it is running on
+- Bukkit has an address is not localhost or empty (http://:8804)
+  - This can be done by setting AlternativeIP Link as: `<nonLocalhostIP>:%port%`
+
+On each Bukkit server, use `/plan m setup <BungeeAddress>` command.  
+You can find BungeeAddress in the start-up log of the Plan on Bungee.  
+
+This will attempt to connect to the Bungee server, if successful the Bungee server will send it's ping, as well as config settings.
+
+
+In case of a set-up malfunction contact discord for support:
 [Discord Support](https://discord.gg/ZejAmkU)
 
 ### For further configuration refer to:
