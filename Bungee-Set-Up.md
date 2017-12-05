@@ -42,7 +42,7 @@ This will attempt to connect to the Bungee server, if successful the Bungee serv
 ### Bukkit & Bungee are located on different machines
 
 **Ensure that:**  
-- MySQL settings on Bukkit are not using localhost
+- MySQL settings on Bungee are not using localhost
 - MySQL accepts connections from outside the machine it is running on
 - Bukkit has an address is not localhost or empty (http://:8804)
   - This can be done by setting AlternativeIP Link as: `<nonLocalhostIP>:%port%`
