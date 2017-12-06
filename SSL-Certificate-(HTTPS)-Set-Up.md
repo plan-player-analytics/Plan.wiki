@@ -33,8 +33,8 @@ https://letsencrypt.org/getting-started/
 
 ## How to convert the certificate files into a Java KeyStore:
 
-See here:
-https://maximilian-boehm.com/hp2121/Create-a-Java-Keystore-JKS-from-Let-s-Encrypt-Certificates.htm
+See here: (Scroll down to "Installing the certificate to Java keystore")  
+https://vaadin.com/blog/enabling-https-in-your-java-server-using-a-free-certificate
 
 ## If you’re unable to obtain a certificate
 
