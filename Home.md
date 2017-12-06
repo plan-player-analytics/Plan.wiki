@@ -2,8 +2,6 @@
 
 Here you can find the documentation, examples and tutorials about the usage of Plan.
 
-**Under construction**
-
 ## Documentation
 - [Javadocs](https://rsl1122.github.io/Plan-PlayerAnalytics/) (Some things may be missing)
 - [[API|APIv4]]
