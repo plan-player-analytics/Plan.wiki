@@ -14,3 +14,5 @@ Currently no Private Maven Repository is available so some artifacts need to be 
 [Installing 3rd party Maven artifacts manually](https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html)
 
 Other artifacts should exist in either Maven Central Repository or BungeeCord repository and will be downloaded automatically.
+
+If you're having issues join the discord and I'll try to help you out.
