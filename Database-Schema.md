@@ -10,7 +10,7 @@ Schema Version | Plan Version
 
 This wiki article is about Schema version 10 and beyond.
 
-Page Version: **4.0.2**
+Page Version: **4.1.4** schema img: **4.0.2**
 
 ## Tables in Plan database
 
