@@ -31,9 +31,10 @@ SHOW TABLES IN Plan;
 | plan_user_info           |
 | plan_users               |
 | plan_version             |
-| plan_viaversion_protocol | // Only if ViaVersion is installed as well.
 | plan_world_times         |
 | plan_worlds              |
+| plan_aac_hack_table      | // Only if AACis installed as well.
+| plan_version_protocol    | // Only if ViaVersion or ProtocolSupport is installed as well.
 +--------------------------+
 ```
 
@@ -109,8 +110,8 @@ SELECT TABLE_NAME, COLUMN_NAME, DATA_TYPE, CHARACTER_MAXIMUM_LENGTH, COLUMN_DEFA
 | plan_users               | name             | varchar   |                       16 | NULL           |
 | plan_users               | times_kicked     | int       |                     NULL | 0              |
 | plan_version             | version          | int       |                     NULL | NULL           |
-| plan_viaversion_protocol | uuid             | varchar   |                       36 | NULL           |
-| plan_viaversion_protocol | protocol_version | int       |                     NULL | NULL           |
+| plan_version_protocol    | uuid             | varchar   |                       36 | NULL           |
+| plan_version_protocol    | protocol_version | int       |                     NULL | NULL           |
 | plan_world_times         | user_id          | int       |                     NULL | NULL           |
 | plan_world_times         | world_id         | int       |                     NULL | NULL           |
 | plan_world_times         | session_id       | int       |                     NULL | NULL           |
