@@ -32,6 +32,11 @@ If the Bukkit server is not local, open the firewall for the port.
 3. If IP in your server.properties is empty, you should change `AlternativeIP `to an address or IP that points to the server.
 
 ## Set-Up Bukkit-Bungee Connection
+
+### Enable Bungee Set-up mode
+
+Use /planbungee setup to enable setup mode
+
 ### Bukkit & Bungee are located on the same machine
 
 On each Bukkit server, use `/plan m setup <BungeeAddress>` command.  
