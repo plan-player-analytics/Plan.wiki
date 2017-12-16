@@ -35,7 +35,7 @@ If the Bukkit server is not local, open the firewall for the port.
 
 ### Enable Bungee Set-up mode
 
-Use /planbungee setup to enable setup mode
+- Use `/planbungee setup` to enable setup mode on Bungee
 
 ### Bukkit & Bungee are located on the same machine
 
