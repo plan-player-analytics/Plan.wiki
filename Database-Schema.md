@@ -33,7 +33,7 @@ SHOW TABLES IN Plan;
 | plan_version             |
 | plan_world_times         |
 | plan_worlds              |
-| plan_aac_hack_table      | // Only if AACis installed as well.
+| plan_aac_hack_table      | // Only if AAC is installed as well.
 | plan_version_protocol    | // Only if ViaVersion or ProtocolSupport is installed as well.
 +--------------------------+
 ```
