@@ -60,7 +60,7 @@ This will attempt to connect to the Bungee server, if successful the Bungee serv
 
 
 In case of a set-up malfunction contact discord for support:
-[Discord Support](https://discord.gg/ZejAmkU)
+[Discord Support](https://discord.gg/yXKmjzT)
 
 ### For further configuration refer to:
 - [[Bungee Configuration]]
