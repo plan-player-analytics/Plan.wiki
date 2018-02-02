@@ -1,9 +1,9 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # Plan API
 
-> Package space is going to change from **main.java.com.djrapitops.plan** to **com.djrapitops.plan** in 4.2.0 - This WILL cause issues in terms of API calls. In order to reduce the impact the current API class and a dummy Plan class will still be available on the old package space.
+> Package space is going to change from **main.java.com.djrapitops.plan** to **com.djrapitops.plan** in 4.2.0 - This WILL cause issues in terms of API calls. Get the new API class: PlanAPI.getInstance()
 >
-> Due to package space breaking some of the API new API classes will be written. The new API will be available on Bukkit & Bungee.
+> Due to package space breaking some of the API, new API classes will be written. PluginData related classes will stay the same, but will be relocated. The new API will be available on Bukkit & Bungee.
 
 This page is about the API that is available in **version 4.1.0** and above, mainly how to register data from your plugin to be displayed on the website.
 
