@@ -1,7 +1,7 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # Plan API
 
-> Package space is going to change from **main.java.com.djrapitops.plan** to **com.djrapitops.plan** in 4.2.0 - This WILL cause issues in terms of API calls. Get the new API class: PlanAPI.getInstance()
+> Package space is going to change from **main.java.com.djrapitops.plan** to **com.djrapitops.plan** in 4.1.5 - This WILL cause issues in terms of API calls. Get the new API class: PlanAPI.getInstance()
 >
 > Due to package space breaking some of the API, new API classes will be written. PluginData related classes will stay the same, but will be relocated. The new API will be available on Bukkit & Bungee.
 
