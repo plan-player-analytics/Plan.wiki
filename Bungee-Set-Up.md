@@ -22,6 +22,8 @@ Create a new database in your MySQL with `CREATE DATABASE _dbname_`
    - `WebServer.Port` | Change to a suitable port and open the port in the firewall.
 3. Reload the plugin with /planbungee reload
 
+> /planbungee reload is available even if plugin fails to enable.
+
 ## Install Plan on the Bukkit servers
 
 **NOTE: Do not copy-paste ServerInfoFile.yml**: This file stores ServerUUID which differentiates servers from each other. Same ServerUUID will lead to Bungee sending same config settings to two servers!
