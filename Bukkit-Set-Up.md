@@ -11,7 +11,7 @@ This is the Set-Up tutorial for Standalone Bukkit servers. If you're installing 
 4. After setting the port, reload the plugin.
 5. (Optional) To protect the website with a Login-prompt [[Set up SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
 
-> Since 4.1.5:  
+> Since **4.1.5**:  
 > If at any point the plugin fails to enable, /plan reload should still be accessible.
 
 ## Possible additional set up
