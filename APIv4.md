@@ -12,7 +12,7 @@ This page is about the API that is available in **version 4.1.0** and above, mai
 **The API is only available on Bukkit!**
 
 ### Important Classes
-- [API](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/api/API.java)
+- [PlanAPI](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/api/PlanAPI.java)
 - [PluginData](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/data/plugin/PluginData.java)
 - [BanData (interface)](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/data/plugin/BanData.java)
 - [InspectContainer](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/data/element/InspectContainer.java)
