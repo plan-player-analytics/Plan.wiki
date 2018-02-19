@@ -1,7 +1,7 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # Project Set-Up
 
-> Changes are underway to allow easier set up for the project, as currently the set up can get tricky. These changes will be merged to `master`-branch when 4.2.0 comes live.
+> AbstractPluginFramework 3.1.1 has not been deployed to Maven Central yet, but will in a couple days.
 
 ## After 4.2.0
 
