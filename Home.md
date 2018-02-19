@@ -8,8 +8,6 @@ Here you can find the documentation, examples and tutorials about the usage of P
   - [[API v4.1.0|APIv4]]
   - [[API v3.6.4|APIv3]]
 - [[Database Schema]]
-- [[WebAPI]]
-  - [[Plugin Enable Flowchart]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
 
@@ -27,3 +25,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[Themes]]
 - [[Html Customization]]
 - [[External WebServer Use]]
+
+### Old
+- [[WebAPI]]
+  - [[Plugin Enable Flowchart]]
