@@ -27,7 +27,9 @@ none | plan.ignore.commanduse | false | Commands issued by players with this per
   
 ## Bungee
 
-Currently Bungee has only one command **/planbungee** that reloads the plugin.
+Bungee currently has only one command, **/planbungee**
+
+Permission: plan.*
 
 ## Permission Groups:
 
