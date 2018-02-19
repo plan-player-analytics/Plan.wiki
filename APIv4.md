@@ -3,7 +3,7 @@
 
 This page is about the API that is available in **version 4.1.5** and above, mainly how to register data from your plugin to be displayed on the website.
 
-**The API PluginData functionality is limited on Bungee**
+**The API PluginData functionality is available, but limited on Bungee**
 
 ### Important Classes
 - [PlanAPI](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/api/PlanAPI.java)
