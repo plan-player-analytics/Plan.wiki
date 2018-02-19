@@ -1,5 +1,9 @@
 # ![Plan Header](https://puu.sh/vQyow.jpg)
 
+> As of 4.1.5 Plan uses stateless connections between Bukkit and Bungee.
+> 
+> This page is thus out-of-date.
+
 This flowchart explains how Bukkit & Bungee communicate when Bukkit or Bungee enables.
 There are two outcomes from the flowchart:
 - Bukkit WebServer is running in Standalone mode
