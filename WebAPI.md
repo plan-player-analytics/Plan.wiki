@@ -1,7 +1,7 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # WebAPI Specification
 
-> **WebAPI is going to be replaced with a newer system in 4.2.0 & this page will not be accurate in terms of addresses and return codes.** This is because WebAPI does not benefit 3rd parties as an API & is thus a wrong name for the system.
+> **WebAPI has been removed as of 4.1.5 and is inaccurate in terms of addresses and return codes.** This is because WebAPI does not benefit 3rd parties as an API & is thus a wrong name for the system.
 
 Page Version: **4.0.2**
 
