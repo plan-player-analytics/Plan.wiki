@@ -3,6 +3,8 @@
 
 This page is about the API that is available in **version 4.1.5** and above, mainly how to register data from your plugin to be displayed on the website.
 
+API can be called on Bukkit & Bungee.
+
 **The API PluginData functionality is available, but limited on Bungee**
 
 ### Important Classes
