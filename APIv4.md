@@ -3,6 +3,16 @@
 
 This page is about the API that is available in **version 4.1.5** and above, mainly how to register data from your plugin to be displayed on the website.
 
+If you're using Maven, you can use this as the dependency information.
+```
+<dependency>
+    <groupId>com.djrapitops</groupId>
+    <artifactId>Plan</artifactId>
+    <version>4.2.0-SNAPSHOT</version>
+    <scope>provided</scope>
+</dependency>
+```
+
 API can be called on Bukkit & Bungee.
 
 **The API PluginData functionality is available, but limited on Bungee**
