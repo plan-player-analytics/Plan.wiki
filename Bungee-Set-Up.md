@@ -17,11 +17,11 @@ Create a new database in your MySQL with `CREATE DATABASE _dbname_`
 
 1. Place the .jar in the plugins folder and restart the server
 2. Change the config settings:
-   - `IP` | Change this to the Address or IP used to connect to your bungee server directly (Without port)  
+   - **IP** | Change this to the Address or IP used to connect to your bungee server directly (Without port) - For example `play.exampleserver.com` or `123.123.4.5`  
 ![1](http://puu.sh/zu9tA/15410504a1.png)
-   - Database Settings | Change these to the settings of the Database you just created.  
+   - **Database** Settings | Change these to the settings of the Database you just created.  
 ![2](http://puu.sh/zu9x5/9ccfb5428b.png)
-   - `WebServer.Port` | Change to a suitable port and open the port in the firewall.  
+   - **WebServer.Port** | Change to a suitable port and open the port in the firewall.  
 ![3](http://puu.sh/zu9yT/40433d2af6.png)
 3. Reload the plugin with /planbungee reload
 
