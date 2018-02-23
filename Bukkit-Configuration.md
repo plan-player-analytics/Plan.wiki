@@ -7,7 +7,7 @@ For Bungee see [[Bungee Configuration]]
 Settings are provided with the Settings Enum class that reads the config.  
 - [Settings class](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/Settings.java)
 
-Page version: **4.1.1**
+Page version: **4.1.7**
 
 # Settings
 
@@ -26,6 +26,7 @@ Locale | default | 2 letter Locale code, selects the locale used (Found inside t
 WriteNewLocaleFileOnEnable | false |  Writes a new locale.txt file to plugin folder on plugin enable and sets this back to `false`.
 Bungee-Override.StandaloneMode | false | Overrides Bungee usage when connected to a Bungee network, same as running Plan on a single Bukkit server, but with Plan installed on Bungee.
 Bungee-Override.CopyBungeeConfig | true | Copies the changes made to bungee config to this one. Set to true if you want to set each server's settings individually
+Dev | false | Enables more debug, benchmark & error logs only useful while developing
 
 ## WebServer
 Setting | Default | Description
@@ -45,6 +46,7 @@ MySQL.Port | 3306 |
 MySQL.User | root | User for editing the database
 MySQL.Password | minecraft | Password of MySQL.User
 MySQL.Database | Plan | Name of the Database to use
+MySQL.LaunchOptions | ?rewriteBatchedStatements=true&useSSL=false | Launch options to use
 
 ## Commands
 Setting | Default | Description
@@ -77,7 +79,11 @@ OrderWorldPieByPercentage | false | By Default WorldPie is ordered alphabeticall
 MaxSessions | 50 | How many sessions are visible on a page
 MaxPlayers | 2500 | How many players are visible on Server Analysis Playerlist, larger number takes longer to load.
 MaxPlayersPlayersPage | 25000 | How many players are visible on /players page Playerlist
+PlayersTableFooter | true | Should footer be displayed on the /players table?
+PlayerIPs | true | Should IPs be displayed on /player pages at all?
 Formatting.DecimalPoints | '#.##' | How many decimal points should be displayed
+Formatting.Dates |   | Dates are formatted with [SimpleDateFormat patterns](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)
+Formatting.Dates.RecentDays | true | The day in dates is replaced by 'Today', 'Yesterday', 'Friday' for the few most recent days.
 Formatting.TimeAmount |   | Time amounts are formatted by replacing the placeholders of these settings. More below.
 WorldAliases |  | List of Worlds and the aliases used in graph generation. You can lump worlds together by setting their alias as the same value.
 
@@ -122,4 +128,4 @@ See [[Themes]] for more details about these settings
 
 If you have third party plugins installed, their analysis settings will be displayed here.  
 For example if Vault is taking too long it can be disabled.
-`/plan status timings` can help figuring out what is taking all the time.
+`/plan status timings` and the `/debug`-page can help figuring out what is taking all the time.
