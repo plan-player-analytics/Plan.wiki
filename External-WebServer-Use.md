@@ -1,7 +1,7 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # External WebServer Use
 
-Plan offers some limited support for use with an external WebServer running on the same machine as the minecraft server. (And possibly another machine if network mounted drives are available)
+Plan offers some **limited support** for use with an external WebServer running on the same machine as the minecraft server. (And possibly another machine if network mounted drives are available)
 
 This is done by exporting the HTML files whenever Analysis or a command like /plan inspect is run.  
 Players page and scripts are exported when Plan enables.  
@@ -26,14 +26,13 @@ If your external web server is serving files from a folder on the machine, it is
 
 > Ensure that the user running the minecraft server has write & read permission to the folder you're exporting the files to, otherwise exceptions will occur when creating the files.
 
-On Bungee systems the Html is only exported by Plan on Bungee even if the export is enabled on the Bukkit servers.
-The settings for Bungee Html Export work the same way.
+> **On Bungee HTML is only exported on Bungee even if the export is enabled on the Bukkit servers.**
 
 ## Disabling internal WebServer of Plan
 
 On Bukkit servers it is possible to disable the WebServer. 
 
-> If you're running Plan with Bungee the internal WebServer is required by the WebAPI (Communication between Plan on Bukkit & Bungee) and **should not be disabled**
+> If you're running Plan with Bungee, the internal WebServer is required for communication between Bukkit & Bungee and **should not be disabled**
 
 ```
 WebServer:
