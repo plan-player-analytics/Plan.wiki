@@ -9,7 +9,7 @@ Settings are provided with the Settings Enum class that reads the config.
 
 Most of the Bungee settings affect the state of Plan on Bukkit servers connected to it. If you want to set these settings individually for Bukkit servers set `Bungee-Override.CopyBungeeSettings` to `false` on the Bukkit server.
 
-Page Version: **4.1.1**
+Page Version: **4.1.7**
 
 # Settings
 
@@ -41,6 +41,8 @@ Setting | Default | Affects | Description
 -- | -- | -- | --
 Debug | false | Bungee | Logger debug mode, takes options 'true'/'both','false','console','file'.
 Locale | default | Bukkit | 2 letter Locale code, selects the locale used (Found inside the jar)
+WriteNewLocaleFileOnEnable | false | Bungee | Writes a new locale file to /plugins/Plan/ next time Plan enables.
+Dev | false | Bungee | Additional Debug, Benchmark & Error logs only useful while developing.
 
 ## WebServer
 Setting | Default | Affects | Description
@@ -57,6 +59,7 @@ Port | 3306 | Both | MySQL host port
 User | root | Both |  User for editing the database
 Password | minecraft | Both | Password of User
 Database | Plan | Both | Name of the Database to use
+LaunchOptions | "?rewriteBatchedStatements=true&useSSL=false" | Both | Launch options to use
 
 ## Commands
 Setting | Default | Affects | Description
@@ -69,6 +72,7 @@ Colors | '&2', '&7', '&f' | Bukkit | Color codes to use for command messages
 Setting | Default | Affects | Description
 -- | -- | -- | --
 AutoRefreshPeriod | 60 | Bukkit | Refreshes Analysis results periodically (minutes)
+Active | 30, 2 | Bukkit | Affects calculation of Activity Index
 Export.Enabled | false | Bungee | See [[External WebServer Use]] for more information
 
 ## Data
@@ -82,3 +86,6 @@ Setting | Default | Affects | Description
 -- | -- | -- | --
 Formatting.DecimalPoints | '#.##' | Bukkit | How many decimal points should be displayed
 Formatting.TimeAmount |   | Bukkit | Time amounts are formatted by replacing the placeholders of these settings. If a %zero% is added to Hours, Minutes or Seconds, a zero will be added to single digit numbers, e.g. %zero%%seconds% -> 04. This allows time display of 04:43:23 for example.
+Formatting.Dates |   | Bukkit | Dates are formatted using [SimpleDateFormat patterns](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html) 
+Formatting.Dates.RecentDays |   | Bukkit | Replaces few recent date days with 'Today', 'Yesterday', 'Friday'
+Display |   | Both | Affects how web elements are displayed.
