@@ -9,7 +9,7 @@ Main benefit of HTTPS is secure transmission of data, as well as user authentica
 - Obtaining a Java Keystore file
   - Obtaining Certificate from Let's Encrypt
   - Creating Java Keystore from Certificate files
-  - What to do if you're unable to obtain a certificate
+  - **What to do if you're unable to obtain a certificate**
     - Green Lock with Cloudflare
 
 ## How to configure Plan to use SSL Encryption:
