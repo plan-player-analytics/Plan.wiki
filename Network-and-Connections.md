@@ -1,7 +1,7 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # Network and Connections
 
-This wiki article attempts to give some idea on how Plan works on networks with more than one server.
+This wiki article attempts to give some insight on how Plan works on networks with more than one server.
 It does so on an abstract level without going too far into implementation details or code.
 
 ### Example Setup
