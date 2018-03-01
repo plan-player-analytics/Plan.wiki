@@ -32,6 +32,12 @@ Bungee is informed that the task is finished & it reads the page from the databa
 
 ![Server page generation request](https://puu.sh/zyrz5/8fa98e8057.png)
 
+There are Four main steps the process can fail:
+- Bungee can not connect the server
+- The server fails to Analyze the data
+- The server fails to place the page into the database
+- The server fails to inform Bungee
+
 ## Player page
 
 ### Via WebServer
@@ -45,6 +51,12 @@ Finally, Bungee is informed and it pieces the page together.
 
 ![Player page generation request](https://puu.sh/zyrVM/98464cfdd4.png)
 
+There are Four main steps the process can fail, but in this case Bungee makes an effort to not fail:
+- Bungee can not connect ANY server
+- ALL servers fail to Process the player's data
+- ALL server fail to place the page into the database
+- ALL servers fail to inform Bungee
+
 ### Via Command
 
 When using a command `/plan inspect [name]`, the process is similar to the process when the page is requested via the WebServer.
@@ -54,3 +66,18 @@ If the Player is not online the page is generated on the server the command was 
 In this image the request to inform Bungee is visible.
 
 ![Player page via command](https://puu.sh/zysda/8a5d7790bf.png)
+
+There are Three main steps this process can fail:
+- The server fails to Process the player's data
+- The server fails to place the page into the database
+- The server fails to inform Bungee
+
+In one case the process can lead to unexpected result ("Offline" when the player is online on another server)
+- The server fails to connect to other servers to check where the player is online on
+
+## Some Specifics
+
+- The transfer of pages & config settings is done using the MySQL plan_transfer table.
+- If a transfer fails (Connection to Bungee fails) the process is usually performed locally as a fallback. This can be seen on the /debug page as "Running locally" messages.
+- Classes responsible for connections are in [com.djrapitops.plan.system.info.connection](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/Plan/src/main/java/com/djrapitops/plan/system/info/connection)-package
+- [TransferOperations](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/system/database/databases/operation/TransferOperations.java)
