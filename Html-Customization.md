@@ -1,5 +1,9 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # Html Customization
+
+> Since **4.1.7** a File diff tool branch has been created & can be used for diffs on GitHub.  
+> [View the HTML branch](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/html/Plan/src/main/resources)
+
 The html web pages of the plugin can be completely customized.
 The way you do this is by copying and editing the files from Plan.jar into **/plugins/Plan/web/**-folder.
 
