@@ -26,7 +26,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[Html Customization]]
 - [[External WebServer Use]]
 
-### Old
+## Old
 - [[WebAPI]]
   - [[Plugin Enable Flowchart]]
 - [[4.0.0 Set-Up after 3.6.4]]
