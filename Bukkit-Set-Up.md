@@ -29,6 +29,10 @@ If you're using phpMyAdmin: [Creating a new Database on phpMyAdmin](http://webva
 
 *If MySQL connection fails on plugin startup the plugin is disabled*
 
+### Pterodactyl users
+
+In order to access the Plan WebServer running on the Minecraft server, you need to add additional allocations for the port.
+
 ### For further configuration refer to:
 - [[Bukkit Configuration]]
 - [Commands & Permissions](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Commands-%26-Permissions)
