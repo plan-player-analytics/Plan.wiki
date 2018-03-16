@@ -75,6 +75,14 @@ In case of a set-up malfunction you can join discord for support:
 
 ## Rare oddities
 
+### Pterodactyl users
+
+In order to access the Plan WebServer running on BungeeCord server, you need to add additional allocations for the port.
+
+### Azure or similar service
+
+Make sure to enable port forwarding [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/nsg-quickstart-portal)
+
 **Config restart loop**  
 In some rare cases an odd symbol in the bungee config can cause an endless Plan restart loop, where Plan keeps restarting after checking the config settings from the Database.
 
