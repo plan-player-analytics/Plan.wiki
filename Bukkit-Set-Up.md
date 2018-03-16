@@ -33,7 +33,7 @@ If you're using phpMyAdmin: [Creating a new Database on phpMyAdmin](http://webva
 
 In order to access the Plan WebServer running on the Minecraft server, you need to add additional allocations for the port.
 
-### Azure/Docker or similar service
+### Azure or similar service
 
 Make sure to enable port forwarding [Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/nsg-quickstart-portal)
 
