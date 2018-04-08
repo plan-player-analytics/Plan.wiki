@@ -1,8 +1,6 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
 # Project Set-Up
 
-> AbstractPluginFramework 3.1.1 has not been deployed to Maven Central yet, but will in a couple days.
-
 ## Fork the Plan repository & Clone that repository to your workstation.
 
 Here is a [Tutorial](https://help.github.com/articles/fork-a-repo/).
