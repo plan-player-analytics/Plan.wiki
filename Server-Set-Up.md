@@ -1,11 +1,11 @@
 ![Plan Header](https://puu.sh/vQyow.jpg)
-# Bukkit Set-Up
+# Bukkit/Sponge Set-Up
 
 This is the Set-Up tutorial for Standalone Bukkit servers. If you're installing the plugin on a Bungee network refer to [[Bungee Set-Up]]
 
-## Setting up Plan on a Bukkit based server
+## Setting up Plan on a Sponge/Bukkit based server
 
-1. Place the .jar to the plugins folder and restart the server
+1. Place the .jar to the mods/plugins folder and restart the server
 2. After the Config file is created please make sure to change the WebServer.Port to desired Port
 3. Open the port in your firewall (If you're using one), so that the webserver can be accessed using the server IP.
 4. After setting the port, reload the plugin.
