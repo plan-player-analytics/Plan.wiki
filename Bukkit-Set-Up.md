@@ -15,6 +15,10 @@ This is the Set-Up tutorial for Standalone Bukkit servers. If you're installing 
 > If at any point the plugin fails to enable, /plan reload should still be accessible.
 
 ## Possible additional set up
+### Sponge
+
+On Sponge WebServer is disabled by default, enable it with `WebServer.DisableWebServer: false`  
+Geolocation is also disabled by default, enable it with `Data.Geolocations: true`
 
 ### Empty IP in server.properties
 If IP in your server.properties is empty, you should change `Commands.AlternativeIP`to an address or IP that points to the server. After setting this set `Commands.AlternativeIP.Enabled`to true.
