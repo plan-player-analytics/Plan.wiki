@@ -66,6 +66,8 @@ keytool -importkeystore
 -alias <tlskeyalias>
 ```
 
+You're all set, now just set the config settings for Plan to the values you used. :)
+
 ## If you’re unable to obtain a certificate
 
 If you do not have a domain for certificate registration, or can not create a self signed one, Plan.jar contains a self signed RSA 2048 certificate that can be used.
