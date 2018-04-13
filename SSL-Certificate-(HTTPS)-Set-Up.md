@@ -33,8 +33,32 @@ https://letsencrypt.org/getting-started/
 
 ## How to convert the certificate files into a Java KeyStore:
 
-See here: (Scroll down to "Installing the certificate to Java keystore")  
-https://vaadin.com/blog/enabling-https-in-your-java-server-using-a-free-certificate
+**Create new Keystore file:**
+```
+keytool -genkey -keystore /etc/letsencrypt/live/<domain>/Cert.jks -storepass <storepassword>
+```
+
+**Turn Certificate files (.pem) into PKCS12 format (.p12)**:
+```
+openssl pkcs12 -export 
+-in /etc/letsencrypt/live/yourdomain.com/fullchain.pem 
+-inkey /etc/letsencrypt/live/yourdomain.com/privkey.pem 
+-out /etc/letsenscrypt/live/yourdomain.com/pkcs.p12 
+-name <lskeyalias> 
+-passout pass:<keypassword>
+```
+
+**Import the certificate (.p12 format) to the keystore:**  
+```
+keytool -importkeystore 
+-deststorepass <storepassword> 
+-destkeypass <keypassword> 
+-destkeystore /etc/letsencrypt/live/<domain>/Cert.jks 
+-srckeystore /etc/letsencrypt/live/mydomain.com/pkcs.p12 
+-srcstoretype PKCS12 
+-srcstorepass <keypassword> 
+-alias mytlskeyalias
+```
 
 ## If you’re unable to obtain a certificate
 
