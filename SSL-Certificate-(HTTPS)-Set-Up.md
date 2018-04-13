@@ -41,10 +41,10 @@ keytool -genkey -keystore /etc/letsencrypt/live/<domain>/Cert.jks -storepass <st
 **Turn Certificate files (.pem) into PKCS12 format (.p12)**:
 ```
 openssl pkcs12 -export 
--in /etc/letsencrypt/live/yourdomain.com/fullchain.pem 
--inkey /etc/letsencrypt/live/yourdomain.com/privkey.pem 
--out /etc/letsenscrypt/live/yourdomain.com/pkcs.p12 
--name <lskeyalias> 
+-in /etc/letsencrypt/live/<domain>/fullchain.pem 
+-inkey /etc/letsencrypt/live/<domain>/privkey.pem 
+-out /etc/letsenscrypt/live/<domain>/pkcs.p12 
+-name <tlskeyalias> 
 -passout pass:<keypassword>
 ```
 
@@ -54,10 +54,10 @@ keytool -importkeystore
 -deststorepass <storepassword> 
 -destkeypass <keypassword> 
 -destkeystore /etc/letsencrypt/live/<domain>/Cert.jks 
--srckeystore /etc/letsencrypt/live/mydomain.com/pkcs.p12 
+-srckeystore /etc/letsencrypt/live/<domain>/pkcs.p12 
 -srcstoretype PKCS12 
 -srcstorepass <keypassword> 
--alias mytlskeyalias
+-alias <tlskeyalias>
 ```
 
 ## If you’re unable to obtain a certificate
