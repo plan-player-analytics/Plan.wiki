@@ -35,7 +35,13 @@ https://letsencrypt.org/getting-started/
 
 **Create new Keystore file:**
 ```
-keytool -genkey -keystore /etc/letsencrypt/live/<domain>/Cert.jks -storepass <storepassword>
+keytool -genkey -v -alias dummy -keystore Cert.jks
+Enter keystore password: STOREPASS
+```
+Remove the dummy entry to have an empty keystore:
+```
+keytool -delete -alias dummy -keystore Cert.jks
+Enter keystore password: STOREPASS
 ```
 
 **Turn Certificate files (.pem) into PKCS12 format (.p12)**:
