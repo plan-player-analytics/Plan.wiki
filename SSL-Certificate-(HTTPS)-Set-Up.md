@@ -54,6 +54,9 @@ openssl pkcs12 -export
 -passout pass:<keypassword>
 ```
 
+> You might need to create the .p12 file first on some systems
+
+
 **Import the certificate (.p12 format) to the keystore:**  
 ```
 keytool -importkeystore 
