@@ -170,7 +170,7 @@ Examples of Plugins adding Tables: LiteBans, ViaVersion ([Supported Plugins' Cla
 
 AnalysisContainer is for adding data about all of the players. The UUIDs of all known players is given to the method.
 
-AnalysisContainer extends InspectContainer, so all methods that are available for InspectContainer are available for AnalysisContainer.
+**AnalysisContainer extends InspectContainer, so all methods that are available for InspectContainer are available for AnalysisContainer.** Read the section above for methods of InspectContainer
 
 In addition to values, tables & html AnalysisContainer supports adding values to the PluginData Playerlist.
 
