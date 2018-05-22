@@ -9,6 +9,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
   - [[API v3.6.4|APIv3]]
 - [[Database Schema]]
 - [[Network and Connections]]
+- [[Possible GDPR Privacy Policy section]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
 
