@@ -11,6 +11,7 @@ Main benefit of HTTPS is secure transmission of data, as well as user authentica
   - Creating Java Keystore from Certificate files
   - **What to do if you're unable to obtain a certificate**
     - Green Lock with Cloudflare
+- Registering users after HTTPS is enabled
 
 ## How to configure Plan to use SSL Encryption:
 - Obtain a Java Keystore file
@@ -109,3 +110,20 @@ This removes the need to write “https://” at the beginning of the address.
 **What does this do?**  
 Cloudflare will serve as a layer between your server and the browser.
 If you're using a self signed certificate, all traffic is encrypted. If no certificate is used the connection between the server and Cloudflare is unencrypted.
+
+# Registering users after HTTPS is enabled
+
+To access the web page after enabling HTTPS, you need a Web user.
+
+Web users are registered via `/plan web register`-command (Alias `/plan register`)
+
+What pages you can access depends on the permission level of the user.
+All players can register a user in game - their level depends on their permissions.
+Web users can also be registered for others when a player has `plan.webmanage` permission.
+
+Level | Can access | When registering in game
+-- | -- | --
+0 | Every page | Requires `plan.analyze` permission or 0 as command argument
+1 | /players page and /player/name pages | Requires `plan.inspect.other` permission or 1 as command argument
+2 | /player/webusername page | Requires `plan.inspect` permisison or 2 as command argument
+100 | nothing | If player has no permissions they are given this level
