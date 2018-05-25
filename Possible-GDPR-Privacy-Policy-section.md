@@ -66,5 +66,7 @@ Following information is calculated from the available data:
 
 Your rights:
 
-You may request the removal of your data.
+- Right request the removal of your data.
+- Right to be informed of what data is held of you (Access to own player page on default Plan setup)
+- Right for rectification 
 ```
