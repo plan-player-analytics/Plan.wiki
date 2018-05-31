@@ -7,7 +7,7 @@ For Bungee see [[Bungee Configuration]]
 Settings are provided with the Settings Enum class that reads the config.  
 - [Settings class](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/Settings.java)
 
-Page version: **4.2.0**
+Page version: **4.3.2**
 
 # Settings
 
