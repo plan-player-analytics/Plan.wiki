@@ -72,7 +72,7 @@ Setting | Default | Description
 AFKThresholdMinutes | 3 | Time the player has to be still before the stand-still time is added to the afk time when they move again.
 Commands.LogUnknownCommands | false | Log commands that are not registered, e.g. /bremobmreb
 Commands.CombineCommandAliases | true | Combines command aliases to the main command, e.g. /i to /give
-Geolocations (Sponge only) | false | Enable Geolocation gathering
+Geolocations | false | Enable Geolocation gathering
 KeepInactivePlayersForDays | 180 | After this number of days the data of a player is removed completely
 
 ## Customization
