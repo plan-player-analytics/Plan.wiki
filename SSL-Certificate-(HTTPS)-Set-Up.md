@@ -47,7 +47,8 @@ Enter keystore password: STOREPASS
 
 **Turn Certificate files (.pem) into PKCS12 format (.p12)**:
 
-> You might need to create the .p12 file first on some systems for example `touch /etc/letsenscrypt/live/<domain>/pkcs.p12 `
+> You might need to create the .p12 file first on some systems  
+for example `touch /etc/letsenscrypt/live/<domain>/pkcs.p12 `
 
 ```
 openssl pkcs12 -export 
