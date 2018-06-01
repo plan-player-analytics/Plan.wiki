@@ -36,12 +36,12 @@ https://letsencrypt.org/getting-started/
 
 **Create new Keystore file:**
 ```
-keytool -genkey -v -alias dummy -keystore Cert.jks
+> keytool -genkey -v -alias dummy -keystore Cert.jks
 Enter keystore password: STOREPASS
 ```
 Remove the dummy entry to have an empty keystore:
 ```
-keytool -delete -alias dummy -keystore Cert.jks
+> keytool -delete -alias dummy -keystore Cert.jks
 Enter keystore password: STOREPASS
 ```
 
@@ -51,7 +51,7 @@ Enter keystore password: STOREPASS
 for example `touch /etc/letsenscrypt/live/<domain>/pkcs.p12 `
 
 ```
-openssl pkcs12 -export 
+> openssl pkcs12 -export 
 -in /etc/letsencrypt/live/<domain>/fullchain.pem 
 -inkey /etc/letsencrypt/live/<domain>/privkey.pem 
 -out /etc/letsenscrypt/live/<domain>/pkcs.p12 
@@ -61,7 +61,7 @@ openssl pkcs12 -export
 
 **Import the certificate (.p12 format) to the keystore:**  
 ```
-keytool -importkeystore 
+> keytool -importkeystore 
 -deststorepass <storepassword> 
 -destkeypass <keypassword> 
 -destkeystore /etc/letsencrypt/live/<domain>/Cert.jks 
