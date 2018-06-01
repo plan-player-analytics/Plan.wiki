@@ -35,6 +35,7 @@ https://letsencrypt.org/getting-started/
 ## How to convert the certificate files into a Java KeyStore:
 
 **Create new Keystore file:**
+
 ```
 > keytool -genkey -v -alias dummy -keystore Cert.jks
 Enter keystore password: STOREPASS
@@ -58,6 +59,8 @@ for example `touch /etc/letsenscrypt/live/<domain>/pkcs.p12 `
 -name <tlskeyalias> 
 -passout pass:<keypassword>
 ```
+
+`tlskeyalias`: This is required by java so that it can fetch the correct certificate from the keystore. A single word with only lowercase letters is recommended to avoid possible issues.
 
 **Import the certificate (.p12 format) to the keystore:**  
 ```
