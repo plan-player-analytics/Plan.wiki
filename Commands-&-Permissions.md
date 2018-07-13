@@ -18,6 +18,8 @@ Command | Permission | Default
 `/plan qinspect [player]` | plan.qinspect.other | OP 
 `/plan analyze` | plan.analyze | OP 
 `/plan search [argument]` | plan.search | OP 
+`/plan servers` | plan.manage | OP
+`/plan network` | plan.analyze | OP
 `/plan reload` | plan.reload | OP 
 `/plan info` | plan.info | OP 
 `/plan manage` | plan.manage | OP 
@@ -69,6 +71,30 @@ All commands take a `?` after the command to display Aliases and more informatio
 >
 > Displays player names that match the search argument.
 > For example: '1122' - Rsl1122, Du1122de
+
+### `/plan players`
+
+> **Permission:** plan.inspect.other
+>
+> Displays a link to the Players page
+>
+> Alias: `/plan pl`, `/plan playerlist`, `/plan list`
+
+### `/plan servers`
+
+> **Permission:** plan.manage
+>
+> This is a network command. Displays a list of all servers in the database
+>
+> Alias: `/plan serverlist`, `/plan listservers`, `/plan sl`, `/plan ls`
+
+### `/plan network`
+
+> **Permission:** plan.analyze
+>
+> This is a network command. Displays a link to Network page
+>
+> Alias: `/plan n`, `/plan netw`
 
 ### `/plan reload`
 
@@ -129,6 +155,35 @@ Subcommand | Description
 `list `| Lists registered web users
 `check <username>` | Checks specific web user if it exists
 `delete <username>` | Deletes a web user if it exists
+
+### `/plan dev <operation>`
+
+> **Permission:** plan.*
+>
+> Enabled when `Plugin.Dev: true`.
+> Used for testing functions not testable with unit tests.
+
+# PlanBungee commands
+
+Bungee has many of the same commands as Bukkit/Sponge instances. All of them are not listed here.
+
+### `/planbungee`
+
+> **Permission:** plan.*
+>
+> Base command for Bungee
+
+### `/planbungee setup`
+
+> **Permission:** plan.*
+>
+> Toggle Set-up mode. If Set-up is not allowed all `/plan m setup` attempts will be blocked.
+
+### `/planbungee con`
+
+> **Permission:** plan.*
+>
+> Connection debug command. Same as `/plan m con` on a Bukkit instance.
 
 # Permission Groups:
 
