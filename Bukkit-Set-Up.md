@@ -41,7 +41,7 @@ How to do this depends on the operating system and firewall program you have ins
 
 If you don't control your firewall, please contact your hosting for support on getting a port open that supports HTTP or HTTPS.
 
-### Step 5: (Optional) Protect the Website with a Login Prompt
+### Step 4: (Optional) Protect the Website with a Login Prompt
 
 In order to enable user authentication, HTTPS set up is required.  
 This requires a Certificate to be installed in a Java Keystore:
