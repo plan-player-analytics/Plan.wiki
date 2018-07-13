@@ -8,7 +8,7 @@
 
 ## Tutorials
 ### Configuration
-- [[Bukkit Set-Up]]
+- [[Bukkit/Sponge Set-Up|Bukkit Set-Up]]
 - [[Bungee Set-Up]]
 - [[Bukkit Configuration]]
 - [[Bungee Configuration]]
