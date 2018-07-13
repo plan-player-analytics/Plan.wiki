@@ -92,6 +92,15 @@ You can also use `/planbungee setup` to disable the set-up mode.
 In case of a set-up difficulties you can join discord for support:
 [Discord Support](https://discord.gg/yXKmjzT)
 
+## 5. (Optional) Protect the Website with a Login Prompt
+
+In order to enable user authentication, HTTPS set up is required.  
+This requires a Certificate to be installed in a Java Keystore:
+
+- [[How to set up SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
+
+You can use the same Keystore on all servers.
+
 ### For further configuration refer to:
 - [[Bungee Configuration]]
 - [[Bukkit Configuration]]
@@ -102,6 +111,8 @@ In case of a set-up difficulties you can join discord for support:
 ### Pterodactyl users
 
 In order to access the Plan WebServer running on the Minecraft server, you need to [add additional allocations for the port](https://pterodactyl-guides.readme.io/docs/allocating-ips-and-ports-to-a-node).
+
+Only Bungee WebServer needs to be accessible from outside the machine, but other servers need to be able to communicate with each other.
 
 ### Azure or similar service
 
