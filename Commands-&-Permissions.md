@@ -165,7 +165,7 @@ Subcommand | Description
 
 # PlanBungee commands
 
-Bungee has many of the same commands as Bukkit/Sponge instances. All of them are not listed here.
+Bungee has many of the same commands as Bukkit/Sponge instances. Shared commands are not listed here.
 
 ### `/planbungee`
 
@@ -184,6 +184,13 @@ Bungee has many of the same commands as Bukkit/Sponge instances. All of them are
 > **Permission:** plan.*
 >
 > Connection debug command. Same as `/plan m con` on a Bukkit instance.
+
+### `/planbungee disable`
+
+> **Permission:** plan.*
+>
+> Turns off Plan systems. Afterwards Plan can be enabled using /plan reload.
+> Does not support replacing the jar on the fly.
 
 # Permission Groups:
 
