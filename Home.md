@@ -15,7 +15,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 
 ## Tutorials
 ### Configuration
-- [[Bukkit Set-Up]]
+- [[Bukkit/Sponge Set-Up|Bukkit Set-Up]]
 - [[Bungee Set-Up]]
 - [[Bukkit Configuration]]
 - [[Bungee Configuration]]
