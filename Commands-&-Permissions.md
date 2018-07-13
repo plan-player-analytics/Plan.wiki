@@ -9,64 +9,86 @@ Page version: **4.3.2**
 
 # Commands & Related permissions
 
-Command | Permission | Default | Description
---- | ---- | ------ | ---------------------------------
-`/plan` | plan.? | true | Base command, Shows help. Alias for /plan inspect [player] when used like /plan [player]
-`/plan inspect` | plan.inspect | true | Gives the link to player page of the player who issued the command.
-`/plan inspect [player]` | plan.inspect.other | OP | Gives link to player page of the given playername, CaSe-SenSiTiVe.
-`/plan qinspect` | plan.qinspect | OP | Displays information about the issuing player in the chatbox.
-`/plan qinspect [player]` | plan.qinspect.other | OP | Displays information about the player in the chatbox, CaSe-SenSiTiVe.
-`/plan analyze` | plan.analyze | OP | Gives a link to the Analysis page of the server.
-`/plan search [argument]` | plan.search | OP | Searches for matching playernames & gives the link to matching player's pages.
-`/plan reload` | plan.reload | OP | Reloads the plugin. (All active play-sessions will be ended & started.)
-`/plan info` | plan.info | OP | View version, update availability & active database
-`/plan manage` | plan.manage | OP | Manage the database of the plugin.
-`/plan register` | none / plan.webmanage | - / OP | Register the sender / another user (requires the perm)  
-`/plan webuser` | plan.webmanage | OP | Manage web users.
-none | plan.ignore.commanduse | false | Commands issued by players with this permission will be ignored.
-  
-## Bungee
+Command | Permission | Default 
+--- | ---- | ------ 
+`/plan` | plan.? | true 
+`/plan inspect` | plan.inspect | true 
+`/plan inspect [player]` | plan.inspect.other | OP 
+`/plan qinspect` | plan.qinspect | OP 
+`/plan qinspect [player]` | plan.qinspect.other | OP 
+`/plan analyze` | plan.analyze | OP 
+`/plan search [argument]` | plan.search | OP 
+`/plan reload` | plan.reload | OP 
+`/plan info` | plan.info | OP 
+`/plan manage` | plan.manage | OP 
+`/plan register` | none / plan.webmanage | - / OP 
+`/plan webuser` | plan.webmanage | OP 
+Ignore commands used | plan.ignore.commanduse | false 
+Ignore AFKing | plan.ignore.afk | false
+Receive update notifications | apf.notify | OP
 
-Bungee currently has only one command, **/planbungee**
+# Plan Commands
 
-Permission: plan.*
+All commands take a `?` after the command to display Aliases and more information about the command.
 
-It offers most of the same subcommands the bukkit command does.
+### `/plan`
 
-## SubCommands
+> **Permission:** plan.?
+>
+> Base command, displays help.
+>
+> Alias: `/plan help`
 
-You can find aliases of the commands by adding a ? to the end of the command.
+### `/plan inspect [playername]`
 
-Subcommand | Description
--- | --
-`inspect [player]` | Refreshes the player page and gives the user a link to /player page, if no player is specified the command user is used.
-`qinspect [player]` | Similar to inspect but displays some of the data in game.
-`search <text>` | Search for a playername. Displays all matching (Ignore case) usernames.
-`players`| Gives the user link to the /players page
-`analyze [server/id]` | Performs analysis of a server and gives the user a link to /server page, if no server/id is specified current server is used.
-`network`| Gives the user link to the /network page, if not using Bungee displays analysis page without refreshing it.
-`webuser`| More below
-`register <password> [name] [lvl]` | Registers a new web user to be used on HTTPS login prompt
-`info`| Checks the version of plan and displays database in use
-`reload`| Reloads the plugin
-`manage`| More below
-`status [timings]` | Displays AbstractPluginFramework information about the plugin. If given timings as argument displays Benchmark results
+> **Permission:** plan.inspect, [plan.inspect.other]
+>
+> Displays link to player's Player page. Refreshes the web page contents.
+> If [playername] argument is not specified the issuing player's name is used.
+>
+> Alias: `/plan [playername]`
 
-### webuser
+### `/plan qinspect [playername]`
 
-`/plan webuser <subcmd>`
+> **Permission:** plan.qinspect, [plan.qinspect.other]
+>
+> Displays information about the player in game
 
-Subcommand | Description
--- | --
-`register <password> [name] [lvl]` | Registers a new web user to be used on HTTPS login prompt
-`level `| Information about the lvl argument for register
-`list `| Lists registered web users
-`check <username>` | Checks specific web user if it exists
-`delete <username>` | Deletes a web user if it exists
+### `/plan analyze [server]`
 
-### manage
+> **Permission:** plan.analyze
+>
+> Displays link to the Server page. Refreshes Analysis results
+> If [server] argument is not given the current server is analysed.
+>
+> Alias: `/plan a`, `/plan analyse`, `/plan analysis`
 
-`/plan manage <subcmd>`
+### `/plan search [arg]`
+
+> **Permission:** plan.search
+>
+> Displays player names that match the search argument.
+> For example: '1122' - Rsl1122, Du1122de
+
+### `/plan reload`
+
+> **Permission:** plan.reload
+>
+> Restarts the plugin
+
+### `/plan info`
+
+> **Permission:** plan.info
+>
+> Information about the plugin: Current version, update availability, database in use
+
+### `/plan manage <subcommand>`
+
+> **Permission:** plan.manage
+>
+> Manage the plugin: Database, Bungee connection, Features
+>
+> Alias: `/plan m <subcommand>`
 
 Subcommand | Description
 -- | --
@@ -81,7 +103,34 @@ Subcommand | Description
 `import <plugin>/list [import args]` | Used to import data from elsewhere, currently only supports `offline` as argument
 `disable <feature>` | Used to temporarily disable a feature until next plugin reload. Currently only takes `kickcount` as argument.
 
-## Permission Groups:
+### `/plan register <password> [username] [permission level]`
+
+> **Permission:** `<none>` / [plan.webmanage]
+>
+> Registers a new web user, for the current player or for another user.
+> Shortcut alias for `/plan webuser register`
+>
+> If registering for current player the permission level is determined by the permissions the player has.
+>
+> See [HTTPS Set up](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/SSL-Certificate-%28HTTPS%29-Set-Up) for more info about web users.
+
+### `/plan webuser <subcommand>`
+
+> **Permission:** plan.webmanage
+>
+> Manage web users.
+>
+> Alias: `/plan web <subcommand>`
+
+Subcommand | Description
+-- | --
+`register <password> [name] [lvl]` | Registers a new web user to be used on HTTPS login prompt
+`level `| Information about the lvl argument for register
+`list `| Lists registered web users
+`check <username>` | Checks specific web user if it exists
+`delete <username>` | Deletes a web user if it exists
+
+# Permission Groups:
 
 **plan.basic**
 - plan.?
