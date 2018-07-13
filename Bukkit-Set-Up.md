@@ -5,33 +5,79 @@ This is the Set-Up tutorial for Standalone Bukkit servers. If you're installing 
 
 ## Setting up Plan on a Sponge/Bukkit based server
 
-1. Place the .jar to the mods/plugins folder and restart the server
-2. After the Config file is created please make sure to change the WebServer.Port to desired Port
-3. Open the port in your firewall (If you're using one), so that the webserver can be accessed using the server IP.
-4. After setting the port, reload the plugin.
-5. (Optional) To protect the website with a Login-prompt [[Set up SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
+### Step 1: Install
 
-> Since **4.1.5**:  
-> If at any point the plugin fails to enable, /plan reload should still be accessible.
+Place the .jar to the `plugins`/`mods` folder and restart the server
+
+> If the plugin fails to enable, `/plan reload` is available to restart the plugin after config changes.
+
+### Step 2: Change WebServer Port
+
+Default WebServer Port is **8804**.  
+If 8804 is not available or you want to use another port, change `WebServer.Port` to another value.
+
+```
+WebServer:
+  Port: 8804
+```
+
+**Reload the plugin after changing the port** `/plan reload`  
+Make sure to use a Port that is not designated for another protocol like FTP or Java will fail to bind to the address.
+
+#### Unsure about which port to use?
+
+If you hosting has limited the amount of ports available to you, try contacting their support for assistance.
+
+### Step 3: Open Port from Firewall
+
+If you are using a firewall, make sure that the port you selected in the last step is open.
+
+How to do this depends on the operating system and firewall program you have installed.
+
+- [Windows Server 2012](https://support.rackspace.com/how-to/managing-the-windows-server-2012-firewall/)
+- [Windows 10](http://www.tomshardware.co.uk/faq/id-3114787/open-firewall-ports-windows.html)
+- [Linux/Debian iptables](https://wiki.debian.org/iptables)
+- [Linux/Debian/Ubuntu uwf](https://wiki.debian.org/Uncomplicated%20Firewall%20%28ufw%29)
+
+If you don't control your firewall, please contact your hosting for support on getting a port open that supports HTTP or HTTPS.
+
+### Step 5: (Optional) Protect the Website with a Login Prompt
+
+In order to enable user authentication, HTTPS set up is required.  
+This requires a Certificate to be installed in a Java Keystore:
+
+- [[How to set up SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
+
+How to create users is also covered by the linked tutorial.
 
 ## Possible additional set up
 ### Sponge
 
-On Sponge WebServer is disabled by default, enable it with `WebServer.DisableWebServer: false`  
-Geolocation is also disabled by default, enable it with `Data.Geolocations: true`
+**On Sponge WebServer & Geolocation gathering is disabled by default**, enable it with `WebServer.DisableWebServer: false`  
+Geolocation can be enabled with `Data.Geolocations: true`
 
 ### Empty IP in server.properties
-If IP in your server.properties is empty, you should change `Commands.AlternativeIP`to an address or IP that points to the server. After setting this set `Commands.AlternativeIP.Enabled`to true.
+If IP in your server.properties is empty, you should change `Commands.AlternativeIP.Link`to an address or IP that points to the Plan WebServer.  
+For example if you connect to your server with play.address.net:25565 change it to `play.address:%port%`
 
-For example if you connect to your server with play.address.net:25565 change `Commands.AlternativeIP` to `play.address:%port%`
-(**Leave %port% as it is**) You can also create another CNAME entry that points directly to the Plan WebServer Port (e.g. plan.address.net)
+After setting this set `Commands.AlternativeIP.Enabled`to true.
+
+```
+Commands:
+  AlternativeIP:
+    Enabled: true
+    Link: play.address.net:%port%
+```
+
+> **%port%** is a placeholder that is automatically replaced with `WebServer.Port`.  
+> You don't need to replace it unless you set up a routing rule on your domain.
 
 ### MySQL
 Create a new database in your MySQL with `CREATE DATABASE _dbname_` and change the settings in the Plan config.
 
 If you're using phpMyAdmin: [Creating a new Database on phpMyAdmin](http://webvaultwiki.com.au/Default.aspx?Page=Create-Mysql-Database-User-Phpmyadmin&NS=&AspxAutoDetectCookieSupport=1)
 
-*If MySQL connection fails on plugin startup the plugin is disabled*
+*If MySQL connection fails on plugin startup the plugin is disabled. You can restart it with /plan reload after changing the config.*
 
 ### Pterodactyl users
 
