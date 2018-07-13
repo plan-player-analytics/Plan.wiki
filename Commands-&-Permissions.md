@@ -5,7 +5,7 @@
 - [Permissions Enum](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/Permissions.java)
 
 This page is an in depth documentation of all permissions & commands.  
-Page version: **4.3.2**
+Page version: **4.3.3**
 
 # Commands & Related permissions
 
