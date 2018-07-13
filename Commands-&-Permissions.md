@@ -7,6 +7,13 @@
 This page is an in depth documentation of all permissions & commands.  
 Page version: **4.3.3**
 
+### Contents
+
+- Commands & Related permissions
+- Plan Commands
+- PlanBungee Commands
+- Permission Node Groups
+
 # Commands & Related permissions
 
 Command | Permission | Default 
