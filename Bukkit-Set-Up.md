@@ -84,7 +84,7 @@ If you're using phpMyAdmin: [Creating a new Database on phpMyAdmin](http://webva
 
 ### Pterodactyl users
 
-In order to access the Plan WebServer running on the Minecraft server, you need to add additional allocations for the port.
+In order to access the Plan WebServer running on the Minecraft server, you need to [add additional allocations for the port](https://pterodactyl-guides.readme.io/docs/allocating-ips-and-ports-to-a-node).
 
 ### Azure or similar service
 
