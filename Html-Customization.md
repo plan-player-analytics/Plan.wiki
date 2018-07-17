@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/vQyow.jpg)
+![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Html Customization
 
 > Since **4.1.7** a File diff tool branch has been created & can be used for diffs on GitHub.  
