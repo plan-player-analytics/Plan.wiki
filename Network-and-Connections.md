@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/vQyow.jpg)
+![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Network and Connections
 
 This wiki article attempts to give some insight on how Plan works on networks with more than one server.
