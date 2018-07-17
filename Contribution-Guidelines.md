@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/vQyow.jpg)
+![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Contribution Guidelines
 
 If you wish to contribute to the project, you can create Issue reports or open a code Pull Request.  
