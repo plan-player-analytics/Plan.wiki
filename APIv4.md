@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/vQyow.jpg)
+![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Plan API
 
 This page is about the API that is available in **version 4.1.5** and above, mainly how to register data from your plugin to be displayed on the website.
