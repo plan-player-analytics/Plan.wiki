@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/vQyow.jpg)
+![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Localization
 
 This article will tell you how you can change the messages seen in the plugin.
