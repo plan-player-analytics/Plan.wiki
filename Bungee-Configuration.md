@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/vQyow.jpg)
+![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Bungee Configuration
 
 This page is about the **Bungee** *config.yml* file and the various settings it provides.  
