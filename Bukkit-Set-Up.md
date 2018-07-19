@@ -53,6 +53,10 @@ This requires a Certificate to be installed in a Java Keystore:
 
 How to create users is also covered by the linked tutorial.
 
+### Get a link to the website
+
+After installation you can use `/plan analyze` command to get a link to the website.
+
 ## Possible additional set up
 ### Sponge
 
