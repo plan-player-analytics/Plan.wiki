@@ -2,7 +2,7 @@
 
 This page is a suggestion to add to your Privacy Policy in order to disclose what data is being gathered about a user under GDPR.
 
-Page version: **4.3.0**
+Page version: **4.4.3**
 
 ## Draft
 
@@ -30,6 +30,7 @@ What Player Analytics gathers about you (Linked to UUID):
   - Time information about being AFK
   - How many mobs were killed
   - How many deaths occurred
+  - Ping information for 2 weeks
   - Player kills (Linked to user), time and weapon item name.
 - How many players were online when you joined for the first time
 - How many messages you sent before logging out the first time
