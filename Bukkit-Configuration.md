@@ -78,7 +78,7 @@ KeepInactivePlayersForDays | 180 | After this number of days the data of a playe
 ## Customization
 Setting | Default | Description
 -- | -- | --
-UseServerTime | true | Force HighCharts to use Server TimeZone
+UseServerTime | true | Attempt to use Server TimeZone everywhere. Depends on JVM Time, which is determined when server is started
 Display.SessionsAsTable | false | Replaces Session Harmonica with a Table
 Display.LargestWorldPercInSessionTitle | false | Adds most used world, eg world (94.65%) to the Session Accordion headers (Similar to session table)
 OrderWorldPieByPercentage | false | By Default WorldPie is ordered alphabetically, colors are still determined alphabetically.
