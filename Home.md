@@ -12,6 +12,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[Possible GDPR Privacy Policy section]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
+  - [[Architectural Decision Records]]
 
 ## Tutorials
 ### Configuration
