@@ -1,7 +1,7 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Architectural Decision Records
 
-This page attempts to cover how the project has progressed to where it is today, decisions made along the way that have shaped the development to better or worse & contributions made by other people.
+This page attempts to cover how the project has progressed to where it is today, decisions made along the way that have shaped the development to better or worse.
 
 It has been made so that new developers can more easily work on the project. The dates reflect time of development spent on the versions next to them.
 
