@@ -5,6 +5,7 @@
 - [[Network and Connections]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
+  - [[Architectural Decision Records]]
 
 ## Tutorials
 ### Configuration
