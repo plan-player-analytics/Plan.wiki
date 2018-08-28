@@ -1,17 +1,19 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Project Set-Up
 
-## Fork the Plan repository & Clone that repository to your workstation.
+### 1. Fork the Plan repository & Clone that repository to your workstation.
 
 Here is a [Tutorial](https://help.github.com/articles/fork-a-repo/).
 
-## Run Maven install goal for PlanPluginBridge
+### 2. Run Maven install goal for PlanPluginBridge
 
-- Locate `PlanPluginBridge.jar` in the repository you just cloned. It is in `<repository-root>/PlanPluginBridge/`-folder.
-- Run a Maven goal: `mvn install:install-file -Dfile=<path-to-PlanPluginBridge.jar>`  
+2.1. Locate `PlanPluginBridge.jar` in the repository you just cloned. It is in `<repository-root>/PlanPluginBridge/`-folder.
+
+2.2. Run a Maven goal: `mvn install:install-file -Dfile=<path-to-PlanPluginBridge.jar>`  
 This will install the plugin bridge into your local maven repository. The PluginBridge is a separate jar in order to reduce the dependencies that are required to work on the project.  
 You can check [.travis.yml](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/.travis.yml) for up to date install command
-- Rest of the dependencies should be downloaded automatically and you can start working on the project.
+
+2.3. Rest of the dependencies should be downloaded automatically and you can start working on the project.
 
 > Depending on your IDE there might be additional requirements to work on a Maven project. Check the IDE documentation on how to open a Maven project if you're having trouble.
 
