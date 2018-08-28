@@ -7,7 +7,7 @@ It has been made so that new developers can more easily work on the project. The
 
 
 This page was first written on **23.08.2018**, so decisions made before that are post fact.  
-Last Modified: **23.08.2018**
+Last Modified: **28.08.2018**
 
 ### 1.0.0 - 1.6.2 (1st - 27th December 2016)
 
@@ -254,9 +254,12 @@ Impact: More reliable database changes from version to version, allows patching 
 
 ### 4.5.0 (11 August 2018 - ?)
 
-**Development Goal:** Remove usage of Bungee - Bukkit connection requirement  
 **Development Goal:** Remove use of `getInstance` methods
 
 **Architectural Decision:** Dependency Injection: [Dagger](https://google.github.io/dagger/users-guide)
 
-Impact: Removal of `getInstance` methods is easy because Plan is already split into module like "Systems". Some cyclic dependencies exist.
+Impact: Code will be easier to maintain because class dependencies are clear. Changes revealed many points where Single Responsibility Principle is not followed, which will lead to further refactoring & easier to understand code  down the line.
+
+### Upcoming Goals
+
+**Development Goal:** Remove usage of Bungee - Bukkit connection requirement  
