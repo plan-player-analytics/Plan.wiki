@@ -167,6 +167,13 @@ Impact: Improved performance
 
 Impact: Reduced reliance on BukkitScheduler
 
+**Architectural Decision:** Connection System
+
+In order to provide all server pages of the bukkit servers, a way to get the pages to bungee and requests to bukkit was required. (Since the Server page rendering part was dependent on Bukkit at the time.)
+Plugin messaging channel seemed unreliable due to player online requirement, so decision was made to use the in place WebServer instead.
+
+Impact: Increased set-up complexity
+
 ### 4.0.1 - 4.0.7 (2nd Oct - 13 November 2017)
 
 **Development Goal:** Bugfixes to network functionality
