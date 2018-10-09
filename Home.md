@@ -13,7 +13,6 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
   - [[Architectural Decision Records]]
-- [[Analysis Time Complexity Analysis]]
 
 ## Tutorials
 ### Configuration
