@@ -11,6 +11,7 @@ Main benefit of HTTPS is secure transmission of data, as well as user authentica
   - Creating Java Keystore from Certificate files
   - **What to do if you're unable to obtain a certificate**
     - Green Lock with Cloudflare
+- If behind a Proxy (eg. Nginx, Apache)
 - Registering users after HTTPS is enabled
 
 ## How to configure Plan to use SSL Encryption:
@@ -117,6 +118,17 @@ This removes the need to write “https://” at the beginning of the address.
 **What does this do?**  
 Cloudflare will serve as a layer between your server and the browser.
 If you're using a self signed certificate, all traffic is encrypted. If no certificate is used the connection between the server and Cloudflare is unencrypted.
+
+# If behind a Proxy
+
+If you are running Plan behind a proxy like Nginx or Apache, and would like to use their HTTPS instead of Java Keystore, you can!
+
+You need to set `Certificate.KeyStorePath` to `proxy` and Plan will run HTTP, but give all links and requests like it would be running behind a HTTPS proxy.
+
+> **HOX**  
+> Make sure that Plan AlternativeIP points to your Proxy, and that the proxy points to the Plan webserver.
+>
+> If you enable proxy mode and *are not* running behind a proxy, Plan will likely serve you `403 Forbidden` every time you try to access the page.
 
 # Registering users after HTTPS is enabled
 
