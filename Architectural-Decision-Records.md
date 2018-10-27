@@ -109,8 +109,6 @@ Impact: While great for displaying data of other plugins, this leads to requirem
 
 ### 3.5.2 - 3.5.5 (10th - 26nd July 2017)
 
-23rd July *fuzzlemann* joins development.
-
 **Development Decision** Moved to IntelliJ IDEA as IDE from Netbeans
 
 ### 3.6.0 (26th Jul - 1st August 2017)
@@ -153,7 +151,7 @@ Impact: Hard to change code in the abstraction framework when Plan doesn't work.
 
 Impact: Multiple servers are supported, more join operations in queries. Most of old data has to be discarded due to bad database schema
 
-*fuzzlemann* stops developing Plan, JFrog Artifactory goes down, MySQL testing server goes down
+JFrog Artifactory goes down, MySQL testing server goes down
 
 Impact: It takes a while to get a testing set up back up and running. Testing set up is installed on a laptop.
 
