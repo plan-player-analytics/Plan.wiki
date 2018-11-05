@@ -4,8 +4,7 @@
 This page is about the **Bukkit/Sponge** *config.yml* file and the various settings it provides.  
 For Bungee see [[Bungee Configuration]]
 
-Settings are provided with the Settings Enum class that reads the config.  
-- [Settings class](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/Settings.java)
+- [Default Config](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/resources/config.yml)
 
 Page version: **4.3.2**
 
