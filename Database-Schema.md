@@ -1,6 +1,9 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Database Schema
 
+> **4.6.0 has large schema changes and this page is not yet up to date**  
+> Please be patient as it will take a while to update everything in the wiki.
+
 Schema Version | Plan Version
 -- | -- 
 13 | 4.1.0
