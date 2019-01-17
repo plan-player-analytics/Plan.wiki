@@ -267,8 +267,28 @@ Impact: Code will be easier to maintain because class dependencies are clear. Ch
 
 **Development Decision:** Move to LGPLv3 license from proprietary license
 
-### Upcoming Goals
+### 4.5.1 - 4.5.2 (28 october 2018 - 2 December 2018)
 
 **Development Goal:** Split maven project into multiple modules to improve compile times and reduce artifacts back to one.
+
+**Architectural Decision:** Split project into multiple modules
+
+Impact: All platforms are now packaged into a single jar. Maven does not like Dagger with multi-module builds and testing becomes extremely tedious because `mvn clean package` has to be run before every test run.
+
+### 4.6.0 (3 December 2018 - 17 January 2019)
+
+**Architectural Decision:** Move to Gradle as build system
+
+Impact: Improved IDE compatibility and testing before each commit is now a viable workflow again.
+
+**Development Decision:** Write more tests, especially when reproducing issues.
+
+Impact: Confidence in new code has increased.
+
+### Upcoming Goals
+
+**Development Goal:** Reduce resource usage by optimizing SQL queries
+
+**Development Goal:** Introduce a new Plugin Data API
 
 **Development Goal:** Remove usage of Bungee - Bukkit connection requirement  
