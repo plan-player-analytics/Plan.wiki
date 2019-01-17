@@ -7,8 +7,8 @@ Page Version: **4.6.0** schema img: **4.0.2**
 
 ```
 SHOW TABLES IN Plan;
-+--------------------+
-| Tables_in_Plan     |
++--------------------------+
+| Tables_in_Plan           |
 +--------------------------+
 | plan_commandusages       |
 | plan_ips                 |
