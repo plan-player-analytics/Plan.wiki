@@ -1,19 +1,7 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Database Schema
 
-> **4.6.0 has large schema changes and this page is not yet up to date**  
-> Please be patient as it will take a while to update everything in the wiki.
-
-Schema Version | Plan Version
--- | -- 
-13 | 4.1.0
-11 | 4.0.2 
-10 | 4.0.0
-8 | 3.6.4
-
-This wiki article is about Schema version 10 and beyond.
-
-Page Version: **4.1.4** schema img: **4.0.2**
+Page Version: **4.6.0** schema img: **4.0.2**
 
 ## Tables in Plan database
 
@@ -42,6 +30,8 @@ SHOW TABLES IN Plan;
 ```
 
 ## Table relation
+
+> this image is not up to date
 
 ![Table Relation image](https://raw.githubusercontent.com/Rsl1122/Plan-PlayerAnalytics/master/Plan/Database.jpg)
 
