@@ -3,9 +3,6 @@
 
 This is the Set-Up tutorial for Bungee Networks. If you're installing the plugin on a single Bukkit Server refer to [[Bukkit Set-Up]]
 
-> **4.6.0 has been released, but config settings are not yet up to date.**  
-> Please be patient as it will take a while to update all config references.
-
 ## Steps
 
 1. Create a MySQL Database for Plan
@@ -125,4 +122,4 @@ Make sure to [enable port forwarding on Azure](https://docs.microsoft.com/en-us/
 
 In some rare cases an odd symbol in the bungee config can cause an endless Plan restart loop on the Bukkit server, where Plan keeps restarting after checking the config settings from the Database.
 
-This can be stopped by setting `Bungee-Override.CopyBungeeConfig: false` in the Plan config.
+This can be stopped by setting `Plugin.Configuration.Allow_bungeecord_to_manage_settings: false` in the Plan config.
