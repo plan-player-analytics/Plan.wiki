@@ -3,6 +3,9 @@
 
 This is the Set-Up tutorial for Standalone Bukkit servers. If you're installing the plugin on a Bungee network refer to [[Bungee Set-Up]]
 
+> **4.6.0 has been released, but config settings are not yet up to date.**  
+> Please be patient as it will take a while to update all config references.
+
 ## Setting up Plan on a Sponge/Bukkit based server
 
 ### Step 1: Install
