@@ -3,6 +3,9 @@
 
 This is the Set-Up tutorial for Bungee Networks. If you're installing the plugin on a single Bukkit Server refer to [[Bukkit Set-Up]]
 
+> **4.6.0 has been released, but config settings are not yet up to date.**  
+> Please be patient as it will take a while to update all config references.
+
 ## Steps
 
 1. Create a MySQL Database for Plan
