@@ -25,10 +25,10 @@ Main benefit of HTTPS is secure transmission of data, as well as user authentica
 
 Config.Setting | Description
 ------------------- | ---------------
-Certificate.KeyStorePath | Java keystore filename in /plugins/Plan/ folder or the absolute path to the file if the certificate is placed elsewhere.
-Certificate.KeyPass | The password of the certificate
-Certificate.StorePass | The password of the keystore
-Certificate.Alias | The alias of the keystore
+SSL_certificate.KeyStore_path| Java keystore filename in /plugins/Plan/ folder or the absolute path to the file if the certificate is placed elsewhere.
+SSL_certificate.Key_pass| The password of the certificate
+SSL_certificate.Store_pass| The password of the keystore
+SSL_certificate.Alias | The alias of the keystore
 
 # Obtaining a Java Keystore File
 
@@ -92,10 +92,10 @@ Set the config settings as follows so that the Certificate works.
 
 Config.Setting | Value
 ------------------- | ---------------
-Certificate.KeyStorePath | Cert.keystore
-Certificate.KeyPass | MnD3bU5HpmPXag0e
-Certificate.StorePass | wDwwf663NLTm73gL
-Certificate.Alias | DefaultPlanCert
+SSL_certificate.KeyStore_path| Cert.keystore
+SSL_certificate.Key_pass| MnD3bU5HpmPXag0e
+SSL_certificate.Store_pass| wDwwf663NLTm73gL
+SSL_certificate.Alias| DefaultPlanCert
 
 Self signed certificates cause browsers to display security warning:  
 ![Certificate Warning](http://puu.sh/wY5Gs/91883c1ced.jpg)
