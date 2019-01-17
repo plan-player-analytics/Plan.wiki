@@ -1,6 +1,9 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # External WebServer Use
 
+> **4.6.0 has been released, but config settings are not yet up to date.**  
+> Please be patient as it will take a while to update all config references.
+
 Plan offers some **limited support** for use with an external WebServer running on the same machine as the minecraft server. (And possibly another machine if network mounted drives are available)
 
 This is done by exporting the HTML files whenever Analysis or a command like /plan inspect is run.  
