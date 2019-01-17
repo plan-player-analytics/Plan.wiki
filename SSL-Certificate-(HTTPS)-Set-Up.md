@@ -4,6 +4,9 @@
 This tutorial attempts to guide you through setting up HTTPS on Plan.  
 Main benefit of HTTPS is secure transmission of data, as well as user authentication when viewing the web pages.
 
+> **4.6.0 has been released, but config settings are not yet up to date.**  
+> Please be patient as it will take a while to update all config references.
+
 ### Contents
 - Configuration
 - Obtaining a Java Keystore file
