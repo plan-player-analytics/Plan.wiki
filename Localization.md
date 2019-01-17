@@ -4,6 +4,9 @@
 This article will tell you how you can change the messages seen in the plugin.
 (Introduced in version 2.5.0 & Revamped in 3.6.2)
 
+> **4.6.0 has been released, but config settings are not yet up to date.**  
+> Please be patient as it will take a while to update all config references.
+
 By Default Plan uses internal Locale found inside Locale.java (Config setting: default)
 
 - [Locale](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/locale/Locale.java)
