@@ -1,7 +1,7 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Bukkit/Sponge Configuration
 
-> **4.6.0 has been released, but config settings are not yet up to date.**
+> **4.6.0 has been released, but config settings are not yet up to date.**  
 > Please be patient as it will take a while to update all config references.
 
 This page is about the **Bukkit/Sponge** *config.yml* file and the various settings it provides.  
