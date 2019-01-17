@@ -1,6 +1,9 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Project Set-Up
 
+> **4.6.0 uses Gradle for building**  
+> This page is out of date, Please be patient as it will take a while to update all wiki pages.
+
 Page version: **4.5.2**
 
 1. Fork the Plan repository & Clone that repository to your workstation.  
