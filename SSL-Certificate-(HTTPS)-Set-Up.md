@@ -134,7 +134,7 @@ You need to set `Certificate.KeyStorePath` to `proxy` and Plan will run HTTP, bu
 
 To access the web page after enabling HTTPS, you need a Web user.
 
-Web users are registered via `/plan web register`-command (Alias `/plan register`)
+Web users are registered via `/plan(bungee) web register`-command (Alias `/plan register`)
 
 What pages you can access depends on the permission level of the user.
 All players can register a user in game - their level depends on their permissions.
