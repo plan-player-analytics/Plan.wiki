@@ -65,7 +65,7 @@ Geolocations | true | Enable Geolocation gathering
 
 Setting | Default (Unit) | Description
 -- | -- | --
-Use_server_timezone | true | Attempt to use Server TimeZone everywhere. Depends on JVM Time, which is determined when server is started
+Use_server_timezone | true | Attempt to use Server TimeZone everywhere. Depends on JVM Time, which is determined when server is started. False will use UTC
 Delays.Ping_server_enable_delay | 300 (SECONDS) | Delay from server start before Ping is started to be gathered.
 Delays.Ping_player_join_delay | 30 (SECONDS) | Delay from player login before Ping is started to be gathered.
 Thresholds.AFK_threshold | 3 (MINUTES) | Idle time before Plan considers a player afk
