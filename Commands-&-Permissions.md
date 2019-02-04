@@ -125,11 +125,11 @@ All commands take a `?` after the command to display Aliases and more informatio
 
 Subcommand | Description
 -- | --
-`move <fromDB> <toDB> [-a]` | Move data between databases, only with local database settings for sqlite/mysql, arguments can be sqlite/mysql
-`backup <DB>` | Backups a database to a new SQLite .db file, DB can be sqlite/mysql
-`restore <Filename.db> <dbTo> [-a]` | Restore a backup created with backup command, dbTo can be sqlite/mysql
+`move <fromDB> <toDB> [-a]` | Move data between databases, only with local database settings for sqlite/h2/mysql, arguments can be sqlite/mysql/h2
+`backup <DB>` | Backups a database to a new SQLite .db file, DB can be sqlite/mysql/h2
+`restore <Filename.db> <dbTo> [-a]` | Restore a backup created with backup command, dbTo can be sqlite/mysql/h2
 `remove <player> [-a]` | Removes specific player's data from the active database.
-`hotswap <DB>` | Used to quickly swap between sqlite and mysql after a move for example
+`hotswap <DB>` | Used to quickly swap between sqlite, h2 & mysql after a move for example
 `clear <DB> [-a]` | Clears one of the active databases completely
 `setup <BungeeAddress>` | Used to setup Bungee, more [Here](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Bungee-Set-Up#set-up-bukkit-bungee-connection)
 `con` | Debug connections by attempting a connection to and from each webserver address in the database
