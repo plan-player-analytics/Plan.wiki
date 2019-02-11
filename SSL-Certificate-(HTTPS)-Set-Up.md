@@ -9,6 +9,9 @@ Main benefit of HTTPS is secure transmission of data, as well as user authentica
 - Obtaining a Java Keystore file
   - Obtaining Certificate from Let's Encrypt
   - Creating Java Keystore from Certificate files
+    - Creating empty keystore file
+    - Importing from .pem format
+    - Importing from .crt format
   - **What to do if you're unable to obtain a certificate**
     - Green Lock with Cloudflare
 - If behind a Proxy (eg. Nginx, Apache)
@@ -47,7 +50,7 @@ Remove the dummy entry to have an empty keystore:
 Enter keystore password: STOREPASS
 ```
 
-**Turn Certificate files (.pem) into PKCS12 format (.p12)**:
+#### Turn Certificate files (.pem) into PKCS12 format (.p12):
 
 Create the .p12 file first  
 for example `touch /etc/letsencrypt/live/<domain>/pkcs.p12 `
@@ -66,7 +69,7 @@ Creating a new file on a FTP client may create a new text file, which will cause
 
 `tlskeyalias`: This is required by java so that it can fetch the correct certificate from the keystore. A single word with only lowercase letters is recommended to avoid possible issues.
 
-**Import the certificate (.p12 format) to the keystore:**  
+#### Import the certificate (.p12 format) to the keystore:  
 ```
 > keytool -importkeystore 
 -deststorepass <storepassword> 
@@ -76,6 +79,16 @@ Creating a new file on a FTP client may create a new text file, which will cause
 -srcstoretype PKCS12 
 -srcstorepass <keypassword> 
 -alias <tlskeyalias>
+```
+
+#### (Alternative) Import the certificate (.crt format) to the keystore: 
+```
+keytool -import 
+-alias <tlskeyalias> 
+-file cert_file.crt 
+-keypass <keypassword>  
+-keystore Cert.jks 
+-storepass <storepassword> 
 ```
 
 You're all set, now just set the config settings for Plan to the values you used. :)
