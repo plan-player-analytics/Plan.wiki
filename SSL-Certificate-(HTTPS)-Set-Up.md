@@ -11,7 +11,7 @@ Main benefit of HTTPS is secure transmission of data, as well as user authentica
   - Creating Java Keystore from Certificate files
     - Creating empty keystore file
     - Importing from .pem format
-    - Importing from .crt format
+    - (Alternative) Importing from .crt format
   - **What to do if you're unable to obtain a certificate**
     - Green Lock with Cloudflare
 - If behind a Proxy (eg. Nginx, Apache)
