@@ -157,5 +157,5 @@ Level | Can access | When registering in game
 -- | -- | --
 0 | Every page | Requires `plan.analyze` permission or 0 as command argument
 1 | /players page and /player/name pages | Requires `plan.inspect.other` permission or 1 as command argument
-2 | /player/webusername page | Requires `plan.inspect` permisison or 2 as command argument
+2 | /player/webusername page | Requires `plan.inspect.base` permisison or 2 as command argument
 100 | nothing | If player has no permissions they are given this level
