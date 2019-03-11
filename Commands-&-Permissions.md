@@ -19,9 +19,9 @@ Page version: **4.4.0**
 Command | Permission | Default 
 --- | ---- | ------ 
 `/plan` | plan.? | true 
-`/plan inspect` | plan.inspect | true 
+`/plan inspect` | plan.inspect.base | true 
 `/plan inspect [player]` | plan.inspect.other | OP 
-`/plan qinspect` | plan.qinspect | OP 
+`/plan qinspect` | plan.qinspect.base | OP 
 `/plan qinspect [player]` | plan.qinspect.other | OP 
 `/plan analyze` | plan.analyze | OP 
 `/plan search [argument]` | plan.search | OP 
@@ -50,7 +50,7 @@ All commands take a `?` after the command to display Aliases and more informatio
 
 ### `/plan inspect [playername]`
 
-> **Permission:** plan.inspect, [plan.inspect.other]
+> **Permission:** plan.inspect.base, [plan.inspect.other]
 >
 > Displays link to player's Player page. Refreshes the web page contents.
 > If [playername] argument is not specified the issuing player's name is used.
@@ -59,7 +59,7 @@ All commands take a `?` after the command to display Aliases and more informatio
 
 ### `/plan qinspect [playername]`
 
-> **Permission:** plan.qinspect, [plan.qinspect.other]
+> **Permission:** plan.qinspect.base, [plan.qinspect.other]
 >
 > Displays information about the player in game
 
