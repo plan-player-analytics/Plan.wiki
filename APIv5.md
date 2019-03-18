@@ -269,6 +269,7 @@ public String petName(UUID playerUUID) {...}
 Example usage:
 ```
 @InvalidateMethod("oldMethodName")
+@PluginInfo(...)
 public class YourExtension implements DataExtension {
    @BooleanProvider(...)
    public boolean newMethodName(UUID playerUUID) {...}
