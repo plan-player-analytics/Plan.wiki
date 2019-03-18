@@ -249,7 +249,7 @@ public class YourExtension implements DataExtension {
 
 ### `@Conditional`
 
-**Specialilty:** Control execution of another method. If the provided `boolean` is `false` the method with `@Conditional` annotation is not called.
+**Specialilty:** Control execution of another methods. If the provided `boolean` is `false` the method with `@Conditional` annotation is not called.
 
 Example usage:
 ```
