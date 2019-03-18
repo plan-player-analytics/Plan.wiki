@@ -38,7 +38,7 @@ This makes it easier for users to reason about their server.
 DataExtension yourExtension = new YourDataExtensionImplementation();
 try {
 
-    ExtensionService.getInstance().register(dataExtension);
+    ExtensionService.getInstance().register(yourExtension);
 
 } catch (NoClassDefFoundError planIsNotInstalled) {
     // Plan is not installed, handle exception
