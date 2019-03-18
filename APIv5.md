@@ -233,6 +233,7 @@ Example usage:
 )
 @TabInfo(tab* = "Second Tab")
 @TabOrder({"Economy", "Second Tab"})
+@PluginInfo(...)
 public class YourExtension implements DataExtension {
 
     @BooleanProvider(text = "Has Pet")
