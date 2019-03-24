@@ -394,3 +394,7 @@ Warnings:
 
 - An annotation String `<variable>` is over 50 characters (Or over 150 if `description`)
 - Method name is over 50 characters (Used as an identifier for storage)
+
+## API in action
+
+If you would like to see how the API is being used in built in plugin support, [check out implementations in repositories that start with Extension](https://github.com/plan-player-analytics)
