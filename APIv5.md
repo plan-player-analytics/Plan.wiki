@@ -1,7 +1,7 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Plan API version 5
 
-> This API is still under development and some things might not be completely available yet.  
+> This API is still under development and special providers are not available yet.  
 
 This page is about API that will be available in **version 4.8.0** and above.  
 API can be called on all platforms.
