@@ -1,1 +1,1 @@
-I am a footer... Thanks
+[Wiki index](https://github.com/plan-player-analytics/Plan/wiki)
