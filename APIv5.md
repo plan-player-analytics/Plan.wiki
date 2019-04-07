@@ -10,7 +10,6 @@ A way to identify what API version is being provided will be available in the ne
 API module Version | Plan Version
 -- | --
 0.0.3 | 4.8.0
-0.0.4 | Not released yet
 
 ## DataExtension API
 
