@@ -1,6 +1,6 @@
 ## Documentation
 - [Javadocs](https://rsl1122.github.io/Plan-PlayerAnalytics/)
-- [[API|APIv4]]
+- [[API|APIv5]]
 - [[Database Schema]]
 - [[Network and Connections]]
 - [[Contributing to the Project|Contribution Guidelines]]
