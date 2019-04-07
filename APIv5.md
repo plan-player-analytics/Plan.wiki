@@ -7,6 +7,11 @@ Currently the API is limited to DataExtension API, but eventually it will contai
 
 A way to identify what API version is being provided will be available in the next update for the API.
 
+API module Version | Plan Version
+-- | --
+0.0.3 | 4.8.0
+0.0.4 | Not released yet
+
 ## DataExtension API
 
 - [Documentation for DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
