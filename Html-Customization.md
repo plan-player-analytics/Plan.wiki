@@ -7,7 +7,7 @@
 The html web pages of the plugin can be completely customized.
 The way you do this is by copying and editing the files from Plan.jar into **/plugins/Plan/web/**-folder.
 
-This is done by copying the files from `<jar>/assets/Plan/web/` to `<server>/plugins/Plan/web/` (or `/config/Plan/web/`on Sponge)
+This is done by copying the files from `<jar>/assets/Plan/web/` to `<server>/plugins/Plan/web/` (or `/config/Plan/web/`on Sponge) and modifying them.
 
 This means that you can add a links to important pages related to your server, change layout to some extent and more customization than bare config settings allow.
 
