@@ -14,7 +14,7 @@ This means that you can add a links to important pages related to your server, c
 ### Currently supported files:
 
 Everything inside the web folder inside the jar:
-- [Web Resources](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/Plan/common/src/main/resources/web)
+- [Web Resources](https://github.com/plan-player-analytics/Plan/tree/master/Plan/common/src/main/resources/assets/plan/web)
 
 Please note that [[Themes]] function by replacing default color variables in the .css and .html files and changing them may break the functionality.
 
