@@ -39,11 +39,11 @@ https://bintray.com/rsl1122/Plan-repository/Plan-API
 
 Remember to add `"Plan"` as a softdependency to your plugin information (plugin.yml / Plugin annotation).
 
-</details>
-
 > All Plan API related things should be done in it's own class to avoid NoClassDefFoundError if Plan is not installed. 
 
-## Checking if some capability of the API is available
+</details>
+
+## Checking that needed capabilities of the API are available
 
 > This section is about API v0.0.4 which is set for release with 4.8.2
 
