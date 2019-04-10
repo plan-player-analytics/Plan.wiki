@@ -6,6 +6,8 @@
 This page is about API that is available in **version 4.8.0** and above.  
 API can be called on all platforms.
 
+This API requires `DATA_EXTENSION_VALUES` capability.
+
 ### Table of contents
 
 - [Dependency information](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/APIv5#dependency-information)
@@ -21,9 +23,6 @@ API can be called on all platforms.
   - API in Action
 
 ## Dependency information
-
-> The API is still under heavy development and details might be subject to change,  
-use at your own risk.
 
 Plan API is distributed via Bintray repository:
 ```
@@ -392,7 +391,7 @@ These annotations can be used to add information structures. They might have dif
 
 ### `@GroupProvider`
 
-> `@GroupProvider` will be included in the second update for DataExtension API.
+> `@GroupProvider` will be included in a future update for DataExtension API.
 
 **Speciality:** Multiple `Group`s the player is in. Any providers with `Group` parameter will be called with the groups that this method provides.
 
@@ -440,6 +439,8 @@ public String[] playerJobs(UUID playerUUID) {...}
 > `@TableProvider` will be included in the second update for DataExtension API.
 
 **Speciality:** Table structures. 
+
+- Requires `DATA_EXTENSION_TABLES` capability
 
 <details>
 <summary>Limitations</summary>
