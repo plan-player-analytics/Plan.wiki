@@ -1,6 +1,7 @@
 ## Documentation
 - [Javadocs](https://rsl1122.github.io/Plan-PlayerAnalytics/)
 - [[API|APIv5]]
+  - [DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
 - [[Database Schema]]
 - [[Network and Connections]]
 - [[Contributing to the Project|Contribution Guidelines]]
