@@ -71,8 +71,11 @@ class ClassWhereYouDoAllPlanThings {
 
 </details>
 
-- If something requires a Capability, it is mentioned in the documentation on this wiki.
-- Capability names can be found in `api-module/com.djrapitops.plan.capability.Capability` enum. (Please note that this class is package private to avoid direct calls that might lead to NoSuchFieldError.)
+If something requires a Capability, it is mentioned in the documentation on this wiki like this:
+
+> Requires `DATA_EXTENSION_TABLES` capability
+
+Capability names can be found in `api-module/com.djrapitops.plan.capability.Capability` enum. (Please note that this class is package private to avoid direct calls that might lead to NoSuchFieldError.)
 
 ## Listening for Plan reloads
 
