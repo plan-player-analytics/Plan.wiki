@@ -113,4 +113,4 @@ Older API is still available on the plugin, although it requires manual installa
 > **Deprecation Warning**  
 > Plan API will be deprecated in the near future. While it will still be available, its functionality will be routed to the new APIs when it becomes possible.  
 > The old API has not been stable in the past, and stability of the old API can not be guaranteed in the future, hence the deprecation.
-> PluginData API is eventually to be replaced by the DataExtension API, so it is not recommended to implement new users of this API. 
+> PluginData API is eventually to be replaced by the DataExtension API, so it is not recommended to implement new things using the old API
