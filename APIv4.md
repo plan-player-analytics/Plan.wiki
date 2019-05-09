@@ -1,6 +1,13 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Plan API
 
+> **Deprecation notice**
+> 
+> This part of the API is deprecated, and some of it's functionality may not be present in a future version.
+> Last non deprecated version with this API is 4.7.2 and above that it is deprecated.
+> 
+> The users of PluginData API are encouraged to migrate to [DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API) as soon as possible.
+
 This page is about the API that is available in **version 4.1.5** and above, mainly how to register data from your plugin to be displayed on the website.
 
 API can be called on Bukkit & Bungee.
