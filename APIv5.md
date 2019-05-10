@@ -3,14 +3,6 @@
 
 Welcome to using Plan API v5.
 
-Currently the API is limited to DataExtension API, but eventually it will contain a few services.
-
-A way to identify what API version is being provided will be available in the next update for the API.
-
-API module Version | Plan Version
--- | --
-0.0.3 | 4.8.0
-
 <details>
 <summary>API module dependency information</summary>
 
