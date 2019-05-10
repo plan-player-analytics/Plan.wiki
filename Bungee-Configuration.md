@@ -6,7 +6,7 @@ For Bukkit see [[Bukkit Configuration]]
 
 - [Default Config](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/common/src/main/resources/bungeeconfig.yml)
 
-Page version: **4.7.2**
+Page version: **4.8.2**
 
 # Settings
 
@@ -57,6 +57,7 @@ External_Webserver_address| https://www.example.address | Address to give to use
 Setting | Default | Description
 -- | -- | --
 Geolocations | true | Enable Geolocation gathering
+Ping | true | Enable ping gathering
 
 ## Time
 
@@ -72,7 +73,10 @@ Thresholds.AFK_threshold | 3 (MINUTES) | Idle time before Plan considers a playe
 Thresholds.Activity_index.Login_threshold | 2 | Sessions/Week required to be considered Active by Activity Index
 Thresholds.Activity_index.Playtime_threshold | 30 (MINUTES) | Playtime/Week to be considered Active by Activity Index
 Thresholds.Remove_inactive_player_data_after | 180 (DAYS) | How many days player has to not log in to be removed from the database
+Thresholds.Remove_time_series_data_after | 90 (DAYS) | How many days Players online & Performance data is stored
+Thresholds.Remove_ping_data_after | 14 (DAYS) | How many days Ping data is stored
 Periodic_tasks.Check_DB_for_server_config_files_every | 1 (MINUTES) | How often database is checked for new config files
+Periodic_tasks.Extension_data_refresh_every | 1 (HOURS) | How often server data for DataExtensions is updated
 Periodic_tasks.Clean_caches_every | 10 (MINUTES) | How often data caches are cleaned
 Periodic_tasks.Clean_Database_every | 1 (HOURS) | How often database is cleaned of old data
 
