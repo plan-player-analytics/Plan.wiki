@@ -37,8 +37,6 @@ Remember to add `"Plan"` as a softdependency to your plugin information (plugin.
 
 ## Checking that needed capabilities of the API are available
 
-> This section is about API v0.0.4 which is set for release with 4.8.2
-
 `CapabilityService#hasCapability(String)` allows you to ensure that Plan version on the server has all the API capabilities you need.
 
 <details>
@@ -70,8 +68,6 @@ If something requires a Capability, it is mentioned in the documentation on this
 Capability names can be found in `api-module/com.djrapitops.plan.capability.Capability` enum. (Please note that this class is package private to avoid direct calls that might lead to NoSuchFieldError.)
 
 ## Listening for Plan reloads
-
-> This section is about API v0.0.4 which is set for release with 4.8.2
 
 `CapabilityService#registerEnableListener(Consumer<Boolean>)` can be used to be notified via a callback when Plan reloads.
 
