@@ -19,7 +19,7 @@ To change the messages, only change the parts on the right, left ones are identi
 Some messages in the html pages are not loaded from the text file, and need to be changed seperately.
 This can be done by copying the html files from the .jar to the plugin folder and editing them.
 
-- [Available Locales](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/Plan/common/src/main/resources/locale)
+- [Available Locales](https://github.com/plan-player-analytics/Plan/tree/master/Plan/common/src/main/resources/assets/plan/locale)
 
 ## End
 If you want to help me out with localizing the plugin to your language, you can translate the locale file to your language and send the contents to me in one way:
