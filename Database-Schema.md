@@ -29,11 +29,11 @@ SHOW TABLES IN Plan;
 +--------------------------+
 ```
 
+## Data types
+
 ### Some notes
 
-**plan_server:uuid**: This uuid is ServerUUID, which the server generates the first time the server connects to the database. It uses server properties as the seed and can be found in ServerInfoFile.yml
-
-## Data types
+`plan_servers.uuid`: This uuid is ServerUUID, which the server generates the first time the server connects to the database. It uses server properties as the seed and can be found in ServerInfoFile.yml
 
 ```
 SELECT TABLE_NAME, COLUMN_NAME, DATA_TYPE, CHARACTER_MAXIMUM_LENGTH, COLUMN_DEFAULT FROM information_schema.columns WHERE table_schema = 'Plan';
