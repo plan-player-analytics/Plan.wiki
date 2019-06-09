@@ -1,7 +1,7 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Database Schema
 
-Page Version: **4.6.0** schema img: **4.0.2**
+Page Version: **4.6.0**
 
 ## Tables in Plan database
 
@@ -28,12 +28,6 @@ SHOW TABLES IN Plan;
 | plan_version_protocol    | // Only if ViaVersion or ProtocolSupport is installed as well.
 +--------------------------+
 ```
-
-## Table relation
-
-> this image is not up to date
-
-![Table Relation image](https://raw.githubusercontent.com/Rsl1122/Plan-PlayerAnalytics/master/Plan/Database.jpg)
 
 ### Some notes
 
