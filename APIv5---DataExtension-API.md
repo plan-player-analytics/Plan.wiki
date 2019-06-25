@@ -695,3 +695,5 @@ Warnings:
 ## API in action
 
 If you would like to see how the API is being used in built in plugin support, [check out implementations in repositories that start with Extension](https://github.com/plan-player-analytics)
+
+I don't recommend paying attention to the `ExtensionFactory` classes, since they are used by Plan for creating the `DataExtension` instances when Plan enables. The registration is not automatic.
