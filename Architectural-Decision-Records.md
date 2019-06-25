@@ -7,7 +7,7 @@ It has been made so that new developers can more easily work on the project. The
 
 
 This page was first written on **23.08.2018**, so decisions made before that are post fact.  
-Last Modified: **17.01.2019**
+Last Modified: **25.06.2019**
 
 ### 1.0.0 - 1.6.2 (1st - 27th December 2016)
 
