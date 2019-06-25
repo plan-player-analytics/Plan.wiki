@@ -7,7 +7,6 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[API|APIv5]]
   - [[API v5|APIv5]]
   - [[API v4.1.0|APIv4]]
-  - [[API v3.6.4|APIv3]]
 - [[Database Schema]]
 - [[Network and Connections]]
 - [[Possible GDPR Privacy Policy section]]
