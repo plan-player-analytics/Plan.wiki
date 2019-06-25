@@ -8,9 +8,10 @@ API can be called on all platforms.
 
 This API requires `DATA_EXTENSION_VALUES` capability.
 
+See [APIv5](https://github.com/plan-player-analytics/Plan/wiki/APIv5#plan-api-version-5) for dependency information
+
 ### Table of contents
 
-- [Dependency information](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/APIv5#dependency-information)
 - DataExtension API
   - Getting Started
   - 🔔 [How to register a DataExtension](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#-how-to-register-a-dataextension)
@@ -22,33 +23,6 @@ This API requires `DATA_EXTENSION_VALUES` capability.
   - ❕ [Preventing runtime errors](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/APIv5---DataExtension-API#-preventing-runtime-errors)
     - Implementation violations
   - API in Action
-
-## Dependency information
-
-Plan API is distributed via Bintray repository:
-```
-<repository>
-    <snapshots>
-        <enabled>false</enabled>
-    </snapshots>
-    <id>bintray-rsl1122-Plan-repository</id>
-    <name>bintray</name>
-    <url>https://dl.bintray.com/rsl1122/Plan-repository</url>
-</repository>
-```
-
-```
-<dependency>
-    <groupId>com.djrapitops</groupId>
-    <artifactId>Plan-api</artifactId>
-    <version>...</version>
-</dependency>
-```
-
-Dependency version information can be found here:
-https://bintray.com/rsl1122/Plan-repository/Plan-API
-
-Remember to add `"Plan"` as a softdependency to your plugin information (plugin.yml / Plugin annotation).
 
 # DataExtension API
 
