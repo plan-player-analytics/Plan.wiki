@@ -4,7 +4,7 @@
 This page is about the **Bungee** *config.yml* file and the various settings it provides.  
 For Bukkit see [[Bukkit Configuration]]
 
-- [Default Config](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/common/src/main/resources/bungeeconfig.yml)
+- [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/bungeeconfig.yml)
 
 Page version: **4.8.2**
 
