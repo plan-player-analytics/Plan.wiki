@@ -4,7 +4,7 @@
 This page is about the **Bukkit/Sponge** *config.yml* file and the various settings it provides.  
 For Bungee see [[Bungee Configuration]]
 
-- [Default Config](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/common/src/main/resources/config.yml)
+- [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/config.yml)
 
 Page version: **4.8.2**
 
