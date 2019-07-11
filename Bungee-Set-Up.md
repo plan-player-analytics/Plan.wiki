@@ -33,6 +33,8 @@ Change this to the Address or IP used to connect to your bungee server directly 
 Change these to the settings of the Database you just created.  
 ![2](http://puu.sh/zu9x5/9ccfb5428b.png)
 
+In case Plan starts with MySQL-error about unrecognized timezone, [set up your default timezone for MySQL](https://stackoverflow.com/questions/26515700/mysql-jdbc-driver-5-1-33-time-zone-issue/44720416#44720416)
+
 #### 2.1.3 WebServer.Port
 
 Change to a suitable port and open the port in the firewall.  
