@@ -1,8 +1,8 @@
 # ![Plan Header](https://puu.sh/vQyow.jpg)
 
-This page is a suggestion to add to your Privacy Policy in order to disclose what data is being gathered about a user under GDPR.
+This page is a suggestion to add to your Privacy Policy in order to disclose what data is being gathered about a user under GDPR. Plan no longer stores any personal information, so this addition is not required.
 
-Page version: **4.4.3**
+Page version: **4.8.8**
 
 ## Draft
 
@@ -21,7 +21,7 @@ unless the pseudonymised user data is removed/anonymized before the transfer.
 What Player Analytics gathers about you (Linked to UUID):
 
 - Your UUID (Unique ID) and Player name
-- Hashed IPv4-address and first 16 bits (out of 32) of the IP, as well as Country associated with the IP.
+- First 16 bits (out of 32) of IPv4 addresses, as well as Country associated with the IP.
 - Used display names (Such as those changed with /nick)
 - Date you first joined the server
 - Sessions
@@ -30,11 +30,8 @@ What Player Analytics gathers about you (Linked to UUID):
   - Time information about being AFK
   - How many mobs were killed
   - How many deaths occurred
-  - Ping information for 2 weeks
+  - Ping information (delay to the server)
   - Player kills (Linked to user), time and weapon item name.
-- How many players were online when you joined for the first time
-- How many messages you sent before logging out the first time
-
 
 What Player Analytics gathers about you (Anonymous):
 
@@ -45,8 +42,8 @@ What Player Analytics gathers about you (Anonymous):
 
 How is this data stored:
 
-The data is stored in a SQL Database (SQLite or MySQL) in a pseudonymized format 
-(Linking to a real person requires a key - in this case UUID).
+The data is stored in a SQL Database in a pseudonymized format.
+Linking the data to a real person requires a key - in this case UUID and access to Mojang's Account databases (These databases are not publicly available).
 
 
 How is this data used:
