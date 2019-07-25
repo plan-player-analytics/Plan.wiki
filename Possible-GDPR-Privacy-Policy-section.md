@@ -43,7 +43,9 @@ What Player Analytics gathers about you (Anonymous):
 How is this data stored:
 
 The data is stored in a SQL Database in a pseudonymized format.
-Linking the data to a real person requires a key - in this case UUID and access to Mojang's Account databases (These databases are not publicly available).
+Linking the data to a real person requires a key -   
+in this case UUID and access to Mojang's Account databases  
+(These databases are not publicly available).
 
 
 How is this data used:
