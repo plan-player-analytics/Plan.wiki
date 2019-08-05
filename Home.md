@@ -3,7 +3,7 @@
 Here you can find the documentation, examples and tutorials about the usage of Plan.
 
 ## Documentation
-- [Javadocs](https://rsl1122.github.io/Plan-PlayerAnalytics/) (Last updated v4.0.0)
+- [Javadocs](https://github.com/plan-player-analytics/Plan/issues/993)
 - [[API|APIv5]]
   - [[API v5|APIv5]]
   - [[API v4.1.0|APIv4]]
