@@ -1,5 +1,5 @@
 ## Documentation
-- [Javadocs](https://github.com/plan-player-analytics/Plan/issues/993)
+- [Javadocs](https://plan-player-analytics.github.io/Plan/)
 - [[API|APIv5]]
   - [DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
   - [Query API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-Query-API)
