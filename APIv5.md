@@ -35,6 +35,8 @@ Remember to add `"Plan"` as a softdependency to your plugin information (plugin.
 
 </details>
 
+- [Javadocs for the API](https://plan-player-analytics.github.io/Plan/api/)
+
 ## Checking that needed capabilities of the API are available
 
 `CapabilityService#hasCapability(String)` allows you to ensure that Plan version on the server has all the API capabilities you need.
