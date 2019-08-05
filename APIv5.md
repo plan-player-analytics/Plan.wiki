@@ -4,7 +4,7 @@
 Welcome to using Plan API v5.
 
 <details>
-<summary>API module dependency information</summary>
+<summary><b>API module dependency information</b></summary>
 
 Plan API is distributed via Bintray repository:
 ```
