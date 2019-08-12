@@ -23,7 +23,7 @@ Let's Encrypt is a free certificate authority that allows you to get a certifica
 
 You need a domain (eg `example.com`).
 
-You can follow their guide here to obtain `.pem` certificate files:
+You can follow their guide here to obtain `.pem` certificate files:  
 https://letsencrypt.org/getting-started/
 
 # Creating PKCS12 from Certificate files
