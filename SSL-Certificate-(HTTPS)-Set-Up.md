@@ -37,6 +37,11 @@ https://letsencrypt.org/getting-started/
 
 ## Creating PKCS12 from Certificate files
 
+You will need to have OpenSSL installed. 
+
+- Most linux distros ship with openssl installed.
+- [OpenSSL Windows installation tutorial](https://www.osradar.com/install-openssl-windows/)
+
 ### Turn Certificate files (.pem) into PKCS12 format (.p12):
 
 Create the .p12 file first  
@@ -56,7 +61,7 @@ Creating a new file on a FTP client may create a new text file, which will cause
 
 `alias`: This is required by java so that it can fetch the correct certificate. A single word with only lowercase letters is recommended to avoid possible issues.
 
-#### (Alternative) Turn Certificate files (.crt, .key) into PKCS12 format (.p12) 
+### (Alternative) Turn Certificate files (.crt, .key) into PKCS12 format (.p12) 
 ```
 > openssl pkcs12 -export \
 -in my.crt \
