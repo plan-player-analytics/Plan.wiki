@@ -2,50 +2,41 @@
 # SSL Certificate (HTTPS) Set-Up
 
 This tutorial attempts to guide you through setting up HTTPS on Plan.  
-Main benefit of HTTPS is secure transmission of data, as well as user authentication when viewing the web pages.
 
-### Contents
-- Configuration
-- Obtaining a PKCS12 file
-  - Obtaining Certificate from Let's Encrypt
-  - Creating PKCS12 from Certificate files
-    - Importing from .pem format
-    - (Alternative) Importing from .crt+.key format
-- If behind a Proxy (eg. Nginx, Apache)
-- Registering users after HTTPS is enabled
-- **What to do if you're unable to obtain a certificate**
-  - Green Lock with Cloudflare
+**Benefits**: Secure transmission of data & User login is enabled
 
-## How to configure Plan to use SSL Encryption:
-- Obtain a PKCS12 file
-- Place the file in the /plugins/Plan/ folder
-(If you have a keystore file elsewhere on the machine, you can specify the full path to the file.)
-- Change the config settings under **WebServer**:
+### Table of Contents
 
-Config.Setting | Description
-------------------- | ---------------
-SSL_certificate.KeyStore_path| Filename in /plugins/Plan/ folder or the absolute path to the file if the certificate is placed elsewhere.
-SSL_certificate.Key_pass| The password of the certificate
-SSL_certificate.Store_pass| The password of the keystore
-SSL_certificate.Alias | The alias of the keystore
+- Obtain Certificate from Let's Encrypt
+- Create a PKCS12 (.p12) file
+  - From .pem format
+  - From .crt format
+- Config settings
+- Registering users after HTTPS
+- If behind a Proxy (Nginx, Apache)
+- If unable to obtain a certificate
+  - Green Lock with CloudFlare
 
-# Obtaining a PKCS12 File
+# Obtain Certificate from Let's Encrypt
 
-## How to get a certificate issued by Let’s Encrypt:
-See here:
+Let's Encrypt is a free certificate authority that allows you to get a certificate for you domain easily.
+
+You need a domain (eg `example.com`).
+
+You can follow their guide here to obtain `.pem` certificate files:
 https://letsencrypt.org/getting-started/
 
-## Creating PKCS12 from Certificate files
+# Creating PKCS12 from Certificate files
 
 You will need to have OpenSSL installed. 
 
 - Most linux distros ship with openssl installed.
 - [OpenSSL Windows installation tutorial](https://www.osradar.com/install-openssl-windows/)
 
-### Turn Certificate files (.pem) into PKCS12 format (.p12):
+## From `.pem` into PKCS12 format (.p12):
 
-Create the .p12 file first  
-for example `touch /etc/letsencrypt/live/<domain>/pkcs.p12 `
+Create the .p12 file first 
+`touch /etc/letsencrypt/live/<domain>/pkcs.p12 `
 
 > **FTP Client users**:  
 Creating a new file on a FTP client may create a new text file, which will cause the pkcs12 command to fail!
@@ -56,12 +47,19 @@ Creating a new file on a FTP client may create a new text file, which will cause
 -inkey /etc/letsencrypt/live/<domain>/privkey.pem \
 -out /etc/letsencrypt/live/<domain>/pkcs.p12 \
 -name <alias> \
--passout pass:<keypassword>
+-passout pass:<keypassword> \
+-passin pass:<storepassword>
 ```
 
-`alias`: This is required by java so that it can fetch the correct certificate. A single word with only lowercase letters is recommended to avoid possible issues.
+- `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
 
-### (Alternative) Turn Certificate files (.crt, .key) into PKCS12 format (.p12) 
+You're all set, now just set the config settings for Plan to the values you used. :)
+
+## (Alternative) From `.crt`+`.key` into PKCS12 format (.p12) 
+
+<details>
+<summary>Click to open</summary>
+
 ```
 > openssl pkcs12 -export \
 -in my.crt \
@@ -70,18 +68,18 @@ Creating a new file on a FTP client may create a new text file, which will cause
 -out pkcs.p12
 ```
 
-You're all set, now just set the config settings for Plan to the values you used. :)
+</details>
 
-# If behind a Proxy
+# Configuration Settings:
 
-If you are running Plan behind a proxy like Nginx or Apache, and would like to use their HTTPS instead of Java Keystore, you can!
+- Place the `.p12` file in the /plugins/Plan/ folder or specify the full path to the file.
 
-You need to set `Certificate.KeyStorePath` to `proxy` and Plan will run HTTP, but give all links and requests like it would be running behind a HTTPS proxy.
-
-> **HOX**  
-> Make sure that Plan Alternative_IP points to your Proxy, and that the proxy points to the Plan webserver.
->
-> If you enable proxy mode and *are not* running behind a proxy, Plan will likely serve you `403 Forbidden` every time you try to access the page.
+Config.Setting | Description
+------------------- | ---------------
+SSL_certificate.KeyStore_path| Filename in /plugins/Plan/ folder or the absolute path to the file if the certificate is placed elsewhere.
+SSL_certificate.Key_pass| The password of the certificate
+SSL_certificate.Store_pass| The password of the keystore
+SSL_certificate.Alias | The alias of the keystore
 
 # Registering users after HTTPS is enabled
 
@@ -100,11 +98,22 @@ Level | Can access | When registering in game
 2 | /player/webusername page | Requires `plan.inspect.base` permisison or 2 as command argument
 100 | nothing | If player has no permissions they are given this level
 
+# If behind a Proxy
+
+If you are running Plan behind a proxy like Nginx or Apache, and would like to use their HTTPS instead, you can!
+
+You need to set `Certificate.KeyStore_path` to `proxy` and Plan will run HTTP, but serve all links and requests like it would be running HTTPS.
+
+> **HOX**  
+> Make sure that Plan `Alternative_IP` points to your Proxy, and that the proxy points to the Plan webserver.
+>
+> If you enable proxy mode and *are not* running behind a proxy, Plan will likely serve you `403 Forbidden` every time you try to access the page.
+
 # If you’re unable to obtain a certificate
 
 If you do not have a domain for certificate registration, or can not create a self signed one, Plan.jar contains a self signed RSA 2048 certificate that can be used.
 
-Open Plan.jar in any archive manager (Like WinRAR) and drop the Certificate.keystore file in the /plugins/Plan/ folder.
+Open Plan.jar in any archive manager (Like WinRAR) and drop the PlanCert.jks file in the /plugins/Plan/ folder.
 Set the config settings as follows so that the Certificate works.
 
 Config.Setting | Value
