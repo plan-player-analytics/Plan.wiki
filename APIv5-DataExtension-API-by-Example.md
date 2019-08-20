@@ -7,7 +7,7 @@
 <tr><th>Code</th><th>Player page / Server Page</th></tr>
 </thead>
 <tbody>
-<tr><td></td><td>
+<tr><td>Shift + Scroll to scroll the table sideways</td><td>
 
 ```
 // Code block to see the images clearly
