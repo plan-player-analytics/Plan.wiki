@@ -1,9 +1,8 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
-# Bukkit/Sponge Set-Up
+# Setup on a Sponge/Bukkit based server
 
-This is the Set-Up tutorial for game servers. If you're installing the plugin on a network (Proxy server, Bungee/Velocity) refer to [[Bungee Set-Up]]
-
-# Setting up Plan on a Sponge/Bukkit based server
+This is the Set-Up tutorial for game servers.  
+If you're installing the plugin on a network (Proxy server, Bungee/Velocity) refer to [[Bungee Set-Up]]
 
 ## Step 1: Install
 
