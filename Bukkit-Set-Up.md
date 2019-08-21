@@ -28,6 +28,9 @@ Make sure to use a Port that is not designated for another protocol like FTP or 
 
 If you hosting has limited the amount of ports available to you, try contacting their support for assistance.
 
+> **Pterodactyl users**  
+> The port must be allocated to be accessible, see Possible Additional Setup section
+
 ### Step 3: Open Port from Firewall
 
 If you are using a firewall, make sure that the port you selected in the last step is open.
