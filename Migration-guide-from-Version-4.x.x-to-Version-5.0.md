@@ -9,7 +9,7 @@ Most configurations work out of the box, because data schema has not changed.
 ## Steps to do before the update
 
 - Remove old Html Customization files from `/plugins/Plan/web` or `/config/Plan/web`. The old web files are not compatible with the redesign.
-- Remove theme.yml or lines with `DefaultColor`, `FontStyleSheet` & `FontFamily`
+- Remove `theme.yml` or lines with `DefaultColor`, `FontStyleSheet` & `FontFamily`
 - Update the plugin as usual by replacing the jar and restarting the server.
 
 ## Steps to do after the update
