@@ -1,10 +1,8 @@
 # Migration guide from Version 4.x.x to Version 5
 
-> Version 5 is not yet released, so these steps are subject to change.
-
 The new version comes with a fully redesigned interface. This page details steps to take to ensure compatibility.
 
-Most configurations work out of the box, because data schema has not changed.
+Most configurations work out of the box - Please note that 5.0 is **backwards incompatible** with 4.9.4 or older.
 
 ## Steps to do before the update
 
