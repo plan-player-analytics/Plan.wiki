@@ -6,7 +6,7 @@ Most configurations work out of the box - Please note that 5.0 is **backwards in
 
 ## Steps to do before the update
 
-- Remove old Html Customization files from `/plugins/Plan/web` or `/config/Plan/web`. The old web files are not compatible with the redesign.
+- Remove old Html Customization files from `/plugins/Plan/web` or `/config/Plan/web`. The old web files are not compatible with the redesign. (Customizing the new files is still possible)
 - Remove `theme.yml` or lines with `DefaultColor`, `FontStyleSheet` & `FontFamily`
 - Update the plugin as usual by replacing the jar and restarting the server.
 
