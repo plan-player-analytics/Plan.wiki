@@ -60,6 +60,7 @@ Registered & Last seen have been moved to the bottom of the Player information c
 Some features have been removed after consideration.
 
 - **Command Usage** tab was removed due to difficulty of usage after 30 days
+- **Partially anonymized IPs** have been removed because they were of little use on their own
 - **Server Health Index** heuristic was removed due to inaccuracy as well as oversimplification
 - **PluginData** support was removed due to removal of server<->proxy connections
 - **`/server/raw`** end point was removed due to the json file being too large for use (~300Mb)
