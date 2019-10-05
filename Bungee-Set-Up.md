@@ -94,9 +94,3 @@ Only Bungee WebServer needs to be accessible from outside the machine, but other
 ### Azure or similar service
 
 Make sure to [enable port forwarding on Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/nsg-quickstart-portal)
-
-### (Set-up bug) Config restart loop
-
-In some rare cases an odd symbol in the bungee config can cause an endless Plan restart loop on the Bukkit server, where Plan keeps restarting after checking the config settings from the Database.
-
-This can be stopped by setting `Plugin.Configuration.Allow_bungeecord_to_manage_settings: false` in the Plan config.
