@@ -15,6 +15,24 @@ Most configurations work out of the box - Please note that 5.0 is **backwards in
 - (Networks) Bukkit or Sponge servers automatically disable their Webserver if a Bungee/Velocity is detected in the database (They are no longer needed). Close the unused ports in your firewall if necessary.
 - Activity Index playtime threshold should be adjusted due to drastic change in the formula for the heuristic.
 
+<details>
+<summary>Click here to see change log about activity index</summary>
+
+> ## Changed Activity Index formula
+>
+> Activity index formula was rewritten to be easier to explain and understand.
+> It is based on playtime per week for last 3 weeks, where the threshold value in the config affects the activity index.
+>
+> Here is an image of the curve where y is the activity index and x is playtime per week divided by threshold.
+>
+> ![image](https://cdn.discordapp.com/attachments/372499591670530059/599206711806394390/unknown.png)
+>
+> - If someone plays as much as threshold every week, they are given activity index ~3
+> - Very active is ~2x the threshold
+> - The index approaches 5 indefinitely.
+
+</details>
+
 ## Features that have moved
 
 Some features have been moved to a different location on the interface. This section lists things you might be looking for
