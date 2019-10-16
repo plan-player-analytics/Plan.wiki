@@ -53,6 +53,13 @@ Creating a new file on a FTP client may create a new text file, which will cause
 
 - `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
 
+<details>
+<summary>If you get 'keystore password was incorrect' error</summary>
+
+> Try the above command without -passout and -passin parameters and enter the passwords manually.
+
+</details>
+
 You're all set, now just set the config settings for Plan to the values you used. :)
 
 ## From .crt and .key into PKCS12 format (.p12) (Alternative) 
