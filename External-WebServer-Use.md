@@ -3,7 +3,7 @@
 
 Plan offers some **limited support** for use with an external WebServer running on the same machine as the minecraft server. (And possibly another machine if network mounted drives are available)
 
-This is done by exporting the HTML files whenever Analysis or a command like /plan inspect is run.  
+This is done by exporting the HTML files periodically or manually.  
 Players page and scripts are exported when Plan enables.  
 The /players-page may contain dead links to Player pages because they are only exported when the player joins/leaves or the page is requested with /plan inspect  
 
