@@ -55,7 +55,7 @@ Change to a suitable port and open the port in the firewall.
 **NOTE: Do not copy-paste ServerInfoFile.yml**: This file stores ServerUUID which differentiates servers from each other. Same ServerUUID will lead to Bungee sending same config settings to two servers!
 
 1. Place the .jar to the plugins folder and restart the bukkit server.
-2. Set the Database settings to the same MySQL Bungee is using
+2. Set the Database settings to the same MySQL Bungee is using (Also change `Database.Type` to `MYSQL`) 
 3. `plan reload` on the server
 
 In case of a set-up difficulties you can join discord for support:
