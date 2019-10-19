@@ -47,9 +47,7 @@ If your external web server is serving files from a folder on the machine, it is
 
 ## Disabling internal WebServer of Plan
 
-On Bukkit servers it is possible to disable the WebServer. 
-
-> If you're running Plan with Bungee, the internal WebServer is required for communication between Bukkit & Bungee and **should not be disabled**
+It is possible to disable the WebServer. 
 
 ```
 Webserver:
