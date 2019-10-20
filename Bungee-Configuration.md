@@ -18,7 +18,9 @@ Network.Name | `'Plan'` | This name is displayed on the Network page.
 
 ## Server Configuration on BungeeCord
 
-You can configure Plan on your other servers by modifying the connected server's configs in `/plugins/Plan/serverConfiguration`. Theses files follow the Bukkit config format (see above article)
+Changing settings of other Plan servers in your network is possible.  
+Configs of each server can be found in `/plugins/Plan/serverConfiguration`.  
+After changes to the file on either end the other server will update their file based on `Time.Periodic_tasks.Check_DB_for_server_config_files_every` setting.
 
 # Settings by Section
 
