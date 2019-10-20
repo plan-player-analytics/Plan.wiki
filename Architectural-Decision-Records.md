@@ -3,9 +3,6 @@
 
 This page attempts to cover how the project has progressed to where it is today, decisions made along the way that have shaped the development to better or worse.
 
-It has been made so that new developers can more easily work on the project. The dates reflect time of development spent on the versions next to them.
-
-
 This page was first written on **23.08.2018**, so decisions made before that are post fact.  
 Last Modified: **20.10.2019**
 
