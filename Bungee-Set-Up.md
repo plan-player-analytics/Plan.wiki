@@ -1,5 +1,5 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
-# Bungee Set-Up
+# Bungee/Velocity Set-Up
 
 This is the Set-Up tutorial for Bungee Networks. If you're installing the plugin on a single Bukkit Server refer to [[Bukkit Set-Up]]
 
