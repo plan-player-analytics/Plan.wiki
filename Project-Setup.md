@@ -52,13 +52,3 @@ gradle checkstyleMain checkstyleTest
 > **Maven Local Dependencies**  
 > `mavenLocal()` is not included in the repositories of main build.gradle.  
 > If you need locally installed dependencies, add it to the main build.gradle for test builds.
-
-# PlanPluginBridge Project Setup
-
-> **IMPORTANT** 
-> 
-> This is not required to work on `Plan`, and is only required if you want to change things inside `PlanPluginBridge`
-
-Since PlanPluginBridge uses a collection of other plugins, some of them can not be found in any maven repositories.
-
-- [More instructions on setting up PlanPluginBridge maven project](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/PlanPluginBridge-Project-Set-Up)
