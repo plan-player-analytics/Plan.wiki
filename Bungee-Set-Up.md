@@ -36,6 +36,8 @@ In case Plan starts with MySQL-error about unrecognized timezone, [set up your d
 
 #### 2.1.3 WebServer.Port
 
+Plan has a built in webserver - **extra web hosting provider is not required** if you have an open port on your server. On Bungee/Velocity only one webserver is required.
+
 Change to a suitable port and open the port in the firewall.  
 ![3](http://puu.sh/zu9yT/40433d2af6.png)
 
@@ -56,7 +58,8 @@ Change to a suitable port and open the port in the firewall.
 
 1. Place the .jar to the plugins folder and restart the bukkit server.
 2. Set the Database settings to the same MySQL Bungee is using (Also change `Database.Type` to `MYSQL`) 
-3. `plan reload` on the server
+3. Disable the Plan webserver on this server with `Webserver.Disable_Webserver` setting
+4. `plan reload` on the server
 
 In case of a set-up difficulties you can join discord for support:
 [Discord Support](https://discord.gg/yXKmjzT)
