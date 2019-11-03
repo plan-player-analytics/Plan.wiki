@@ -111,4 +111,48 @@ Package | Role
 
 # About Platform APIs
 
-*Under construction*
+Different server platforms offer more or less the same sort of functionality, but with a different API. This is why in Plan some of it is abstracted away with [Abstract Plugin Framework](https://github.com/Rsl1122/Abstract-Plugin-Framework).
+
+This includes Commands and Task scheduling.
+
+Most likely you will not need to know more than that `RunnableFactory` (for creating Tasks) can be Injected like all other Plan classes, and that `Plan`, `PlanSponge`, `PlanBungee` & `PlanVelocity` implement similar interface from APF.
+
+## Platform Modules
+
+Platform modules include only the implementation for the specific platform so code from Bukkit is not available in `sponge` module and so on.
+In the platform modules you can find implementations for Listeners and some tasks that require platform specific function calls.
+
+Note that proxy implementations (Bungee, Velocity) have different gathering behaviors and deliver different pages - this is done with the listeners and the different execution paths are done in the `common` module by using `ServerInfo#isProxy` method.
+
+# Web Technology Stack
+
+All web files can be found from `/src/main/resources/assets/plan/web`.
+
+Plan uses the following stack to deliver the web content:
+
+- .html files inside the jar, that have `${placeholder}` replacement support
+- Java Sun HTTPServer webserver and custom HTTP 1.1 request resolution
+- Google GSON for serving data as JSON.
+- XMLHTTPRequest for loading the JSON
+- jQuery for placing the data on the pages
+
+Web in general is moving away from using jQuery as the Javascript ecosystem has matured to a point where its functionality can be found in every browser. The decision to use it was made based on it being used by Bootstrap and jQuery data-tables.
+
+## Template like html
+
+The html has some `${placeholder}` placed inside it, which is how 4.x.x versions delivered the data to the users.
+New uses are discouraged if there is a different way to deliver the same information to the client.
+
+The placeholder replacement should be done in the `delivery.rendering.pages` package.
+
+The html [can be customized](https://github.com/plan-player-analytics/Plan/wiki/Html-Customization) by the users, which is made possible by specific methods in `PlanFiles` that find the files.
+
+## Static resources
+
+Most of the javascript libraries used in the plugin are in `/src/main/resources/assets/plan/web/vendor`. Exceptions include jQuery and Font Awesome.
+
+When introducing new resources into the .html files the resource paths should be added to the appropriate `Exporter` in `delivery.export` so that the files are available for all users.
+
+----
+
+If you have any questions you can open an issue or [join the discord server](http://support.playeranalytics.net).
