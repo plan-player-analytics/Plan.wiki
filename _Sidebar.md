@@ -7,6 +7,7 @@
 - [[Network and Connections]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
+  - [[Project Architecture]]
   - [[Architectural Decision Records]]
 
 ## Tutorials
