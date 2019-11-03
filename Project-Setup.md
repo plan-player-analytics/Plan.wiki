@@ -52,3 +52,7 @@ gradle checkstyleMain checkstyleTest
 > **Maven Local Dependencies**  
 > `mavenLocal()` is not included in the repositories of main build.gradle.  
 > If you need locally installed dependencies, add it to the main build.gradle for test builds.
+
+# More
+
+If you would like to know a bit more how the project is put together before diving in, you can check out [[Project Architecture]]
