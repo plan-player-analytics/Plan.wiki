@@ -5,8 +5,6 @@ Here you can find the documentation, examples and tutorials about the usage of P
 ## Documentation
 - [Javadocs](https://plan-player-analytics.github.io/Plan/)
 - [[API|APIv5]]
-  - [[API v5|APIv5]]
-  - [[API v4.1.0|APIv4]]
 - [[Database Schema]]
 - [[Network and Connections]]
 - [[Possible GDPR Privacy Policy section]]
