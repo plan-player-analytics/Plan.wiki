@@ -4,7 +4,6 @@
   - [DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
   - [Query API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-Query-API)
 - [[Database Schema]]
-- [[Network and Connections]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
   - [[Project Architecture]]
