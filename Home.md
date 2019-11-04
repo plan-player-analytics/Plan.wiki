@@ -6,7 +6,6 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [Javadocs](https://plan-player-analytics.github.io/Plan/)
 - [[API|APIv5]]
 - [[Database Schema]]
-- [[Network and Connections]]
 - [[Possible GDPR Privacy Policy section]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
@@ -31,3 +30,4 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[WebAPI]]
   - [[Plugin Enable Flowchart]]
 - [[4.0.0 Set-Up after 3.6.4]]
+- [[Network and Connections]]
