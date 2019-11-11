@@ -92,7 +92,7 @@ On Pterodactyl the port Plan runs on needs to be allocated.
 
 After the steps change `Alternative_IP` settings in Plan config to point to the machine Pterodactyl is running on.
 
-Only Bungee WebServer needs to be accessible from outside the machine, but other servers need to be able to communicate with each other.
+Only Bungee WebServer needs to be accessible from outside the machine. 
 
 ### Azure or similar service
 
