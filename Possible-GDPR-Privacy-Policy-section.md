@@ -2,7 +2,7 @@
 
 This page is a suggestion to add to your Privacy Policy in order to disclose what data is being gathered about a user under GDPR. Plan no longer stores any personal information, so this addition is not required.
 
-Page version: **4.8.8**
+Page version: **5.0 build 292**
 
 ## Draft
 
@@ -21,7 +21,7 @@ unless the pseudonymised user data is removed/anonymized before the transfer.
 What Player Analytics gathers about you (Linked to UUID):
 
 - Your UUID (Unique ID) and Player name
-- First 16 bits (out of 32) of IPv4 addresses, as well as Country associated with the IP.
+- Countries logged in from
 - Used display names (Such as those changed with /nick)
 - Date you first joined the server
 - Sessions
