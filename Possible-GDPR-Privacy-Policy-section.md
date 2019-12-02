@@ -61,7 +61,7 @@ Following information is calculated from the available data:
 - How many new players stay as regular players
 - How many unique players stay on the server each day
 - What are the most active hours on the server
-- What is the most played world, and in networks which server is the most played server
+- What is the most played world, and in networks what server is the most played server
 
 
 Your rights:
