@@ -1,7 +1,7 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Project Set-Up
 
-Page version: **5.0 build 249**
+Page version: **5.0 build 305**
 
 1. Fork the Plan repository & Clone that repository to your workstation.  
 Here is a [Tutorial](https://help.github.com/articles/fork-a-repo/).
