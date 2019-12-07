@@ -35,7 +35,7 @@ Make sure that `/<module>/build/generated/` is included as a Generated Sources r
 
 To build a new plugin artifact to use on servers, use
 ```
-gradle shadowJar
+gradle build
 ```
 The artifact will be placed in `/repo_root/Plan/builds/`
 
