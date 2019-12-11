@@ -232,7 +232,7 @@ Webserver and Geolocations are disabled by default to match Ore guidelines.
 - Webserver can be enabled by setting `Webserver.Disable_Webserver` to `false`
 - Player Geolocation can be enabled by setting `Data_gathering.Geolocations` to `true`
 
-[Back to step 5](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#step-5-try-to-access-the-page)
+[Back to step 2](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#step-2-change-webserver-port)
 
 ## Pterodactyl Panel
 
@@ -245,7 +245,6 @@ On Pterodactyl the port Plan runs on needs to be allocated.
 - Click on `Assign Additional Ports` and choose what port(s) you wish to assign to this server. Click `Update Build Configuration` to save changes.
 
 After the steps change `Alternative_IP` settings in Plan config to point to the machine Pterodactyl is running on (in step 4).
-
 
 [Back to step 2](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#step-2-change-webserver-port)
 
