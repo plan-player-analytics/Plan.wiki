@@ -54,11 +54,11 @@ After installing, it is also possible to
 
 ## Step 0: Prepare
 
+Download `Plan.jar` - If you don't have one get one from [Releases](https://github.com/plan-player-analytics/Plan/releases)
+
 > 🚧 **Cauldron / Thermos Users**  
 >
 > ASM 5 is required, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#cauldron--thermos--kcauldron) on how to update the library before getting started.
-
-Download `Plan.jar` - If you don't have one get one from [Releases](https://github.com/plan-player-analytics/Plan/releases)
 
 ## Step 1: Install
 
