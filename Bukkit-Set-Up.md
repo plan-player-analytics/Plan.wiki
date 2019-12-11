@@ -92,6 +92,10 @@ Reload the plugin after changing the port with `/plan reload` to apply changes.
 >
 > Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#pterodactyl-panel) to do so.
 
+> 🚧 **Sponge Users**  
+>
+> Webserver is disabled by default on Sponge. See how to enable it in [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#sponge)
+
 ## Step 3: Open Port from Firewall
 
 Open the port you chose in Step 2 by using your firewall software. If your host has given you an open port you can skip this step.
@@ -141,10 +145,6 @@ Webserver:
 > If you don't want to have `:PORT` at the end of the address, you can use a reverse-proxy like [Nginx](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) or [Apache](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html).
 
 ## Step 5: Try to access the page
-
-> 🚧 **Sponge Users**  
->
-> Webserver is disabled by default on Sponge. See how to enable it in [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#sponge)
 
 If you didn't reload Plan after the last step, do so now with `/plan reload`.
 
