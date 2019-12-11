@@ -4,6 +4,13 @@
 This is the set up tutorial for game server platforms; **Bukkit**, **Spigot**, **Sponge** & **Nukkit** based servers.  
 Use this tutorial for proxy platforms: [Network Set-up](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up)
 
+These icons are used to aid during installation
+
+💭 Question about possible issues (Someone has had these before)  
+📢 Important note about the settings being changed  
+🚧 Additional steps for some users  
+💡 Extra stuff  
+
 ----
 
 ## ✔️ Requirements
@@ -42,13 +49,6 @@ After installing, it is also possible to
 
 - .. set up MySQL for Plan
 - .. set up Login and HTTPS on Plan webserver
-
-These icons are used to aid during installation
-
-💭 Question about possible issues (Someone has had these before)  
-📢 Important note about the settings being changed  
-🚧 Additional steps for some users  
-💡 Extra stuff  
 
 ----
 
