@@ -96,6 +96,10 @@ Reload the plugin after changing the port with `/plan reload` to apply changes.
 >
 > Webserver is disabled by default on Sponge. See how to enable it in [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#sponge)
 
+> 💭 **Failed to bind port, what now?**  
+>
+> The port is likely in use by another program, try using another port.
+
 ## Step 3: Open Port from Firewall
 
 Open the port you chose in Step 2 by using your firewall software. If your host has given you an open port you can skip this step.
