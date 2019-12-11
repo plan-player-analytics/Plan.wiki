@@ -17,6 +17,8 @@ These icons are used to aid during installation
 
 - An unused open port for Plan webserver on your Minecraft server machine
 
+----
+
 > 💭 **I'm using a host, how do I get an open port?**  
 >
 > Some hosts offer a port range that contains open ports, while others need you to contact them to have a port opened.  
