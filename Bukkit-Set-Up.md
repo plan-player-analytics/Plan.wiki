@@ -216,6 +216,11 @@ This requires a Certificate to be installed:
 
 How to create users is also covered by the linked tutorial.
 
+> 💭 **I set this up correctly, why can't I access the page?**  
+>
+> Make sure that the address has `https://` in front of it.  
+> Plan doesn't upgrade http traffic to https because it only has one port.
+
 ----
 
 # Extra (necessary) Set-up Section
