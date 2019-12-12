@@ -41,7 +41,7 @@ At the end of this tutorial you will have
 - .. MySQL Database for Plan
 - .. access to the webserver of Plan (Running on the plugin)
   - .. an open port for the Plan webserver.
-- .. connected other Plan instances on game servers to the same database.
+- .. connected other Plan instances on game servers to the same database and disabled their webserver.
 
 Additionally you might have
 
