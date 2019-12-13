@@ -226,6 +226,10 @@ Database:
 >
 > The MySQL user might need privileges for external access if it is located on a different machine.
 
+> 📢 **Important**  
+>
+> If copying config folder, don't copy `ServerInfoFile.yml` between two servers - That might lead to two servers identifying as the same server!
+
 3. Disable Plan webserver on this server by setting `Webserver.Disable_Webserver` to `true`
 
 ```yml
