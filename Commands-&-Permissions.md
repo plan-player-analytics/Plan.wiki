@@ -131,7 +131,7 @@ Subcommand | Description
 `remove <player> [-a]` | Removes specific player's data from the active database.
 `hotswap <DB>` | Used to quickly swap between sqlite, h2 & mysql after a move for example
 `clear <DB> [-a]` | Clears one of the active databases completely
-`setup <BungeeAddress>` | Used to setup Bungee, more [Here](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Bungee-Set-Up#set-up-bukkit-bungee-connection)
+`uninstalled <server id>` | Sets the server as uninstalled in the Plan database
 `con` | Debug connections by attempting a connection to and from each webserver address in the database
 `import <plugin>/list [import args]` | Used to import data from elsewhere, currently only supports `offline` as argument
 `disable <feature>` | Used to temporarily disable a feature until next plugin reload. Currently only takes `kickcount` as argument.
