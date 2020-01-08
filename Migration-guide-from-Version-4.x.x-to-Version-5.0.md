@@ -27,6 +27,7 @@ Most configurations work out of the box - Please note that 5.0 is **backwards in
 > - If someone plays as much as threshold every week, they are given activity index ~3
 > - Very active is ~2x the threshold
 > - The index approaches 5 indefinitely.
+> - Only non-afk playtime is taken into account
 
 ## Features that have moved
 
