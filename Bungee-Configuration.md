@@ -6,7 +6,7 @@ For Bukkit or Sponge see [[Bukkit Configuration]]
 
 - [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/bungeeconfig.yml)
 
-Page version: **5.0 build 249**
+Page version: **5.0 build 367**
 
 # Settings
 
