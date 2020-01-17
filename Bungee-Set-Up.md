@@ -45,6 +45,7 @@ At the end of this tutorial you will have
 
 Additionally you might have
 
+- .. Accepted GeoLite2 EULA
 - .. if using Pterodactyl Panel, allocated a port for Plan
 - .. if using Azure or similar, enabled port forwarding
 
@@ -249,6 +250,12 @@ Now you should have Plan gathering lots of useful data and be able to access all
 Next section is about additional set-up
 
 ----
+
+## (Recommended) (Optional) Accept GeoLite2 EULA
+
+So that Plan can download Geolocation database you need to accept [GeoLite2 EULA](https://www.maxmind.com/en/geolite2/eula) in the Plan config under `Data_gathering.Accept_GeoLite2_EULA`.
+
+You will need to do this for all servers, and this can be done via files in `/plugins/Plan/serverConfiguration`
 
 ## (Optional) Protect the Website with a Login Prompt
 
