@@ -43,6 +43,7 @@ At the end of this tutorial you will have
 
 Additionally you might have
 
+- .. Accepted GeoLite2 EULA
 - .. if using Pterodactyl Panel, allocated a port for Plan
 - .. if using Azure or similar, enabled port forwarding
 - .. if using Cauldron or Thermos, updated ASM Library from v4 to v5.
@@ -174,6 +175,10 @@ Now you should have a Plan properly set up on your server.
 Next section is about additional set-up
 
 ----
+
+## (Recommended) (Optional) Accept GeoLite2 EULA
+
+So that Plan can download Geolocation database you need to accept [GeoLite2 EULA](https://www.maxmind.com/en/geolite2/eula) in the Plan config under `Data_gathering.Accept_GeoLite2_EULA`
 
 ## (Optional) MySQL
 
