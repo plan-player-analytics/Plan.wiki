@@ -7,17 +7,16 @@ This tutorial attempts to guide you through setting up HTTPS on Plan.
 
 ### Table of Contents
 
-- Obtain Certificate from Let's Encrypt
+- Obtain Free Certificate from Let's Encrypt
 - Create a PKCS12 (.p12) file
   - From .pem format
   - From .crt format (Alternative)
 - Config settings
 - Registering users after HTTPS
 - If behind a Proxy (Nginx, Apache)
-- If unable to obtain a certificate
-  - Green Lock with CloudFlare
+- If unable to obtain a certificate (Make a Self-signed one) 
 
-# Obtain Certificate from Let's Encrypt
+# Obtain Free Certificate from Let's Encrypt
 
 Let's Encrypt is a free certificate authority that allows you to get a certificate for you domain easily.
 
@@ -135,22 +134,3 @@ Self signed certificates cause browsers to display security warning:
 
 You can ignore this warning. [“Dangers” of self signed certificates, Article](https://www.globalsign.com/en/ssl-information-center/dangers-self-signed-certificates/)  
 The warning can be ignored by clicking "Advanced" -> "Continue anyway"
-
-## Displaying a Green HTTPS Lock with Cloudflare
-
-Requirements:
-- A cloudflare account
-- A domain with full access
-
-If you wish to bypass the security warning (not seeing that the connection isn’t private), you can use [Cloudflare](https://www.cloudflare.com)
-
-- Connect your domain to Cloudflare
-- Add a DNS record of the type “A” which points to your Server IP
-- Go to “Crypto” -> “SSL” and set the option to “Flexible”
-
-It is recommend to activate “Automatic HTTPS Rewrites” under “Crypto” to be able to use http://LINK.TLD as well.
-This removes the need to write “https://” at the beginning of the address.
-
-**What does this do?**  
-Cloudflare will serve as a layer between your server and the browser.
-If you're using a self signed certificate, all traffic is encrypted. If no certificate is used the connection between the server and Cloudflare is unencrypted.
