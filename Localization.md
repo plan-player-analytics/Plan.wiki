@@ -16,9 +16,6 @@ Inside the plugin there are multiple locale files.
 
 To change the messages, only change the parts on the right, left ones are identifiers.
 
-Some messages in the html pages are not loaded from the text file, and need to be changed seperately.
-This can be done by copying the html files from the .jar to the plugin folder and editing them.
-
 - [Available Locales](https://github.com/plan-player-analytics/Plan/tree/master/Plan/common/src/main/resources/assets/plan/locale)
 
 ## End
