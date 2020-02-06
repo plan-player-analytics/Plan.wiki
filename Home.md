@@ -25,6 +25,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[Themes]]
 - [[Html Customization]]
 - [[External WebServer Use]]
+- [[PlaceholderAPI]]
 
 ### Migration
 
