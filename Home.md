@@ -1,4 +1,4 @@
-# ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
+# ![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
 
 Here you can find the documentation, examples and tutorials about the usage of Plan.
 
