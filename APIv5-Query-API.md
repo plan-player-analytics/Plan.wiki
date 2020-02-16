@@ -73,6 +73,8 @@ Some queries can be performed without the query method above, they are available
 
 Any method called in `CommonQueries` blocks the thread.
 
+- [You can find the methods here](https://github.com/plan-player-analytics/Plan/blob/master/Plan/api/src/main/java/com/djrapitops/plan/query/CommonQueries.java)
+
 ## Executing statements
 
 Statements can be executed with `QueryService#execute` method.
