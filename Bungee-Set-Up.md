@@ -188,7 +188,7 @@ Webserver:
 
 ## Step 6: Try to access the page
 
-If you didn't reload Plan after the last step, do so now with `/plan reload`.
+If you didn't reload Plan after the last step, do so now with `planbungee/planvelocity reload`.
 
 Find the address in the Plan enable log on the console like in the previous step, and try to access it with your browser.
 
