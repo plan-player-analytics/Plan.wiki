@@ -101,7 +101,7 @@ Creating a new file on a FTP client may create a new text file, which will cause
 
 > 📢 **Important**
 >
-> Write the values you used in the command for command settings later.
+> Write the values you used in the command for settings later.
 
 > 💭 **The command doesn't say anything!**
 >
