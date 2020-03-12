@@ -1,31 +1,76 @@
-![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
 # SSL Certificate (HTTPS) Set-Up
 
 This tutorial attempts to guide you through setting up HTTPS on Plan.  
 
 **Benefits**: Secure transmission of data & User login is enabled
 
-### Table of Contents
+These icons are used to aid during installation
 
-- Obtain Free Certificate from Let's Encrypt
-- Create a PKCS12 (.p12) file
-  - From .pem format
-  - From .crt format (Alternative)
-- Config settings
-- Registering users after HTTPS
-- If behind a Proxy (Nginx, Apache)
-- If unable to obtain a certificate (Make a Self-signed one) 
+💭 Question about possible issues (Someone has had these before)  
+📢 Important note about the settings being changed  
+🚧 Additional steps for some users  
+💡 Extra stuff  
 
-# Obtain Free Certificate from Let's Encrypt
+----
+
+# ✔️ Requirements
+
+- A domain you can control (eg `example.com`).
+- Plan installed on a server
+
+----
+
+# 🚩 Installation Goals
+
+Here are the goals the tutorial aims to guide you through.  
+At the end of this tutorial you will have
+
+- .. obtained a free certificate from Let's Encrypt
+  - .. done a HTTP or DNS challenge to prove ownership of domain (Let's Encrypt guides through this.)
+- .. (or obtained a certificate from elsewhere)
+- .. turned the certificate files into a PKCS12 file `.p12`
+  - .. installed OpenSSL
+- .. Secured Plan with HTTPS & Login
+
+After installation it is also possible to
+
+- .. register users for Plan
+
+**Alternatives**:
+
+- If you're using a reverse-proxy with https, you can set up [Proxy-settings](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy) to transmit in http internally.
+- If you're not able to obtain a certificate, you can [use self-signed certificate](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-youre-unable-to-obtain-a-certificate) (Will show a warning when the page is opened)
+
+# Step 1-3: Obtain Free Certificate from Let's Encrypt
 
 Let's Encrypt is a free certificate authority that allows you to get a certificate for you domain easily.
 
-You need a domain (eg `example.com`).
+You will be able to obtain `.pem` certificate files from them using Certbot.
 
-You can follow their guide here to obtain `.pem` certificate files:  
-https://letsencrypt.org/getting-started/
+Please have a read through: https://letsencrypt.org/getting-started/
 
-# Creating PKCS12 from Certificate files
+## If you have terminal access on your server
+
+> 📢 **Important**
+>
+> Please read through the 5 steps below before continuing.
+
+1. Open [Certbot tutorial](https://certbot.eff.org/)
+2. Select 'None of the Above' and Operating System of **your server**.
+3. Scroll down to 'default' / 'wildcard *' and select one.
+4. Follow the steps in the *Certbot tutorial* until the step "Install your certificate" and continue *this tutorial*.
+5. After completing *this tutorial*, go back to finish rest of the steps in *Certbot tutorial*.
+
+## If you don't have terminal access
+
+Do the same steps as above, but instead of doing them on your server, do them on **your computer**.
+
+> 💭 **I can't open a port on my router for certbot**
+> 
+> Consider an alternative certificate provider or use a self-signed certificate.
+
+# Step 4: Creating PKCS12 from Certificate files
 
 You will need to have OpenSSL installed. 
 
@@ -35,9 +80,11 @@ You will need to have OpenSSL installed.
 ## From .pem into PKCS12 format (.p12):
 
 Create the .p12 file first 
-`touch /etc/letsencrypt/live/<domain>/pkcs.p12 `
+```
+> touch /etc/letsencrypt/live/<domain>/pkcs.p12 
+```
 
-> **FTP Client users**:  
+> 🚧 **FTP Client users**:  
 Creating a new file on a FTP client may create a new text file, which will cause the pkcs12 command to fail!
 
 ```
@@ -52,14 +99,17 @@ Creating a new file on a FTP client may create a new text file, which will cause
 
 - `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
 
-<details>
-<summary>If you get 'keystore password was incorrect' error</summary>
+> 📢 **Important**
+>
+> Write the values you used in the command for command settings later.
 
-> Try the above command without -passout and -passin parameters and enter the passwords manually.
+> 💭 **The command doesn't say anything!**
+>
+> Try writing the command by hand without the `\` characters to avoid any funky business with copy-paste
 
-</details>
-
-You're all set, now just set the config settings for Plan to the values you used. :)
+> 💡 **Tip**
+>
+> You might want to write a bash-script to automate pkcs12 creation process in the future in case the certificate expires.
 
 ## From .crt and .key into PKCS12 format (.p12) (Alternative) 
 
@@ -76,18 +126,32 @@ You're all set, now just set the config settings for Plan to the values you used
 
 </details>
 
-# Configuration Settings:
+# Step 4.1: Set Plan Configuration Settings:
 
 - Place the `.p12` file in the /plugins/Plan/ folder or specify the full path to the file.
 
 Config.Setting | Description
 ------------------- | ---------------
 SSL_certificate.KeyStore_path| Filename in /plugins/Plan/ folder or the absolute path to the file if the certificate is placed elsewhere.
-SSL_certificate.Key_pass| The password of the certificate
-SSL_certificate.Store_pass| The password of the keystore
+SSL_certificate.Key_pass| The password of the certificate (`-passin` parameter)
+SSL_certificate.Store_pass| The password of the keystore (`-passout` parameter)
 SSL_certificate.Alias | The alias of the keystore
 
-# Registering users after HTTPS is enabled
+> 💭 **The page doesn't work after I set the settings!**
+>
+> Make sure that you have `https://` in front of the address
+
+> 💭 **I got 'keystore password was incorrect' error after I set Plan settings**
+>
+> Try the command in previous step without `-passout` and `-passin` parameters and enter the passwords manually.
+
+# Step 5: Finish Certbot tutorial
+
+- [Back to certbot tutorial](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-you-have-terminal-access-on-your-server)
+
+# What next?
+
+## Registering users after HTTPS is enabled
 
 To access the web page after enabling HTTPS, you need a Web user.
 
@@ -104,18 +168,20 @@ Level | Can access | When registering in game
 2 | /player/webusername page | Requires `plan.inspect.base` permisison or 2 as command argument
 100 | nothing | If player has no permissions they are given this level
 
-# If behind a Proxy
+# Alternatives
+
+## If behind a Proxy
 
 If you are running Plan behind a proxy like Nginx or Apache, and would like to use their HTTPS instead, you can!
 
 You need to set `Certificate.KeyStore_path` to `proxy` and Plan will run HTTP, but serve all links and requests like it would be running HTTPS.
 
-> **HOX**  
+> 📢 **Important**  
 > Make sure that Plan `Alternative_IP` points to your Proxy, and that the proxy points to the Plan webserver.
 >
 > If you enable proxy mode and *are not* running behind a proxy, Plan will likely serve you `403 Forbidden` every time you try to access the page.
 
-# If you’re unable to obtain a certificate
+## If you’re unable to obtain a certificate
 
 If you do not have a domain for certificate registration, or can not create a self signed one, Plan.jar contains a self signed RSA 2048 certificate that can be used.
 
@@ -130,7 +196,7 @@ SSL_certificate.Store_pass| wDwwf663NLTm73gL
 SSL_certificate.Alias| DefaultPlanCert
 
 Self signed certificates cause browsers to display security warning:  
-![Certificate Warning](http://puu.sh/wY5Gs/91883c1ced.jpg)
+![Certificate Warning](https://puu.sh/wY5Gs/91883c1ced.jpg)
 
 You can ignore this warning. [“Dangers” of self signed certificates, Article](https://www.globalsign.com/en/ssl-information-center/dangers-self-signed-certificates/)  
 The warning can be ignored by clicking "Advanced" -> "Continue anyway"
