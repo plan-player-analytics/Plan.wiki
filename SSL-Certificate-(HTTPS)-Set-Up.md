@@ -12,6 +12,11 @@ These icons are used to aid during installation
 🚧 Additional steps for some users  
 💡 Extra stuff  
 
+**Alternatives**:
+
+- If you're using a reverse-proxy with https, you can set up [Proxy-settings](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy) to transmit in http internally.
+- If you're not able to obtain a certificate, you can [use self-signed certificate](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-youre-unable-to-obtain-a-certificate) (Will show a warning when the page is opened)
+
 ----
 
 # ✔️ Requirements
@@ -36,11 +41,6 @@ At the end of this tutorial you will have
 After installation it is also possible to
 
 - .. register users for Plan
-
-**Alternatives**:
-
-- If you're using a reverse-proxy with https, you can set up [Proxy-settings](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy) to transmit in http internally.
-- If you're not able to obtain a certificate, you can [use self-signed certificate](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-youre-unable-to-obtain-a-certificate) (Will show a warning when the page is opened)
 
 # Step 1-3: Obtain Free Certificate from Let's Encrypt
 
