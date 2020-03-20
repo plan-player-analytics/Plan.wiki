@@ -56,8 +56,6 @@ public interface Resolver {
 
 Lets implement a new Resolver one method at a time.
 
-----
-
 ### `Request`-object
 
 `Request` object contains everything the HTTP request has, like Request headers, Request method, URI path (`/some/path/somewhere`), URI query (`?some=1&query=example`). In addition it contains Plan specific user information if present.
@@ -112,8 +110,6 @@ Optional<Response> resolve(Request request) {
 
 </details>
 
-----
-
 ### `canAccess`-method
 
 This method should check if the user viewing the URL is allowed to do so.
@@ -152,8 +148,6 @@ Rest of the `Request` methods can be used for more granular access control.
 > 💡 **Tips**
 > - This method is not called if authentication is not enabled
 > - Implement `NoAuthResolver` if response should always be given
-
-----
 
 ### `resolve`-method
 
@@ -207,8 +201,6 @@ public class ResponseBuilder {
 - Response status code is `200` (OK) by default
 - It is recommended to `setMimeType` before setting content.
 
-----
-
 ### Building
 
 Following qualities are **required**:
@@ -223,8 +215,6 @@ Some methods of the builder set mimetype and content automatically:
 - `redirectTo`
 - `setJSONContent`
 - `setContent(String)` adds `"; charset=utf-8"` to the MimeType if mimetype was set before the call.
-
-----
 
 ### Examples
 
@@ -320,8 +310,6 @@ svc.getResource("PluginName", "example.html", () -> WebResource.create(content))
 
 - If the resource name ends with .html, it is possible for other API users to add javascript or stylesheet snippets to it.
 - After this call Plan will add a config option so that user can customize the file if they wish to do so.
-
-----
 
 ### `WebResource`-class
 
