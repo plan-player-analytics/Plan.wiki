@@ -3,6 +3,7 @@
 - [[API|APIv5]]
   - [DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
   - [Query API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-Query-API)
+  - [PageExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-PageExtension-API)
 - [[Database Schema]]
 - [[Contributing to the Project|Contribution Guidelines]]
   - [[Project Setup]]
