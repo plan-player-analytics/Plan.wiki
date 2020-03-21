@@ -17,7 +17,7 @@ It consists of these parts:
 - [ResourceService](#resourceservice)
   - [Making resources customizable](#making-resources-customizable)
   - [Adding javascript to .html resource](#adding-javascript-to-html-resource)
-  - [Adding stylesheet to .html resource(#adding-stylesheet-to-html-resource)
+  - [Adding stylesheet to .html resource](#adding-stylesheet-to-html-resource)
 
 ----
 
