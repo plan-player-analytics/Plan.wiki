@@ -10,14 +10,14 @@ It consists of these parts:
 
 ## Table of contents
 
-- ResolverService
-  - Creating a Resolver
-  - ResponseBuilder
-  - Registering your Resolver
-- ResourceService
-  - Making resources customizable
-  - Adding javascript to .html resource
-  - Adding stylesheet to .html resource
+- [ResolverService](#resolverservice)
+  - [Creating a Resolver](#creating-a-resolver)
+  - [ResponseBuilder](#responsebuilder)
+  - [Registering your Resolvers](#registering-your-resolvers)
+- [ResourceService](#resourceservice)
+  - [Making resources customizable](#making-resources-customizable)
+  - [Adding javascript to .html resource](#adding-javascript-to-html-resource)
+  - [Adding stylesheet to .html resource(#adding-stylesheet-to-html-resource)
 
 ----
 
