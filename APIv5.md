@@ -103,6 +103,6 @@ Query API is for performing SQL queries and statements on the Plan database. The
 ## PageExtension API
 
 - [Documentation for PageExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-PageExtension-API)
-- **Since:** 5.1 build ###
+- **Since:** 5.1 build 474
 
 PageExtension API is for adding more content to the Plan website. The API is intended for those who want to add new pages or expand the amount of information available on the website.
