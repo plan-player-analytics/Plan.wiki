@@ -11,7 +11,7 @@ This means that you can add a links to important pages related to your server, c
 ## How to get modifyable files
 
 After you have used Plan for a while, the config.yml will have a `Customized_files` section.
-Set any file as `true` and access the page again to place it in `/Plan/web/`-directory (Or copy them from `Plan.jar/assets/Plan/web/`).
+Set any file as `true` and **access the page again** to place its resources in `/Plan/web/`-directory (Or copy them from `Plan.jar/assets/Plan/web/`).
 
 Afterwards you can modify the files in `/Plan/web/` and Plan will use them!
 
