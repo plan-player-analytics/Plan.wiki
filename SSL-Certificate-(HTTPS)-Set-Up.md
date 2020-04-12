@@ -195,6 +195,14 @@ SSL_certificate.Key_pass| MnD3bU5HpmPXag0e
 SSL_certificate.Store_pass| wDwwf663NLTm73gL
 SSL_certificate.Alias| DefaultPlanCert
 
+```yml
+        SSL_certificate:
+            KeyStore_path: PlanCert.jks
+            Key_pass: MnD3bU5HpmPXag0e
+            Store_pass: wDwwf663NLTm73gL
+            Alias: DefaultPlanCert
+```
+
 Self signed certificates cause browsers to display security warning:  
 ![Certificate Warning](https://puu.sh/wY5Gs/91883c1ced.jpg)
 
