@@ -123,6 +123,8 @@ Creating a new file on a FTP client may create a new text file, which will cause
 -name <alias> \
 -out pkcs.p12
 ```
+- The command will ask for store_pass.
+- When entering config settings to Plan leave Key_pass as empty `""`
 
 </details>
 
