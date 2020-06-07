@@ -9,11 +9,13 @@ Plan has some placeholders.
 > Plan fetches data from database for the placeholders, and the values are not cached.  
 > **DO NOT USE the placeholders in scoreboards, tab list or anything that updates frequently**
 
-Page version: **5.0 build 382**
+Page version: **5.0 build 586**
 
 ## List of Placeholders
 
 Use placeholders like this: `%plan_<placeholder>%`
+
+- All placeholders with `_day`, `_week` and `_month` show data for last 24h, 7d and 30d respectively.
 
 ### Player
 
