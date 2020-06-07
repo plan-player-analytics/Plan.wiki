@@ -9,7 +9,7 @@ Plan has some placeholders.
 > Plan fetches data from database for the placeholders, and the values are not cached.  
 > **DO NOT USE the placeholders in scoreboards, tab list or anything that updates frequently**
 
-Page version: **5.0 build 586**
+Page version: **5.0 build 597**
 
 ## List of Placeholders
 
@@ -123,6 +123,7 @@ sessions_afk_time_week
 sessions_afk_time_month
 
 sessions_unique_players_total
+sessions_unique_players_today
 sessions_unique_players_day
 sessions_unique_players_week
 sessions_unique_players_month
