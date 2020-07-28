@@ -61,7 +61,7 @@ String result = queryService.query(
     (PreparedStatement) statement -> {
         statement.setString(1, playerUUID.toString());
         try (ResultSet results = statement.executeQuery()) {
-            return set.next ? set.getString("name") : null;
+            return results.next ? results.getString("name") : null;
         }
     }
 );
