@@ -65,7 +65,7 @@ Place Plan.jar to the plugin directory (`/plugins/`) and restart the server.
 
 `Plan/config.yml` should appear in the plugin directory.
 
-Set `Server.IP` setting in the Plan config to point to your server machine:
+Set `Server.IP` setting in the Plan config to an IP or address that points to the machine your server is on:
 ```yml
 Server:
     IP: play.exampleserver.com
