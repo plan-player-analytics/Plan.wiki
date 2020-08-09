@@ -177,7 +177,7 @@ Level | Can access | When registering in game
 
 If you are running Plan behind a proxy like Nginx or Apache, and would like to use their HTTPS instead, you can!
 
-You need to set `SSL_Certificate.KeyStore_path` to `proxy` in Plan config and Plan will run HTTP, but serve all links and requests like it would be running HTTPS.
+You need to set `SSL_Certificate.KeyStore_path` to `proxy` in Plan config and Plan will run HTTP, but serve all links and requests like it would be running HTTPS. Make sure that your proxy config uses `http://` in the proxy pass address.
 
 > 📢 **Important**  
 > Make sure that Plan `Alternative_IP` points to your Proxy, and that the proxy points to the Plan webserver.
