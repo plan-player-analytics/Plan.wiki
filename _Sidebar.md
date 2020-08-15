@@ -12,10 +12,10 @@
 
 ## Tutorials
 ### Configuration
-- [[Bukkit/Sponge Set-Up|Bukkit Set-Up]]
-- [[Bungee Set-Up]]
-- [[Bukkit Configuration]]
-- [[Bungee Configuration]]
+- [[Game server Set-up|Bukkit Set-Up]]
+- [[Network Set-up|Bungee Set-Up]]
+- [[Game server Configuration|Bukkit Configuration]]
+- [[Network Configuration|Bungee Configuration]]
 - [[SSL Certificate (HTTPS) Set-Up]]
 - [Commands & Permissions](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Commands-%26-Permissions)
 - [[PlaceholderAPI]]
