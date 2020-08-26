@@ -1,8 +1,8 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Commands & Permissions
 
-- [Plugin.yml](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/resources/plugin.yml)
-- [Permissions Enum](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/Permissions.java)
+- [Plugin.yml (Bukkit permissions, ignore grouped permissions for other platforms)](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/plugin.yml#L39)
+- [Permissions Enum](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/settings/Permissions.java)
 
 This page is an in depth documentation of all permissions & commands.  
 Page version: **5.0 build 249**
