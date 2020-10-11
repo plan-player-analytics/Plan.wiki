@@ -154,7 +154,7 @@ If you didn't reload Plan after the last step, do so now with `/plan reload`.
 Find the address in the Plan enable log on the console like in the previous step, and try to access it with your browser.
 
 > 💡 **Tip**  
-> You can also get a link to the page by using `/plan analyze` command.
+> You can also get a link to the page by using `/plan server` command.
 
 > 💭 **Why can't I access the page?**  
 >
