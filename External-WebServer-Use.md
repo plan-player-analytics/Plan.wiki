@@ -3,7 +3,7 @@
 
 Plan offers some **limited support** for use with an external WebServer running on the same machine as the minecraft server. (And possibly another machine if network mounted drives are available)
 
-This is done by exporting the HTML files periodically or manually. (With /plan m export command, that allows export of player pages, json or server.json)
+This is done by exporting the HTML files periodically or manually. (With /plan export command, that allows export of player pages, json or server.json)
 
 ## Enabling HTML Export
 
