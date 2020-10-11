@@ -5,222 +5,174 @@
 - [Permissions Enum](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/settings/Permissions.java)
 
 This page is an in depth documentation of all permissions & commands.  
-Page version: **5.0 build 249**
+Page version: **5.1 build 768**
 
 ### Contents
 
-- Commands & Related permissions
-- Plan Commands
-- PlanBungee Commands
-- Permission Node Groups
+- Permissions
+- Commands
 
-# Commands & Related permissions
+# Permissions
 
-Command | Permission | Default 
---- | ---- | ------ 
-`/plan` | plan.? | true 
-`/plan inspect` | plan.inspect.base | true 
-`/plan inspect [player]` | plan.inspect.other | OP 
-`/plan qinspect` | plan.qinspect.base | OP 
-`/plan qinspect [player]` | plan.qinspect.other | OP 
-`/plan analyze` | plan.analyze | OP 
-`/plan search [argument]` | plan.search | OP 
-`/plan servers` | plan.manage | OP
-`/plan network` | plan.analyze | OP
-`/plan reload` | plan.reload | OP 
-`/plan info` | plan.info | OP 
-`/plan manage` | plan.manage | OP 
-`/plan register` | none / plan.webmanage | - / OP 
-`/plan webuser` | plan.webmanage | OP 
-Ignore commands used | plan.ignore.commanduse | false 
-Ignore AFKing | plan.ignore.afk | false
-Receive update notifications | apf.notify | OP
+Permission | Default | Description
+-- | -- | --
+plan.server|op|Access /plan server command
+plan.servers|op|Access /plan servers command
+plan.network|op|Access /plan network command
+plan.player.self|true|Access /plan player command, get link to own player page
+plan.player.other|op|get link to anyone's player page
+plan.search|op|Access /plan search command
+plan.ingame.self|true|Access /plan ingame command, view own data in game
+plan.ingame.other|op|view anyone's data in game
+plan.register.self|true|Access /plan register command, register user that can view player's own page
+plan.register.other|op|Access /plan register command, register user that can view any page, or register users for others
+plan.unregister.self|true|Access /plan unregister command, remove own Plan-user
+plan.unregister.other|op|remove anyone's Plan-user
+plan.info|op|Access /plan info command
+plan.reload|op|Access /plan reload command
+plan.disable|op|Access /plan disable command
+plan.users|op|Access /plan users command, Plan-user list
+plan.data.base|op|Access /plan db command
+plan.data.backup|op|Access /plan db backup command
+plan.data.restore|op|Access /plan db restore command
+plan.data.move|op|Access /plan db move command
+plan.data.hotswap|op|Access /plan db hotswap command
+plan.data.clear|op|Access /plan db clear command
+plan.data.remove.player|op|Access /plan db remove command
+plan.data.remove.server|op|Access /plan db uninstalled command
+plan.data.export|op|Access /plan export command
+plan.data.import|op|Access /plan import command
+plan.json.self|true|Access /plan json command, download own Plan data as .json
+plan.json.other|op|download anyone's Plan data as .json
+plan.ignore.commanduse|false|Commands used by this player are ignored
+plan.ignore.afk|false|AFK Time not calculated for this player
 
-# Plan Commands
+# Commands
 
-All commands take a `?` after the command to display Aliases and more information about the command.
+On proxy platforms (Bungeecord, Velocity) `/plan` command is `/planproxy` to allow executing both on servers.
+The permissions are the same and all subcommands are available on all platforms.
 
 ### `/plan`
+> **Permission**: none
+> Main command, only shows subcommands that are permitted.
 
-> **Permission:** plan.?
->
-> Base command, displays help.
->
-> Alias: `/plan help`
+### `/planproxy`
+> **Permission**: none
+> Main command on proxy platforms, only shows subcommands that are permitted.
+> Aliases `planbungee, planvelocity`
 
-### `/plan inspect [playername]`
-
-> **Permission:** plan.inspect.base, [plan.inspect.other]
->
-> Displays link to player's Player page. Refreshes the web page contents.
-> If [playername] argument is not specified the issuing player's name is used.
->
-> Alias: `/plan [playername]`
-
-### `/plan qinspect [playername]`
-
-> **Permission:** plan.qinspect.base, [plan.qinspect.other]
->
-> Displays information about the player in game
-
-### `/plan analyze [server]`
-
-> **Permission:** plan.analyze
->
-> Displays link to the Server page. Refreshes Analysis results
-> If [server] argument is not given the current server is analysed.
->
-> Alias: `/plan a`, `/plan analyse`, `/plan analysis`
-
-### `/plan search [arg]`
-
-> **Permission:** plan.search
->
-> Displays player names that match the search argument.
-> For example: '1122' - Rsl1122, Du1122de
-
-### `/plan players`
-
-> **Permission:** plan.inspect.other
->
-> Displays a link to the Players page
->
-> Alias: `/plan pl`, `/plan playerlist`, `/plan list`
+### `/plan server [server]`
+> **Permission**: `plan.server`
+> Displays link to /server page
+> Aliases `analyze, a, analyse, analysis`
 
 ### `/plan servers`
-
-> **Permission:** plan.manage
->
-> This is a network command. Displays a list of all servers in the database
->
-> Alias: `/plan serverlist`, `/plan listservers`, `/plan sl`, `/plan ls`
+> **Permission**: `plan.servers`
+> List servers and their IDs in Plan database
+> Aliases `serverlist, listservers, sl, ls`
 
 ### `/plan network`
+> **Permission**: `plan.network`
+> Displays link to /network page
+> Aliases `netw`
 
-> **Permission:** plan.analyze
->
-> This is a network command. Displays a link to Network page
->
-> Alias: `/plan n`, `/plan netw`
+### `/plan player [name/uuid]`
+> **Permission**: `plan.player.self`
+> Displays link to /player page, viewing other player's links requires `plan.player.other`
+> Aliases `inspect`
 
-### `/plan reload`
+### `/plan players`
+> **Permission**: `plan.player.other`
+> Displays link to /players page
+> Aliases `pl, playerlist, list`
 
-> **Permission:** plan.reload
->
-> Restarts the plugin
+### `/plan search <part>`
+> **Permission**: `plan.search`
+> Lookup player names
+
+### `/plan ingame [name/uuid]`
+> **Permission**: `plan.ingame.self`
+> View player info in game, viewing other player's info requires `plan.ingame.other`
+> Aliases `qinspect`
+
+### `/plan json [name/uuid]`
+> **Permission**: `plan.json.self`
+> Displays link to player's json data download, viewing other player's link requires `plan.json.other`
+
+### `/plan accept`
+> **Permission**: none
+> Accept a pending action
+> Aliases `yes, y`
+
+### `/plan cancel`
+> **Permission**: none
+> Cancel a pending action
+> Aliases `deny, no, n`
 
 ### `/plan info`
+> **Permission**: `plan.info`
+> View information about the plugin status
 
-> **Permission:** plan.info
->
-> Information about the plugin: Current version, update availability, database in use
+### `/plan reload`
+> **Permission**: `plan.reload`
+> Restart the plugin and reload changes in config
 
-### `/plan manage <subcommand>`
+### `/plan disable [feature]`
+> **Permission**: `plan.disable`
+> Disable the plugin or a feature until next reload
 
-> **Permission:** plan.manage
->
-> Manage the plugin: Database, Bungee connection, Features
->
-> Alias: `/plan m <subcommand>`
+### `/plan register [--code ${code}]`
+> **Permission**: `plan.register.self`
+> Display link to /register page or complete registration. Registering users for other players requires `plan.register.other`
 
-Subcommand | Description
--- | --
-`move <fromDB> <toDB> [-a]` | Move data between databases, only with local database settings for sqlite/h2/mysql, arguments can be sqlite/mysql/h2
-`backup <DB>` | Backups a database to a new SQLite .db file, DB can be sqlite/mysql/h2
-`restore <Filename.db> <dbTo> [-a]` | Restore a backup created with backup command, dbTo can be sqlite/mysql/h2
-`remove <player> [-a]` | Removes specific player's data from the active database.
-`hotswap <DB>` | Used to quickly swap between sqlite, h2 & mysql after a move for example
-`clear <DB> [-a]` | Clears one of the active databases completely
-`uninstalled <server id>` | Sets the server as uninstalled in the Plan database
-`con` | Debug connections by attempting a connection to and from each webserver address in the database
-`import <plugin>/list [import args]` | Used to import data from elsewhere, currently only supports `offline` as argument
-`disable <feature>` | Used to temporarily disable a feature until next plugin reload. Currently only takes `kickcount` as argument.
+### `/plan unregister [username]`
+> **Permission**: `plan.unregister.self`
+> Unregister user, unregistering users for other players requires `plan.unregister.other`
 
-### `/plan register <password> [username] [permission level]`
+### `/plan users`
+> **Permission**: `plan.users`
+> List registered Plan users
+> Aliases `webusers, web`
 
-> **Permission:** `<none>` / [plan.webmanage]
->
-> Registers a new web user, for the current player or for another user.
-> Shortcut alias for `/plan webuser register`
->
-> If registering for current player the permission level is determined by the permissions the player has.
->
-> See [HTTPS Set up](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/SSL-Certificate-%28HTTPS%29-Set-Up) for more info about web users.
+### `/plan export [export kind]`
+> **Permission**: `plan.export`
+> Export some files
 
-### `/plan webuser <subcommand>`
+### `/plan import [import kind]`
+> **Permission**: `plan.import`
+> Import some data to Plan
 
-> **Permission:** plan.webmanage
->
-> Manage web users.
->
-> Alias: `/plan web <subcommand>`
+### `/plan db [subcommand]`
+> **Permission**: `plan.data.base`
+> Perform actions on the Plan database
+> Aliases `database`
 
-Subcommand | Description
--- | --
-`register <password> [name] [lvl]` | Registers a new web user to be used on HTTPS login prompt
-`level `| Information about the lvl argument for register
-`list `| Lists registered web users
-`check <username>` | Checks specific web user if it exists
-`delete <username>` | Deletes a web user if it exists
+## Subcommands for `/plan db`
 
-### `/plan dev <operation>`
+### `/plan db backup`
+> **Permission**: `plan.data.backup`
+> Backup a database to an sqlite file
 
-> **Permission:** plan.*
->
-> Enabled when `Plugin.Dev: true`.
-> Used for testing functions not testable with unit tests.
+### `/plan db restore`
+> **Permission**: `plan.data.restore`
+> Restore a database from an sqlite file
 
-# PlanBungee commands
+### `/plan db move`
+> **Permission**: `plan.data.move`
+> Move data from one Plan database to another, overwriting old data in the process
 
-Bungee has many of the same commands as Bukkit/Sponge instances. Shared commands are not listed here.
+### `/plan db hotswap`
+> **Permission**: `plan.data.hotswap`
+> Change to another Plan database and reload the plugin
 
-### `/planbungee`
+### `/plan db clear`
+> **Permission**: `plan.data.clear`
+> Remove ALL data from a database
 
-> **Permission:** plan.*
->
-> Base command for Bungee
+### `/plan db remove <name/uuid>`
+> **Permission**: `plan.data.remove.player`
+> Delete data of a player from the current database
 
-### `/planbungee setup`
-
-> **Permission:** plan.*
->
-> Toggle Set-up mode. If Set-up is not allowed all `/plan m setup` attempts will be blocked.
-
-### `/planbungee con`
-
-> **Permission:** plan.*
->
-> Connection debug command. Same as `/plan m con` on a Bukkit instance.
-
-### `/planbungee disable`
-
-> **Permission:** plan.*
->
-> Turns off Plan systems. Afterwards Plan can be enabled using /plan reload.
-> Does not support replacing the jar on the fly.
-
-# Permission Groups:
-
-**plan.basic**
-- plan.?
-- plan.inspect
-- plan.qinspect
-
-**plan.advanced**
-- plan.basic
-- plan.info
-- plan.qanalyze
-
-**plan.staff**
-- plan.advanced
-- plan.search
-- plan analyze
-- plan.inspect.other
-- plan.qinspect.other
-- plan.reload
-- plan.webmanage
-
-**plan.***
-- plan.staff
-- plan.manage
-- apf.notify
+### `/plan db uninstalled <server>`
+> **Permission**: `plan.data.remove.server`
+> Set a server as uninstalled in the current database
