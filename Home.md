@@ -29,5 +29,6 @@ Here you can find the documentation, examples and tutorials about the usage of P
 
 ### Migration
 
+- [Migration guide from Version 5.1 build 657 to 5.1 build 768 ](https://github.com/plan-player-analytics/Plan/wiki/Migration-guide-to-Version-5.1-build-768)
 - [[Migration guide from Version 4.x.x to Version 5.0]]
 - [Migration guide from Version 3.x.x to Version 4.0.0](https://github.com/plan-player-analytics/Plan/wiki/4.0.0-Set-Up-after-3.6.4)
