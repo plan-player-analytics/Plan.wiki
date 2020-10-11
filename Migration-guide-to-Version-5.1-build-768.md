@@ -41,8 +41,8 @@ plan.manage|plan.data.restore|op|Access /plan db restore command
 plan.manage|plan.data.move|op|Access /plan db move command
 plan.manage|plan.data.hotswap|op|Access /plan db hotswap command
 plan.manage|plan.data.clear|op|Access /plan db clear command
-plan.manage|plan.data.remove.player|op|Access /plan remove command
-plan.manage|plan.data.remove.server|op|Access /plan uninstalled command
+plan.manage|plan.data.remove.player|op|Access /plan db remove command
+plan.manage|plan.data.remove.server|op|Access /plan db uninstalled command
 plan.manage|plan.data.export|op|Access /plan export command
 plan.manage|plan.data.import|op|Access /plan import command
 plan.manage|plan.json.self|true|Access /plan json command, download own Plan data as .json
