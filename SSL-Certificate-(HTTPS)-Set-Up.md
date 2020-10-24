@@ -158,18 +158,21 @@ SSL_certificate.Alias | The alias of the keystore
 
 To access the web page after enabling HTTPS, you need a Web user.
 
-Web users are registered via `/plan(bungee) web register`-command (Alias `/plan register`)
+Web users are registered via the Register page (You can find a link from login page or via `/plan register`-command)
 
-What pages you can access depends on the permission level of the user.
-All players can register a user in game - their level depends on their permissions.
-Web users can also be registered for others when a player has `plan.webmanage` permission.
+Before the user registration is complete a command needs to be run to link the user to a player or to the console.
 
-Level | Can access | When registering in game
+What pages a user can access depends on the permission level of the user.
+Here is how the level is determined and what they can access:
+
+Level | Can access | Permission
 -- | -- | --
-0 | Every page | Requires `plan.server` permission or 0 as command argument
-1 | /players page and /player/name pages | Requires `plan.player.other` permission or 1 as command argument
-2 | /player/webusername page | Requires `plan.player.self` permisison or 2 as command argument
-100 | nothing | If player has no permissions they are given this level
+0 | Every page | plan.server`
+1 | /players page and /player/name pages | `plan.player.other`
+2 | `/player/<linked user>` page | `plan.player.self`
+100 | nothing | If player has none of the permissions they are given this level
+
+There is also a legacy way to register users via `/plan register <password> <user> <permission level>` that requires `plan.register.other` permission to use
 
 # Alternatives
 
