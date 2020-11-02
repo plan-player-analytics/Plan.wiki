@@ -278,6 +278,7 @@ On Pterodactyl the port Plan runs on needs to be allocated.
 - On the right side in `Assign New Allocations`, put your IP Address (Alias is not necessary) & fill in the port(s) you wish to reserve.
 - Next, Choose a server from http(s)://panel.domain.fr/`admin/servers` & navigate to `Build Configuration` > `Allocation Management`
 - Click on `Assign Additional Ports` and choose what port(s) you wish to assign to this server. Click `Update Build Configuration` to save changes.
+- (Restart the docker container to update changes to build config)
 
 After the steps change `Alternative_IP` settings in Plan config to point to the machine Pterodactyl is running on (in step 4).
 
