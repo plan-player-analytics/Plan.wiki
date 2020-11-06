@@ -175,4 +175,4 @@ The permissions are the same and all subcommands are available on all platforms.
 
 ### `/plan db uninstalled <server>`
 > **Permission**: `plan.data.remove.server`
-> Set a server as uninstalled in the current database
+> Set a server as uninstalled in the current database (doesn't remove / delete the data to preserve existing data on player pages, but hides the server from viewed as /server or on network page)
