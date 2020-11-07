@@ -180,12 +180,18 @@ There is also a legacy way to register users via `/plan register <password> <use
 
 If you are running Plan behind a proxy like Nginx or Apache, and would like to use their HTTPS instead, you can!
 
-You need to set `SSL_Certificate.KeyStore_path` to `proxy` in Plan config and Plan will run HTTP, but serve all links and requests like it would be running HTTPS. Make sure that your proxy config uses `http://` in the proxy pass address.
+- You need to set `SSL_Certificate.KeyStore_path` to `proxy` in Plan config and Plan will run HTTP, but serve all links and requests like it would be running HTTPS. Make sure that your proxy config uses `http://` in the proxy pass address.
+- You also need to set `Webserver.Alternative_IP` settings to point to your proxy address (eg `proxy.domain.com`)
 
-> 📢 **Important**  
-> Make sure that Plan `Alternative_IP` points to your Proxy, and that the proxy points to the Plan webserver.
->
-> If you enable proxy mode and *are not* running behind a proxy, Plan will likely serve you `403 Forbidden` every time you try to access the page.
+Example:
+```yml
+Webserver:
+    Alternative_IP: true
+        Address: proxy.domain.com
+    Security:
+        SSL_Certificate:
+            KeyStore_path: proxy
+```
 
 ## If you’re unable to obtain a certificate
 
