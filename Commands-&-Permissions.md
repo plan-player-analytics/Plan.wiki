@@ -47,6 +47,44 @@ Permission | Default | Description
 `plan.ignore.commanduse`|false|Commands used by this player are ignored
 `plan.ignore.afk`|false|AFK Time not calculated for this player
 
+<details>
+<summary>List of permissions for convenience</summary>
+
+```
+- plan.server
+- plan.servers
+- plan.network
+- plan.player.self
+- plan.player.other
+- plan.search
+- plan.ingame.self
+- plan.ingame.other
+- plan.register.self
+- plan.register.other
+- plan.unregister.self
+- plan.unregister.other
+- plan.info
+- plan.reload
+- plan.disable
+- plan.users
+- plan.data.base
+- plan.data.backup
+- plan.data.restore
+- plan.data.move
+- plan.data.hotswap
+- plan.data.clear
+- plan.data.remove.player
+- plan.data.remove.server
+- plan.data.export
+- plan.data.import
+- plan.json.self
+- plan.json.other
+- plan.ignore.commanduse
+- plan.ignore.afk
+```
+
+</details>
+
 # Commands
 
 On proxy platforms (Bungeecord, Velocity) `/plan` command is `/planproxy` to allow executing both on servers.
