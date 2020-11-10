@@ -16,36 +16,36 @@ Page version: **5.1 build 768**
 
 Permission | Default | Description
 -- | -- | --
-plan.server|op|Access /plan server command
-plan.servers|op|Access /plan servers command
-plan.network|op|Access /plan network command
-plan.player.self|true|Access /plan player command, get link to own player page
-plan.player.other|op|get link to anyone's player page
-plan.search|op|Access /plan search command
-plan.ingame.self|true|Access /plan ingame command, view own data in game
-plan.ingame.other|op|view anyone's data in game
-plan.register.self|true|Access /plan register command, register user that can view player's own page
-plan.register.other|op|Access /plan register command, register user that can view any page, or register users for others
-plan.unregister.self|true|Access /plan unregister command, remove own Plan-user
-plan.unregister.other|op|remove anyone's Plan-user
-plan.info|op|Access /plan info command
-plan.reload|op|Access /plan reload command
-plan.disable|op|Access /plan disable command
-plan.users|op|Access /plan users command, Plan-user list
-plan.data.base|op|Access /plan db command
-plan.data.backup|op|Access /plan db backup command
-plan.data.restore|op|Access /plan db restore command
-plan.data.move|op|Access /plan db move command
-plan.data.hotswap|op|Access /plan db hotswap command
-plan.data.clear|op|Access /plan db clear command
-plan.data.remove.player|op|Access /plan db remove command
-plan.data.remove.server|op|Access /plan db uninstalled command
-plan.data.export|op|Access /plan export command
-plan.data.import|op|Access /plan import command
-plan.json.self|true|Access /plan json command, download own Plan data as .json
-plan.json.other|op|download anyone's Plan data as .json
-plan.ignore.commanduse|false|Commands used by this player are ignored
-plan.ignore.afk|false|AFK Time not calculated for this player
+`plan.server`|op|Access `/plan server` command
+`plan.servers`|op|Access `/plan servers` command
+`plan.network`|op|Access `/plan network` command
+`plan.player.self`|true|Access `/plan player` command, get link to own player page
+`plan.player.other`|op|get link to anyone's player page
+`plan.search`|op|Access `/plan search` command
+`plan.ingame.self`|true|Access `/plan ingame` command, view own data in game
+`plan.ingame.other`|op|view anyone's data in game
+`plan.register.self`|true|Access `/plan register` command, register user that can view player's own page
+`plan.register.other`|op|Access `/plan register` command, register user that can view any page, or register users for others
+`plan.unregister.self`|true|Access `/plan unregister` command, remove own Plan-user
+`plan.unregister.other`|op|remove anyone's Plan-user
+`plan.info`|op|Access `/plan info` command
+`plan.reload`|op|Access `/plan reload` command
+`plan.disable`|op|Access `/plan disable` command
+`plan.users`|op|Access `/plan users` command, Plan-user list
+`plan.data.base`|op|Access `/plan db` command
+`plan.data.backup`|op|Access `/plan db backup` command
+`plan.data.restore`|op|Access `/plan db restore` command
+`plan.data.move`|op|Access `/plan db move` command
+`plan.data.hotswap`|op|Access `/plan db hotswap` command
+`plan.data.clear`|op|Access `/plan db clear` command
+`plan.data.remove.player`|op|Access `/plan db remove` command
+`plan.data.remove.server`|op|Access `/plan db uninstalled` command
+`plan.data.export`|op|Access `/plan export` command
+`plan.data.import`|op|Access `/plan import` command
+`plan.json.self`|true|Access `/plan json` command, download own Plan data as .json
+`plan.json.other`|op|download anyone's Plan data as .json
+`plan.ignore.commanduse`|false|Commands used by this player are ignored
+`plan.ignore.afk`|false|AFK Time not calculated for this player
 
 # Commands
 
