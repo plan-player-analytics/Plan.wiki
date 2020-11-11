@@ -1,7 +1,7 @@
 ![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Plan API version 5 - Page Extension API
 
-This page is about API that is available in version 5.1 and above.
+This page is about API that is available in version **5.1** and above.
 API can be called on all platforms.
 
 Page Extension API is for adding content to the Plan website.
