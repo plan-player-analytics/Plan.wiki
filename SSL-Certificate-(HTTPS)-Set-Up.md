@@ -12,10 +12,11 @@ These icons are used to aid during installation
 🚧 Additional steps for some users  
 💡 Extra stuff  
 
-**Alternatives**:
+## Alternatives:
 
-- If you're using a reverse-proxy with https, you can set up [Proxy-settings](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy) to transmit in http internally.
-- If you're not able to obtain a certificate, you can [use self-signed certificate](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-youre-unable-to-obtain-a-certificate) (Will show a warning when the page is opened)
+- If you're using a **reverse-proxy with https**, you can set up [Proxy-settings](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy) to transmit in http internally.
+- If you're not able to obtain a certificate, you can [use **self-signed certificate**](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-youre-unable-to-obtain-a-certificate) (Will show a warning when the page is opened)
+- If you can't set up https in any way but still want to secure your website, you can use the built in **IP whitelist**
 
 ----
 
