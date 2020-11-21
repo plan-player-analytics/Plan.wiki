@@ -190,7 +190,7 @@ Webserver:
     Alternative_IP: true
         Address: proxy.domain.com
     Security:
-        SSL_Certificate:
+        SSL_certificate:
             KeyStore_path: proxy
 ```
 
