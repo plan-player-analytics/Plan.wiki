@@ -14,7 +14,7 @@ After you have used Plan for a while, the config.yml will have a `Customized_fil
 
 - Set any file as `true`
 - reload Plan 
-- **access the page again** to place its resources in `/Plan/web/`-directory 
+- ❗ **access the page again** to place its resources in `/Plan/web/`-directory 
 - (Or copy them from `Plan.jar/assets/Plan/web/`).
 
 Afterwards you can modify the files in `/Plan/web/` and Plan will use them!
