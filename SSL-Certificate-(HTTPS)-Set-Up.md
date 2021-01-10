@@ -182,13 +182,13 @@ There is also a legacy way to register users via `/plan register <password> <use
 If you are running Plan behind a proxy like Nginx or Apache, and would like to use their HTTPS instead, you can!
 
 - You need to set `SSL_Certificate.KeyStore_path` to `proxy` in Plan config and Plan will run HTTP, but serve all links and requests like it would be running HTTPS. Make sure that your proxy config uses `http://` in the proxy pass address.
-- You also need to set `Webserver.Alternative_IP` settings to point to your proxy address (eg `proxy.domain.com`)
+- You also need to set `Webserver.Alternative_IP` settings to point to your proxy address (eg `analytics.domain.com`)
 
 Example:
 ```yml
 Webserver:
     Alternative_IP: true
-        Address: proxy.domain.com
+        Address: analytics.domain.com # The address that your reverse-proxy has
     Security:
         SSL_certificate:
             KeyStore_path: proxy
