@@ -196,7 +196,7 @@ public CallEvents[] callExtensionMethodsOn() {
 }
 ```
 
-- `DataExtension#callExtensionMethodsOn` can be overridden to change default event call behavior.
+- `DataExtension#callExtensionMethodsOn` can be overridden to change default event call behavior (default: PLAYER_JOIN, PLAYER_LEAVE, SERVER_EXTENSION_REGISTER).
 - Explanations
   - Empty array: Plan will not call the methods automatically, see below for manual calls.
   - `PLAYER_JOIN`: Plan calls player methods after a Join event (Bukkit/Bungee: MONITOR, Sponge: POST)
