@@ -32,7 +32,7 @@ At the end of this tutorial you will have
 
 # Goal #1: Adding Plan API as a dependency
 
-## Step 1: Add Plan repository to your project
+## 1.1: Add Plan repository to your project
 
 ### Maven
 
@@ -62,7 +62,7 @@ maven {
 - Go to https://bintray.com/rsl1122/Plan-repository/Plan-API and click Set Me Up!
 - Select your build tool or downloading alternative & follow the instructions there
 
-## Step 2: Add Plan API as a dependency
+## 1.2: Add Plan API as a dependency
 
 - Go to https://bintray.com/rsl1122/Plan-repository/Plan-API and see what is  the latest version number under *Versions*. No need to download anything.
 
@@ -90,7 +90,7 @@ testCompileOnly 'com.djrapitops:Plan-api:...'
 
 - Add Plan API as a dependency in your build tool.
 
-## Step 3: Add Plan as a soft-dependency in your plugin
+## 1.3: Add Plan as a soft-dependency in your plugin
 
 ### Spigot, Nukkit & Bungeecord (plugin.yml)
 
@@ -119,7 +119,7 @@ softdepend: ["Plan"]
 
 # Goal #2: Access Plan API from your plugin
 
-## Step 1: Create a class to separate Plan imports from your main class
+## 2.1: Create a class to separate Plan imports from your main class
 
 In order to keep Plan as an optional dependency, all access to the Plan API should be made from a separate class. In this tutorial this will be called `PlanHook`, but you can call it whatever you want.
 
@@ -247,7 +247,7 @@ Here is some more explanation for each section of the code in case you need more
 
 </details>
 
-## Step 2: construct and call the PlanHook in your plugin enable.
+## 2.2: construct and call the PlanHook in your plugin enable.
 
 In this example the Spigot `JavaPlugin#onEnable` is used, but you can add these methods to wherever you wish, as long as it is called after Plan has been loaded & enabled.
 
@@ -271,7 +271,7 @@ public void onEnable() {
 
 You might have noticed that there was a `MyPluginDataExtension` in the previous section, this is what is going to be implemented next.
 
-## Step 1: Create your DataExtension class
+## 3.1: Create your DataExtension class
 
 Let's look at this example class:
 ```java
