@@ -3,9 +3,6 @@
 
 Welcome to using Plan API v5.
 
-<details>
-<summary><b>API module dependency information</b></summary>
-
 Plan API is distributed via Bintray repository:
 ```
 <repository>
@@ -32,8 +29,6 @@ https://bintray.com/rsl1122/Plan-repository/Plan-API
 Remember to add `"Plan"` as a softdependency to your plugin information (plugin.yml / Plugin annotation).
 
 > All Plan API related things should be done in it's own class to avoid NoClassDefFoundError if Plan is not installed. 
-
-</details>
 
 - [Javadocs for the API](https://plan-player-analytics.github.io/Plan/api/)
 
@@ -88,6 +83,7 @@ CapabilityService.getInstance().registerEnableListener(
 
 ## DataExtension API
 
+- [Getting started with DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/DataExtension-API---Getting-started)
 - [Documentation for DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
 - **Since:** 4.8.0
 
