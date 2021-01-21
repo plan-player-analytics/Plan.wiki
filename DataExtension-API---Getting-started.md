@@ -247,7 +247,7 @@ Here is some more explanation for each section of the code in case you need more
 
 </details>
 
-## 2.2: construct and call the PlanHook in your plugin enable.
+## 2.2: Construct and call the PlanHook in your plugin enable.
 
 In this example the Spigot `JavaPlugin#onEnable` is used, but you can add these methods to wherever you wish, as long as it is called after Plan has been loaded & enabled.
 
