@@ -253,8 +253,8 @@ In this example the Spigot `JavaPlugin#onEnable` is used, but you can add these 
 
 > 💭 **When does Plan enable?**
 >
-> - Spigot & Nukkit: After worlds have been loaded
-> - Sponge: on `GameStartedServerEvent`
+> - Spigot & Nukkit:After dependencies have enabled & worlds have been loaded
+> - Sponge: After dependencies on on `GameStartedServerEvent`
 > - BungeeCord: After dependencies
 > - Velocity: After dependencies on `ProxyInitializeEvent`
 
