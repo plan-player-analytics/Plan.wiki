@@ -251,6 +251,13 @@ Here is some more explanation for each section of the code in case you need more
 
 In this example the Spigot `JavaPlugin#onEnable` is used, but you can add these methods to wherever you wish, as long as it is called after Plan has been loaded & enabled.
 
+> 💭 **When does Plan enable?**
+>
+> - Spigot & Nukkit: After worlds have been loaded
+> - Sponge: on `GameStartedServerEvent`
+> - BungeeCord: After dependencies
+> - Velocity: After dependencies on `ProxyInitializeEvent`
+
 ```java
 MyPluginDatabase database; // The example plugin has a database
 
