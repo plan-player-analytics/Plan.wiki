@@ -4,7 +4,7 @@
 Welcome to using Plan API v5.
 
 Plan API is distributed via Bintray repository:
-```
+```xml
 <repository>
     <snapshots>
         <enabled>false</enabled>
@@ -14,8 +14,7 @@ Plan API is distributed via Bintray repository:
     <url>https://dl.bintray.com/rsl1122/Plan-repository</url>
 </repository>
 ```
-
-```
+```xml
 <dependency>
     <groupId>com.djrapitops</groupId>
     <artifactId>Plan-api</artifactId>
@@ -31,6 +30,38 @@ Remember to add `"Plan"` as a softdependency to your plugin information (plugin.
 > All Plan API related things should be done in it's own class to avoid NoClassDefFoundError if Plan is not installed. 
 
 - [Javadocs for the API](https://plan-player-analytics.github.io/Plan/api/)
+
+### Table of contents
+
+- DataExtension API
+- Query API
+- PageExtension API
+- Checking that needed capabilities of the API are available
+- Listening for Plan reloads
+
+## DataExtension API
+
+- [Getting started with DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/DataExtension-API---Getting-started)
+- [Documentation for DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
+- **Since:** 4.8.0
+
+DataExtension API is for adding data of plugins to Plan. The provided data is placed in Plan database, so that it can be accessed on servers in the network. The values are displayed on the web panel, and so server admins get a more complete picture of what is going on their server. In addition basic calculations are performed on the provided values, such as totals, averages and percentages.
+
+## Query API
+
+- [Getting started with Query API](https://github.com/plan-player-analytics/Plan/wiki/Query-API-Getting-started)
+- [Documentation for Query API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-Query-API)
+- **Since:** 4.9.0
+
+Query API is for performing SQL queries and statements on the Plan database. The API is intended for those who want to store data of their plugins for DataExtension API in the Plan database (in case they don't have their own storage) or want to use Plan data.
+
+## PageExtension API
+
+- [Documentation for PageExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-PageExtension-API)
+- **Since:** 5.1 build 474
+
+PageExtension API is for adding more content to the Plan website. The API is intended for those who want to add new pages or expand the amount of information available on the website.
+
 
 ## Checking that needed capabilities of the API are available
 
@@ -80,26 +111,3 @@ CapabilityService.getInstance().registerEnableListener(
 ```
 
 </details> 
-
-## DataExtension API
-
-- [Getting started with DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/DataExtension-API---Getting-started)
-- [Documentation for DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
-- **Since:** 4.8.0
-
-DataExtension API is for adding data of plugins to Plan. The provided data is placed in Plan database, so that it can be accessed on servers in the network. The values are displayed on the web panel, and so server admins get a more complete picture of what is going on their server. In addition basic calculations are performed on the provided values, such as totals, averages and percentages.
-
-## Query API
-
-- [Getting started with Query API](https://github.com/plan-player-analytics/Plan/wiki/Query-API-Getting-started)
-- [Documentation for Query API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-Query-API)
-- **Since:** 4.9.0
-
-Query API is for performing SQL queries and statements on the Plan database. The API is intended for those who want to store data of their plugins for DataExtension API in the Plan database (in case they don't have their own storage) or want to use Plan data.
-
-## PageExtension API
-
-- [Documentation for PageExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-PageExtension-API)
-- **Since:** 5.1 build 474
-
-PageExtension API is for adding more content to the Plan website. The API is intended for those who want to add new pages or expand the amount of information available on the website.
