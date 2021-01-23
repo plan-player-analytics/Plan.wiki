@@ -219,7 +219,7 @@ public void onEnable() {
     ... // The example plugin enables itself
     
     try {
-        new PlanHook().hookIntoPlan();
+        Optional<QueryAPIAccessor> = new PlanHook().hookIntoPlan();
     } catch (NoClassDefFoundError planIsNotInstalled) {
         // Plan is not installed
     }
