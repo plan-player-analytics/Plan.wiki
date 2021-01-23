@@ -91,6 +91,7 @@ DataExtension API is for adding data of plugins to Plan. The provided data is pl
 
 ## Query API
 
+- [Getting started with Query API](https://github.com/plan-player-analytics/Plan/wiki/Query-API-Getting-started)
 - [Documentation for Query API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-Query-API)
 - **Since:** 4.9.0
 
