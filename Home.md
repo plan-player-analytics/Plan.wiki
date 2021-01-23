@@ -5,6 +5,9 @@ Here you can find the documentation, examples and tutorials about the usage of P
 ## Documentation
 - [Javadocs](https://plan-player-analytics.github.io/Plan/)
 - [[API|APIv5]]
+  - [DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
+  - [Query API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-Query-API)
+  - [PageExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-PageExtension-API)
 - [[Database Schema]]
 - [[Possible GDPR Privacy Policy section]]
 - [[Contributing to the Project|Contribution Guidelines]]
