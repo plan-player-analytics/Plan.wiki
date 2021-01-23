@@ -59,8 +59,6 @@ Lets implement a new Resolver one method at a time.
 
 ### `Request`-object
 
-`Request` object contains everything the HTTP request has, like Request headers, Request method, URI path (`/some/path/somewhere`), URI query (`?some=1&query=example`). In addition it contains Plan specific user information if present.
-
 Here are the methods of Request:
 ```java
 public final class Request {
@@ -74,6 +72,8 @@ public final class Request {
 ```
 
 `URIPath`, `URIQuery` and `WebUser` have methods for reading different parts of the request.
+
+`Request` object contains everything the HTTP request has, like Request headers, Request method, URI path (`/some/path/somewhere`), URI query (`?some=1&query=example`). In addition it contains Plan specific user information if present.
 
 > 💡 **Tips**
 > - headers that can have multiple values (Like `Cookie`) are split with `;` character
@@ -115,17 +115,6 @@ Optional<Response> resolve(Request request) {
 
 This method should check if the user viewing the URL is allowed to do so.
 
-> The WebUser permissions **are not Minecraft user permissions**. They are an upcoming feature of Plan and will be managed by the admins via Plan.
->
-> You can check if this feature is available with Capability `PAGE_EXTENSION_USER_PERMISSIONS`
->
-> Before the feature arrives, consider using existing page permissions:
-> 
-> Permission level - permission
-> - 0 - page.server / page.network
-> - 1 - page.players
-> - 2 - page.player.self
-
 Here is an example that only checks the user's permission regardless of the accessed URIPath or URIQuery.
 
 ```java
@@ -142,6 +131,17 @@ public class YourResolver implements Resolver {
 }
 ```
 
+> The WebUser permissions **are not Minecraft user permissions**. They are an upcoming feature of Plan and will be managed by the admins via Plan.
+>
+> You can check if this feature is available with Capability `PAGE_EXTENSION_USER_PERMISSIONS`
+>
+> Before the feature arrives, consider using existing page permissions:
+> 
+> Permission level - permission
+> - 0 - page.server / page.network
+> - 1 - page.players
+> - 2 - page.player.self
+
 Rest of the `Request` methods can be used for more granular access control.
 
 > 📢 **Don't return `false` unless a 403 Forbidden should be shown**
@@ -153,8 +153,6 @@ Rest of the `Request` methods can be used for more granular access control.
 ### `resolve`-method
 
 This method links `Request`s to appropriate `Response` objects.
-
-You can use `newResponseBuilder()` to begin building a new `Response`. You can learn more about the builder below.
 
 ```java
 public class YourResolver implements Resolver {
@@ -168,6 +166,8 @@ public class YourResolver implements Resolver {
     }
 }
 ```
+
+You can use `newResponseBuilder()` to begin building a new `Response`. You can learn more about the builder below.
 
 Following Exceptions can be thrown for automated responses:
 - `NotFoundException` for a 404 not found page
@@ -201,21 +201,6 @@ public class ResponseBuilder {
 
 - Response status code is `200` (OK) by default
 - It is recommended to `setMimeType` before setting content.
-
-### Building
-
-Following qualities are **required**:
-
-- Response status code must be between 100 (exclusive) and 600 (inclusive)
-- Content must be defined with one of `setContent` or `setJSONContent` methods.
-- MIME Type must be set with `setMimeType` if Content is not 0 bytes
-
-If these qualities are not met, an `InvalidResponseException` is thrown on `ResponseBuilder#build`.
-
-Some methods of the builder set mimetype and content automatically:
-- `redirectTo`
-- `setJSONContent`
-- `setContent(String)` adds `"; charset=utf-8"` to the MimeType if mimetype was set before the call.
 
 ### Examples
 
@@ -260,6 +245,21 @@ Response.builder()
 // Redirection to another address
 Response.builder().redirectTo(location).build();
 ```
+
+### Building
+
+Following qualities are **required**:
+
+- Response status code must be between 100 (exclusive) and 600 (inclusive)
+- Content must be defined with one of `setContent` or `setJSONContent` methods.
+- MIME Type must be set with `setMimeType` if Content is not 0 bytes
+
+If these qualities are not met, an `InvalidResponseException` is thrown on `ResponseBuilder#build`.
+
+Some methods of the builder set mimetype and content automatically:
+- `redirectTo`
+- `setJSONContent`
+- `setContent(String)` adds `"; charset=utf-8"` to the MimeType if mimetype was set before the call.
 
 > 💡 **Tips**
 > - Many Mime types are already defined in [`MimeType`-class](https://github.com/plan-player-analytics/Plan/blob/master/Plan/api/src/main/java/com/djrapitops/plan/delivery/web/resolver/MimeType.java#L19)
@@ -336,12 +336,6 @@ public interface WebResource {
 
 ## Adding javascript to .html resource
 
-`<script src="./js"></script>` snippets can be added to 3 `Position`s in a .html file:
-
-- `PRE_CONTENT` - to the `<head>`, loaded before content
-- `PRE_MAIN_SCRIPT` - before `<script id="mainScript">` (Recommended for libraries and page stucture modifications)
-- `AFTER_MAIN_SCRIPT` - at the end of the page before `</body>` tag (Recommended for data loading)
-
 This can be done with the following call:
 
 ```java
@@ -349,16 +343,16 @@ ResourceService svc = ResourceService.getInstance();
 svc.addScriptsToResource("PluginName", "customized.html", Position.PRE_CONTENT, "./some.js", "another.js");
 ```
 
+`<script src="./js"></script>` snippets can be added to 3 `Position`s in a .html file:
+
+- `PRE_CONTENT` - to the `<head>`, loaded before content
+- `PRE_MAIN_SCRIPT` - before `<script id="mainScript">` (Recommended for libraries and page stucture modifications)
+- `AFTER_MAIN_SCRIPT` - at the end of the page before `</body>` tag (Recommended for data loading)
+
 You can add a query to the URL if your javascript needs parameters, eg `"./some.js?value=some"` and access them with `URIQuery` in `Resolver#resolve`.  
 Some Plan resources use `${placeholder}` replacement - in these cases you can use `"./some.js?player=${playerUUID}"` for example.
 
 ## Adding stylesheet to .html resource
-
-`<link href="./css" rel="stylesheet"></link>` snippets can be added to 3 `Position`s in a .html file:
-
-- `PRE_CONTENT` - to the `<head>`, loaded before content
-- `PRE_MAIN_SCRIPT` - before `<script id="mainScript">` (Recommended for libraries)
-- `AFTER_MAIN_SCRIPT` - at the end of the page before `</body>` tag
 
 This can be done with the following call:
 
@@ -366,6 +360,12 @@ This can be done with the following call:
 ResourceService svc = ResourceService.getInstance();
 svc.addStylesToResource("PluginName", "customized.html", Position.PRE_MAIN_SCRIPT, "./some.css", "another.css");
 ```
+
+`<link href="./css" rel="stylesheet"></link>` snippets can be added to 3 `Position`s in a .html file:
+
+- `PRE_CONTENT` - to the `<head>`, loaded before content
+- `PRE_MAIN_SCRIPT` - before `<script id="mainScript">` (Recommended for libraries)
+- `AFTER_MAIN_SCRIPT` - at the end of the page before `</body>` tag
 
 ----
 
