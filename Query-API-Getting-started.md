@@ -214,6 +214,8 @@ In this example the Spigot `JavaPlugin#onEnable` is used, but you can add these 
 > - BungeeCord: After dependencies
 > - Velocity: After dependencies on `ProxyInitializeEvent`
 
+In the next step: Creating `QueryAPIAccessor`
+
 ```java
 public void onEnable() {
     ... // The example plugin enables itself
