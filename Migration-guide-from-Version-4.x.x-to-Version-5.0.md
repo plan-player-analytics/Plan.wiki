@@ -30,6 +30,7 @@ Most configurations work out of the box - Please note that 5.0 is **backwards in
 > - Only non-afk playtime is taken into account
 >
 > The index is average of the formula for last 3 weeks (each week considered separately).
+> See [code for the calculation](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/delivery/domain/mutators/ActivityIndex.java#L116)
 
 ## Features that have moved
 
