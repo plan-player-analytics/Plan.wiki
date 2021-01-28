@@ -28,6 +28,8 @@ Most configurations work out of the box - Please note that 5.0 is **backwards in
 > - Very active is ~2x the threshold
 > - The index approaches 5 indefinitely.
 > - Only non-afk playtime is taken into account
+>
+> The index is average of the formula for last 3 weeks (each week considered separately).
 
 ## Features that have moved
 
