@@ -1,5 +1,5 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
-# BungeeCord/Velocity Configuration
+# Network Configuration
 
 This page is about the **Bungee/Velocity** *config.yml* file and the various settings it provides.  
 For Bukkit or Sponge see [[Bukkit Configuration]]
