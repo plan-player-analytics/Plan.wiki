@@ -194,9 +194,20 @@ Webserver:
             KeyStore_path: proxy
 ```
 
+## Using a self-signed certificate
+
+You can generate and use a self-signed certificate with OpenSSL like this:
+```bash
+openssl req -x509 -sha256 -nodes -days 3650 -newkey rsa:4096 -keyout mykey.key -out mypem.pem
+```
+```bash
+openssl pkcs12 -export -out myp12.p12 -inkey mykey.key -in mypem.pem -name {alias}
+```
+Set the settings in the Plan config to match.
+
 ## If you’re unable to obtain a certificate
 
-If you do not have a domain for certificate registration, or can not create a self signed one, Plan.jar contains a self signed RSA 2048 certificate that can be used.
+If you do not have a domain for certificate registration, or can not create a self signed one, Plan.jar contains a self signed RSA 2048 certificate that can be used. Note that the cert inside the jar has expired so it might not work with some browsers
 
 Open Plan.jar in any archive manager (Like WinRAR) and drop the PlanCert.jks file in the /plugins/Plan/ folder.
 Set the config settings as follows so that the Certificate works.
