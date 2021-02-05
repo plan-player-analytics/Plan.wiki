@@ -8,6 +8,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
   - [DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API)
   - [Query API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-Query-API)
   - [PageExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5-PageExtension-API)
+  - [Supported Plugins](https://github.com/plan-player-analytics/Plan/wiki/Supported-Plugins)
 - [[Database Schema]]
 - [[Possible GDPR Privacy Policy section]]
 - [[Contributing to the Project|Contribution Guidelines]]
