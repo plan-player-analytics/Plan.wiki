@@ -62,7 +62,7 @@ This page lists plugins that use the Plan API or Plan uses their API. If your pl
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/bentobox-bskyblock-acidisland-skygrid-caveblock-aoneblock.73261/)
 >
-> Support for each gamemode is coded separately.
+> Support for each gamemode is coded separately. Currently supports AcidIsland, BSkyBlock, CaveBlock, SkyGrid
 
 ### C
 
