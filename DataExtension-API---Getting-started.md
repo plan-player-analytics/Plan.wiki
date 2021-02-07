@@ -129,7 +129,7 @@ import com.djrapitops.plan.capability.CapabilityService;
 import com.djrapitops.plan.extension.ExtensionService;
 
 public class PlanHook {
-    private final MyPluginDatabase database;
+    private final MyPluginDatabase database; // Replace with whatever you use to store your plugin's data
     
     public PlanHook(MyPluginDatabase database) {
         this.database = database;
@@ -175,7 +175,7 @@ Here is some more explanation for each section of the code in case you need more
 <summary>Construction</summary>
 
 ```java
-    private final MyPluginDatabase database;
+    private final MyPluginDatabase database; // Replace with whatever you use to store your plugin's data
     
     public PlanHook(MyPluginDatabase database) {
         this.database = database;
@@ -290,7 +290,7 @@ Let's look at this example class:
 )
 public class MyPluginDataExtension implements DataExtension {
 
-    private final MyPluginDatabase database;
+    private final MyPluginDatabase database; // Replace with whatever you use to store your plugin's data
 
     public MyPluginDataExtension(MyPluginDatabase database) {
         this.database = database;
@@ -342,7 +342,7 @@ public class MyPluginDataExtension implements DataExtension {...}
 <summary>Construction</summary>
 
 ```java
-    private final MyPluginDatabase database;
+    private final MyPluginDatabase database; // Replace with whatever you use to store your plugin's data
     
     public MyPluginDataExtension(MyPluginDatabase database) {
         this.database = database;
