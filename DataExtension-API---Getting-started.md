@@ -259,7 +259,7 @@ In this example the Spigot `JavaPlugin#onEnable` is used, but you can add these 
 > - Velocity: After dependencies on `ProxyInitializeEvent`
 
 ```java
-MyPluginDatabase database; // The example plugin has a database
+MyPluginDatabase database; // Replace with whatever you use to store your plugin's data
 
 public void onEnable() {
     ... // The example plugin enables itself
