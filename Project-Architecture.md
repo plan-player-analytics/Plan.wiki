@@ -6,7 +6,7 @@ This page attempts to help new developers start contributing to Plan.
 
 It does not go over the build tool & commands for building as those are detailed in [[Project Setup]].
 
-Page version: **5.1 build 904** [Commit](https://github.com/plan-player-analytics/Plan/commit/f061d4007990be811f2bf622abe23da815d3a1fb)
+Page version: **5.1 build 904** [Commit](https://github.com/plan-player-analytics/Plan/commit/80cf3fcdf6d360c04147b524a4d8793cc5082639)
 
 ### Table of contents
 
