@@ -46,7 +46,7 @@ If your external web server is serving files from a folder on the machine, it is
 
 > Ensure that the user running the minecraft server has write & read permission to the folder you're exporting the files to, otherwise exceptions will occur when creating the files.
 
-> **On Proxy servers HTML is only exported on the proxy server even if the export is enabled on the game servers.**
+> **On networks HTML is only exported on the proxy server even if the export is enabled on the game servers.**
 
 ## Disabling internal WebServer of Plan
 
