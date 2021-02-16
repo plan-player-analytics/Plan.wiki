@@ -228,7 +228,7 @@ This page lists plugins that use the Plan API or Plan uses their API. If your pl
 >
 > Velocity support needs some way to register plugin listeners
 
-## Does your plugin not have support?
+## Is the plugin you're looking for not on the list?
 
 - [Add support for it with Plan API](https://github.com/plan-player-analytics/Plan/wiki/APIv5)
 - [See if it has been suggested](https://github.com/plan-player-analytics/Plan/issues?q=is%3Aissue+is%3Aopen+label%3ADataExtensions+label%3A%22New+Feature%22)
