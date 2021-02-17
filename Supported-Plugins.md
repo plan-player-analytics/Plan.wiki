@@ -2,7 +2,9 @@
 
 # Supported plugins
 
-This page lists plugins that use the Plan API or Plan uses their API. If your plugin is missing from the list, please [open a Wiki Edit Suggestion -ticket](https://github.com/plan-player-analytics/Plan/issues/new?assignees=&labels=Question&template=wiki_edit.md) with the following included:
+This page lists plugins that use the Plan API or Plan uses their API.
+
+**If your plugin uses Plan API**, but is missing from the list, please [open a Wiki Edit Suggestion -ticket](https://github.com/plan-player-analytics/Plan/issues/new?assignees=&labels=Question&template=wiki_edit.md) with the following included: 
 
 <pre>
 **Wiki page to edit**: https://github.com/plan-player-analytics/Plan/wiki/Supported-Plugins
@@ -13,6 +15,8 @@ This page lists plugins that use the Plan API or Plan uses their API. If your pl
 > - [Plugin page](link to plugin page)
 ```
 </pre>
+
+For other suggestions [see the section at the bottom](https://github.com/plan-player-analytics/Plan/wiki/Supported-Plugins#is-the-plugin-youre-looking-for-not-on-the-list)
 
 ## The list
 
