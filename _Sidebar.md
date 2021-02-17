@@ -10,6 +10,7 @@
   - [[Project Setup]]
   - [[Project Architecture]]
   - [[Architectural Decision Records]]
+- [[Supported Plugins]]
 
 ## Tutorials
 ### Configuration
