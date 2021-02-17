@@ -15,6 +15,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
   - [[Project Setup]]
   - [[Project Architecture]]
   - [[Architectural Decision Records]]
+- [[Supported Plugins]]
 
 ## Tutorials
 ### Configuration
