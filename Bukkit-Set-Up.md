@@ -106,7 +106,7 @@ Open the port you chose in Step 2 by using your firewall software. If your host 
 - [Windows Server 2012](https://support.rackspace.com/how-to/managing-the-windows-server-2012-firewall/)
 - [Windows 10](http://www.tomshardware.co.uk/faq/id-3114787/open-firewall-ports-windows.html)
 - [Linux/Debian iptables](https://wiki.debian.org/iptables)
-- [Linux/Debian/Ubuntu uwf](https://wiki.debian.org/Uncomplicated%20Firewall%20%28ufw%29)
+- [Linux/Debian/Ubuntu ufw](https://wiki.debian.org/Uncomplicated%20Firewall%20%28ufw%29)
 
 > 💡 **Tip**  
 >
