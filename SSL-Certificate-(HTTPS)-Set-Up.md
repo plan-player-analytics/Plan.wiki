@@ -85,6 +85,11 @@ Create the .p12 file first
 ```
 > touch /etc/letsencrypt/live/<domain>/pkcs.p12 
 ```
+(or on Windows):
+```
+> fsutil file createnew C:\letsencrypt\live\<domain>\pkcs.p12 0
+```
+If you're using windows change all `/etc/letsencrypt/live/<domain>/` to `C:\letsencrypt\live\<domain>\`
 
 > 🚧 **FTP Client users**:  
 Creating a new file on a FTP client may create a new text file, which will cause the pkcs12 command to fail!
@@ -100,6 +105,7 @@ Creating a new file on a FTP client may create a new text file, which will cause
 ```
 
 - `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
+- If the command fails put it all in one line and remove the `\` characters
 
 > 📢 **Important**
 >
