@@ -47,6 +47,8 @@ Permission | Default | Description
 `plan.ignore.commanduse`|false|Commands used by this player are ignored
 `plan.ignore.afk`|false|AFK Time not calculated for this player
 
+- [How permissions determine web user access](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#registering-users-after-https-is-enabled)
+
 <details>
 <summary>List of permissions for convenience</summary>
 
