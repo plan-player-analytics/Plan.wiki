@@ -39,12 +39,9 @@ At the end of this tutorial you will have
 - Add the repository to your `<repositories>`-block in `pom.xml` of your project
 ```xml
 <repository>
-    <snapshots>
-        <enabled>false</enabled>
-    </snapshots>
-    <id>bintray-rsl1122-Plan-repository</id>
-    <name>bintray</name>
-    <url>https://dl.bintray.com/rsl1122/Plan-repository</url>
+    <id>Plan Github Packages</id>
+    <name>Plan repository</name>
+    <url>https://maven.pkg.github.com/plan-player-analytics/Plan</url>
 </repository>
 ```
 
@@ -53,7 +50,7 @@ At the end of this tutorial you will have
 - Add the repository to your `repositories`-block in `build.gradle` of your project
 ```groovy
 maven {
-    url  "https://dl.bintray.com/rsl1122/Plan-repository" 
+    url  "https://maven.pkg.github.com/plan-player-analytics/Plan" 
 }
 ```
 
@@ -64,7 +61,7 @@ maven {
 
 ## 1.2: Add Plan API as a dependency
 
-- Go to https://bintray.com/rsl1122/Plan-repository/Plan-API and see what is  the latest version number under *Versions*. No need to download anything.
+- Go to https://github.com/plan-player-analytics/Plan/packages/651264 and see what is  the latest version number. No need to download anything.
 
 ### Maven
 
@@ -72,7 +69,7 @@ maven {
 ```xml
 <dependency>
   <groupId>com.djrapitops</groupId>
-  <artifactId>Plan-api</artifactId>
+  <artifactId>plan-api</artifactId>
   <version>...</version> <!-- Add the version number here -->
   <scope>provided</scope>
 </dependency>
@@ -82,8 +79,8 @@ maven {
 
 - Add Plan API as a compile & test compile time dependency to your `dependencies`-block in `build.gradle` of your project.
 ```groovy
-compileOnly 'com.djrapitops:Plan-api:...'
-testCompileOnly 'com.djrapitops:Plan-api:...'
+compileOnly 'com.djrapitops:plan-api:...'
+testCompileOnly 'com.djrapitops:plan-api:...'
 ```
 
 ### Other
