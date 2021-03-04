@@ -85,7 +85,7 @@ testCompileOnly 'com.djrapitops:plan-api:...'
 
 ### Other
 
-- Add Plan API as a dependency in your build tool.
+- Add Plan API as a dependency in your build tool. (you can download it from here https://github.com/plan-player-analytics/Plan/packages/651264)
 
 ## 1.3: Add Plan as a soft-dependency in your plugin
 
