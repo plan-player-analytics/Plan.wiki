@@ -56,8 +56,7 @@ maven {
 
 ### Other build tools
 
-- Go to https://bintray.com/rsl1122/Plan-repository/Plan-API and click Set Me Up!
-- Select your build tool or downloading alternative & follow the instructions there
+- Add Plan API as a dependency in your build tool. (you can download it from here https://github.com/plan-player-analytics/Plan/packages/651264)
 
 ## 1.2: Add Plan API as a dependency
 
