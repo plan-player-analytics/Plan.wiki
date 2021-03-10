@@ -6,10 +6,9 @@ Plan has some placeholders.
 
 > 📢 **Important**
 > 
-> Plan fetches data from database for the placeholders, and the values are not cached.  
-> **DO NOT USE the placeholders in scoreboards, tab list or anything that updates frequently**
+> Plan fetches data from database for the placeholders - if server thread is used, the values are cached on the first run and so **the placeholder needs to be replaced *twice* before it appears.**
 
-Page version: **5.0 build 597**
+Page version: **5.2 build 1068**
 
 ## List of Placeholders
 
@@ -54,6 +53,8 @@ player_server_time_week
 player_server_time_month
 
 player_favorite_server
+player_activity_index
+player_activity_group
 ```
 
 ### World
