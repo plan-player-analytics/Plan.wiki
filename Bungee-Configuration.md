@@ -6,7 +6,7 @@ For Bukkit or Sponge see [[Bukkit Configuration]]
 
 - [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/bungeeconfig.yml)
 
-Page version: **5.1 build 813**
+Page version: **5.2 build 1068**
 
 # Settings
 
@@ -69,8 +69,13 @@ Port | `8804` | Port of the Webserver
 Alternative_IP | `false` | Should an alternate address be used for the WebServer links
 Alternative_IP.Address | `your.domain.here:%port%` | Address to use as link in inspect and analyze commands if setting above is enabled. %port% will be replaced with the Port automatically. If you have port-forwarded an alternate address to the webserver port, %port% is not required.
 Internal_IP| `0.0.0.0` | Internal InetAddress to start the WebServer on. 0.0.0.0 manages the Internal IP automatically. No need to change unless running in Docker.
-Security.SSL_certificate |  | [[View the tutorial on setting up a SSL Certificate|SSL Certificate (HTTPS) Set-Up]]
+Cache.Reduced_refresh_barrier | 15 SECONDS | Prevents constant json updates with this threshold
+Cache.Invalidate_query_results_on_disk_after | 7 DAYS | How long to store query page results so that they can be shared
+Cache.Invalidate_disk_cache_after | 2 DAYS | How long to store json for the panel data, note that old panel data is deleted when new one is cached.
+Cache.Invalidate_memory_cache_after | 5 MINUTES | How long to store json for the panel data in memory, same as above applies.
+Security.SSL_certificate |  | [View the tutorial on setting up a SSL Certificate](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up)
 Security.CORS.Allow_origin | '"*"' | Allows other sites to fetch JSON from Plan webserver.
+Security.Use_X-Forwarded-For_Header | `false` | Allows you to use whitelist with reverse-proxy
 Security.IP_whitelist | `false` | Enables or disables the IP whitelist for the webserver
 Security.IP_whitelist.Whitelist | locahost | List of IP addresses to allow accessing the webserver
 Disable_Webserver| `false` | Disables the WebServer. This is for [[External WebServer Use]]
