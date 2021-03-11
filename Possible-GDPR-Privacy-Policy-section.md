@@ -1,4 +1,4 @@
-# ![Plan Header](https://puu.sh/vQyow.jpg)
+# ![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
 
 This page is a suggestion to add to your Privacy Policy in order to disclose what data is being gathered about a user under GDPR. Plan no longer stores any personal information, so this addition is not required.
 
