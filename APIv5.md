@@ -1,4 +1,4 @@
-![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Plan API version 5
 
 Welcome to using Plan API v5.
