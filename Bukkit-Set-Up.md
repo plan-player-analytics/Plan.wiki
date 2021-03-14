@@ -11,6 +11,8 @@ These icons are used to aid during installation
 🚧 Additional steps for some users  
 💡 Extra stuff  
 
+There is also a [video tutorial for a simple installation](https://www.youtube.com/watch?v=7ySitiFhcF4). Follow the text tutorial at the same time in case your platform needs extra steps.
+
 ----
 
 ## ✔️ Requirements
