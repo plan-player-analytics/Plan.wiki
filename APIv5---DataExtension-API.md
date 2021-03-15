@@ -54,7 +54,7 @@ try {
 ```
 
 > Registration should be done in it's own class to avoid `NoClassDefFoundError` if Plan is not installed.  
-You might need to catch the error when calling your method that does the registering.
+You might need to catch the error when calling your method that does the registering. [Getting started, step 2.1](https://github.com/plan-player-analytics/Plan/wiki/DataExtension-API---Getting-started#21-create-a-class-to-separate-plan-imports-from-your-main-class)
 
 ## ℹ️ `@PluginInfo` annotation
 
