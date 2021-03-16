@@ -93,126 +93,126 @@ On proxy platforms (Bungeecord, Velocity) `/plan` command is `/planproxy` to all
 The permissions are the same and all subcommands are available on all platforms.
 
 ### `/plan`
-> **Permission**: none
+> **Permission**: none  
 > Main command, only shows subcommands that are permitted.
 
 ### `/planproxy`
-> **Permission**: none
-> Main command on proxy platforms, only shows subcommands that are permitted.
+> **Permission**: none  
+> Main command on proxy platforms, only shows subcommands that are permitted.  
 > Aliases `planbungee, planvelocity`
 
 ### `/plan server [server]`
-> **Permission**: `plan.server`
-> Displays link to /server page
+> **Permission**: `plan.server`  
+> Displays link to /server page  
 > Aliases `analyze, a, analyse, analysis`
 
 ### `/plan servers`
-> **Permission**: `plan.servers`
-> List servers and their IDs in Plan database
+> **Permission**: `plan.servers`  
+> List servers and their IDs in Plan database  
 > Aliases `serverlist, listservers, sl, ls`
 
 ### `/plan network`
-> **Permission**: `plan.network`
-> Displays link to /network page
+> **Permission**: `plan.network`  
+> Displays link to /network page  
 > Aliases `netw`
 
 ### `/plan player [name/uuid]`
-> **Permission**: `plan.player.self`
-> Displays link to /player page, viewing other player's links requires `plan.player.other`
+> **Permission**: `plan.player.self`  
+> Displays link to /player page, viewing other player's links requires `plan.player.other`  
 > Aliases `inspect`
 
 ### `/plan players`
-> **Permission**: `plan.player.other`
-> Displays link to /players page
+> **Permission**: `plan.player.other`  
+> Displays link to /players page  
 > Aliases `pl, playerlist, list`
 
 ### `/plan search <part>`
-> **Permission**: `plan.search`
+> **Permission**: `plan.search`  
 > Lookup player names
 
 ### `/plan ingame [name/uuid]`
-> **Permission**: `plan.ingame.self`
-> View player info in game, viewing other player's info requires `plan.ingame.other`
+> **Permission**: `plan.ingame.self`  
+> View player info in game, viewing other player's info requires `plan.ingame.other`  
 > Aliases `qinspect`
 
 ### `/plan json [name/uuid]`
-> **Permission**: `plan.json.self`
+> **Permission**: `plan.json.self`  
 > Displays link to player's json data download, viewing other player's link requires `plan.json.other`
 
 ### `/plan accept`
-> **Permission**: none
-> Accept a pending action
+> **Permission**: none  
+> Accept a pending action  
 > Aliases `yes, y`
 
 ### `/plan cancel`
-> **Permission**: none
-> Cancel a pending action
+> **Permission**: none  
+> Cancel a pending action  
 > Aliases `deny, no, n`
 
 ### `/plan info`
-> **Permission**: `plan.info`
+> **Permission**: `plan.info`  
 > View information about the plugin status
 
 ### `/plan reload`
-> **Permission**: `plan.reload`
+> **Permission**: `plan.reload`  
 > Restart the plugin and reload changes in config
 
 ### `/plan disable [feature]`
-> **Permission**: `plan.disable`
+> **Permission**: `plan.disable`  
 > Disable the plugin or a feature until next reload
 
 ### `/plan register [--code ${code}]`
-> **Permission**: `plan.register.self`
+> **Permission**: `plan.register.self`  
 > Display link to /register page or complete registration. Registering users for other players requires `plan.register.other`
 
 ### `/plan unregister [username]`
-> **Permission**: `plan.unregister.self`
+> **Permission**: `plan.unregister.self`  
 > Unregister user, unregistering users for other players requires `plan.unregister.other`
 
 ### `/plan users`
-> **Permission**: `plan.users`
-> List registered Plan users
+> **Permission**: `plan.users`  
+> List registered Plan users  
 > Aliases `webusers, web`
 
 ### `/plan export [export kind]`
-> **Permission**: `plan.export`
+> **Permission**: `plan.export`  
 > Export some files
 
 ### `/plan import [import kind]`
-> **Permission**: `plan.import`
+> **Permission**: `plan.import`  
 > Import some data to Plan
 
 ### `/plan db [subcommand]`
-> **Permission**: `plan.data.base`
-> Perform actions on the Plan database
+> **Permission**: `plan.data.base`  
+> Perform actions on the Plan database  
 > Aliases `database`
 
 ## Subcommands for `/plan db`
 
 ### `/plan db backup`
-> **Permission**: `plan.data.backup`
+> **Permission**: `plan.data.backup`  
 > Backup a database to an sqlite file
 
 ### `/plan db restore`
-> **Permission**: `plan.data.restore`
+> **Permission**: `plan.data.restore`  
 > Restore a database from an sqlite file
 
 ### `/plan db move`
-> **Permission**: `plan.data.move`
+> **Permission**: `plan.data.move`  
 > Move data from one Plan database to another, overwriting old data in the process
 
 ### `/plan db hotswap`
-> **Permission**: `plan.data.hotswap`
+> **Permission**: `plan.data.hotswap`  
 > Change to another Plan database and reload the plugin
 
 ### `/plan db clear`
-> **Permission**: `plan.data.clear`
+> **Permission**: `plan.data.clear`  
 > Remove ALL data from a database
 
 ### `/plan db remove <name/uuid>`
-> **Permission**: `plan.data.remove.player`
+> **Permission**: `plan.data.remove.player`  
 > Delete data of a player from the current database
 
 ### `/plan db uninstalled <server>`
-> **Permission**: `plan.data.remove.server`
+> **Permission**: `plan.data.remove.server`  
 > Set a server as uninstalled in the current database (doesn't remove / delete the data to preserve existing data on player pages, but hides the server from viewed as /server or on network page)
