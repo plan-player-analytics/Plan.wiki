@@ -6,7 +6,8 @@ Plan has some placeholders.
 
 > 📢 **Important**
 > 
-> Plan fetches data from database for the placeholders - if server thread is used, the values are cached on the first run and so **the placeholder needs to be replaced *twice* before it appears.**
+> Plan fetches data from database for the placeholders - if server thread is used, the values are cached on the first run and so **the placeholder needs to be replaced *twice* before it appears.**  
+> This is to not crash the server.
 
 Page version: **5.2 build 1068**
 
