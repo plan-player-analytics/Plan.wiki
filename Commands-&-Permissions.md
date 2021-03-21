@@ -5,7 +5,7 @@
 - [Permissions Enum](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/settings/Permissions.java)
 
 This page is an in depth documentation of all permissions & commands.  
-Page version: **5.2 build 1115**
+Page version: **5.2 build 1147**
 
 ### Contents
 
@@ -28,6 +28,7 @@ Permission | Default | Description
 `plan.register.other`|op|Access `/plan register` command, register user that can view any page, or register users for others
 `plan.unregister.self`|true|Access `/plan unregister` command, remove own Plan-user
 `plan.unregister.other`|op|remove anyone's Plan-user
+`plan.logout.other`|op|logout users from Plan panel
 `plan.info`|op|Access `/plan info` command
 `plan.reload`|op|Access `/plan reload` command
 `plan.disable`|op|Access `/plan disable` command
@@ -65,6 +66,7 @@ Permission | Default | Description
 - plan.register.other
 - plan.unregister.self
 - plan.unregister.other
+- plan.logout.other
 - plan.info
 - plan.reload
 - plan.disable
@@ -168,6 +170,10 @@ The permissions are the same and all subcommands are available on all platforms.
 ### `/plan unregister [username]`
 > **Permission**: `plan.unregister.self`  
 > Unregister user, unregistering users for other players requires `plan.unregister.other`
+
+### `/plan logout [* / username]`
+> **Permission**: `plan.logout.other`  
+> Log out all users (*) or a specific user from the plan panel. Provides means for cookie invalidation after cookie persistence was implemented.
 
 ### `/plan users`
 > **Permission**: `plan.users`  
