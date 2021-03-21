@@ -215,7 +215,7 @@ Set the settings in the Plan config to match.
 
 If you do not have a domain for certificate registration, or can not create a self signed one, Plan.jar contains a self signed RSA 2048 certificate that can be used. Note that the cert inside the jar has expired so it might not work with some browsers
 
-Open Plan.jar in any archive manager (Like WinRAR) and drop the PlanCert.jks file in the /plugins/Plan/ folder.
+Open Plan.jar in any archive manager (Like 7zip) and drop the PlanCert.jks file in the /plugins/Plan/ folder.
 Set the config settings as follows so that the Certificate works.
 
 Config.Setting | Value
