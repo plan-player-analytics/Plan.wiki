@@ -16,7 +16,6 @@ Reverse-proxy is a function in some webservers where the connection is passed th
 Following example routes traffic from http to https and utilizes a reverse-proxy (`proxy_pass`) to direct traffic to the Plan webserver.
 
 HTTP version:
-
 ```nginx
 server {
     listen 80;
@@ -52,7 +51,7 @@ server {
 }
 ```
 
-Note that this example has installed a certificate with certbot. See [HTTPS set up tutorial](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up). It is rather painless to install certificate on nginx after it has been set up.
+Note that this example has installed a certificate with [certbot](https://certbot.eff.org/). It is rather painless to install certificate on nginx after the HTTP example one has been set up.
 
 After installing HTTPS on the nginx, you can [set up proxy settings for Plan](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy)
 
