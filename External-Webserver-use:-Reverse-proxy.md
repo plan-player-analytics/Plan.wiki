@@ -63,10 +63,10 @@ After installing HTTPS on the Apache, you can [set up proxy settings for Plan](h
 
 # Debugging step-list for determening connection issue source
 
-- Check that Plan webserver has enabled (on the server console)
-- Check that you can access the Plan webserver on the local machine (something like `curl http://127.0.0.1:8804`), if you can't it's likely that your server is in a container (like docker) and the port is not exposed.
-- Check that you can access the nginx/apache webserver by going to `http://<server_ip>` on the browser. If you're redirected or shown a page you can access.
-- Check that `Webserver.Alternative_IP` settings in Plan point to the address you put as the reverse-proxy `server_name` or location. (For example `plan.example.com` or `example.com/plan`)
-- Check that your DNS A-record is routed properly with `ping example.domain.com` (Look that the output has server ip somewhere)
+- [x] Check that Plan webserver has enabled (on the server console)
+- [ ] Check that you can access the Plan webserver on the local machine (something like `curl http://127.0.0.1:8804`), if you can't it's likely that your server is in a container (like docker) and the port is not exposed.
+- [ ] Check that you can access the nginx/apache webserver by going to `http://<server_ip>` on the browser. If you're redirected or shown a page you can access.
+- [ ] Check that `Webserver.Alternative_IP` settings in Plan point to the address you put as the reverse-proxy `server_name` or location. (For example `plan.example.com` or `example.com/plan`)
+- [ ] Check that your DNS A-record is routed properly with `ping example.domain.com` (Look that the output has server ip somewhere)
   - If you are using something like Cloudflare, I can't help you, ask them or their documentation.
-- Check that you nginx configuration does not have some `*` server_name or location that redirects all traffic elsewhere (In these cases you're redirected to wrong place lot of the time)
+- [ ] Check that you nginx configuration does not have some `*` server_name or location that redirects all traffic elsewhere (In these cases you're redirected to wrong place lot of the time)
