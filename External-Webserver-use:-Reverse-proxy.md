@@ -15,6 +15,21 @@ Reverse-proxy is a function in some webservers where the connection is passed th
 
 Following example routes traffic from http to https and utilizes a reverse-proxy (`proxy_pass`) to direct traffic to the Plan webserver.
 
+HTTP version:
+
+```nginx
+server {
+    listen 80;
+    server_name plan.example.com;
+
+    location / {
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_pass http://127.0.0.1:8804;
+    }
+}
+```
+HTTPS version:
 ```nginx
 server {
     listen 80;
