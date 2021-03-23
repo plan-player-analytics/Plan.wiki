@@ -184,7 +184,7 @@ Webserver:
 
 > 💡 **Advanced Tip**  
 >
-> If you don't want to have `:PORT` at the end of the address, you can use a reverse-proxy like [Nginx](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) or [Apache](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html).
+> If you don't want to have `:PORT` at the end of the address, you can use [a reverse-proxy like Nginx or Apache](https://github.com/plan-player-analytics/Plan/wiki/External-Webserver-use:-Reverse-proxy).
 
 ## Step 6: Try to access the page
 
