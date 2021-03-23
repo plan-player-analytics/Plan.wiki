@@ -59,6 +59,8 @@ Some instructions
 - Enable the needed modules with `a2enmod proxy proxy_http`
 - Restart the apache webserver
 
+After installing HTTPS on the Apache, you can [set up proxy settings for Plan](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy)
+
 # Debugging step-list for determening connection issue source
 
 - Check that Plan webserver has enabled (on the server console)
