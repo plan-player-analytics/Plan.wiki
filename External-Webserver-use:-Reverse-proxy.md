@@ -4,6 +4,8 @@
 
 Reverse-proxy is a function in some webservers where the connection is passed through to a second webserver. This can be used to host multiple HTTP services on a single machine, or routing http traffic to https since HTTP uses port 80 and HTTPS port 443.
 
+Main use-case for use with Plan is easier https set-up and removal of `:PORT` from the end of the address.
+
 > :warning: **Limited support notice** :warning:  
 > If things on this tutorial don't work for you, consult documentation of your webserver. Very limited support will be provided on discord for configuration issues of reverse-proxies.
 >
