@@ -24,4 +24,6 @@
 - [[Localization]]
 - [[Themes]]
 - [[Html Customization]]
-- [[External WebServer Use]]
+- [External Webserver Use](https://github.com/plan-player-analytics/Plan/wiki/External-WebServer-Use)
+  - [web files](https://github.com/plan-player-analytics/Plan/wiki/External-WebServer-Use#external-webserver-use-web-files)
+  - [reverse-proxy](https://github.com/plan-player-analytics/Plan/wiki/External-Webserver-use:-Reverse-proxy)
