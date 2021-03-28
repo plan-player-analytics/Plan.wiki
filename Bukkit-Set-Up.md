@@ -165,6 +165,8 @@ Find the address in the Plan enable log on the console like in the previous step
 > - `ERR_CONNECTION_REFUSED` or `ERR_TIMED_OUT`: The browser could not connect to the address or port. Make sure you got the address right and check that the port is open (Redo steps 3 and 4 if necessary).
 > - `ERR_NAME_NOT_RESOLVED`: The address could not be resolved, this is a problem with DNS. Set up DNS A-record to point to your server machine or change the address to something else (Step 4)
 >
+> - [Access issues flowchart](https://cdn.discordapp.com/attachments/661865988643356672/825716902378471454/Plan_website_access_issue_flowchart.jpg)
+>
 > If these steps do not solve the issue, you can [ask for support on Discord](http://support.playeranalytics.net)
 
 ----
