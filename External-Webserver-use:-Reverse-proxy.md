@@ -30,7 +30,7 @@ server {
     }
 }
 ```
-HTTPS version:
+or HTTPS version:
 ```nginx
 server {
     listen 80;
