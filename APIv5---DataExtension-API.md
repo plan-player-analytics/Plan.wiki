@@ -454,6 +454,8 @@ public Table banHistory(UUID playerUUID) {
 
 **Speciality:** Dynamic definition of providers at runtime.
 
+- Requires `DATA_EXTENSION_BUILDER_API` capability
+
 <details>
 <summary>Usage</summary>
 
