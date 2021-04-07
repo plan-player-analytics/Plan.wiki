@@ -60,6 +60,7 @@ The lambda methods can be used for method references, conditional values (eg ret
 <summary>Example</summary>
 
 ```java
+@DataBuilderProvider
 public ExtensionDataBuilder lotsOfServerData() {
     ExtensionDataBuilder builder = newExtensionDataBuilder();
     return builder.addValue(Long.class, builder.valueBuilder("Houses built")
