@@ -68,7 +68,7 @@ public ExtensionDataBuilder lotsOfServerData() {
                 if (database == null) throw new NotReadyException();
                 return database.getHouseCount();
             })
-        ).addValue(Long.class builder.valueBuilder("Superheroes")
+        ).addValue(Long.class, builder.valueBuilder("Superheroes")
             .buildNumber(this::getSuperheroCount)
         );
 ```
