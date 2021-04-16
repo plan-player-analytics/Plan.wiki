@@ -12,6 +12,7 @@ This article covers how to modify data in the database.
 - Removing a server
 - Resetting one server's data
 - Removing data of a bot attack
+- Removing ALL data
 
 ## Moving data from SQLite to MySQL
 
@@ -53,3 +54,11 @@ Replace the variables in `{square brackets}` (remove the brackets as well)
 - `start` is [epoch millisecond](https://currentmillis.com/) of the start time of the attack
 - `end` is [epoch millisecond](https://currentmillis.com/) of the end time of the attack
 - `above value` should be above 0, use it to further limit what data is removed.
+
+## Removing ALL data
+
+To remove all data run `/plan db clear`.
+
+All Plan instances connected to the database need to be reloaded afterwards as the missing server records will cause errors in running instances.
+
+If you wish to uninstall Plan entirely use `DROP DATABASE Plan;` in MySQL instead.
