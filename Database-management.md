@@ -1,0 +1,55 @@
+![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
+
+# Database management
+
+This article covers how to modify data in the database.
+
+#### Table of contents
+
+- Moving data from SQLite to MySQL
+- Backup and restore
+- Removing a player
+- Removing a server
+- Resetting one server's data
+- Removing data of a bot attack
+
+## Moving data from SQLite to MySQL
+
+Perhaps you want to migrate the database to MySQL.
+
+1. [Set up your MySQL](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#optional-mysql)
+2. After Plan is using MySQL run `/plan db move SQLite MySQL`
+3. `/plan reload`
+
+## Backup and restore
+
+- To back up the current database run `/plan db backup`
+- To restore from a backup use `/plan db restore <backup file name>`. You can tab complete the file names.
+
+## Removing a player
+
+Command `/plan db remove <player>`, takes the name or UUID of the player to be removed.
+
+## Removing a server
+
+Command `/plan db uninstalled <server>`, takes id, name or UUID of the server to be removed. You can use `/plan servers` to get the IDs.
+
+## Resetting one server's data
+
+Maybe you have multiple servers in your network so `/plan db clear` is not good (it deletes ALL data).
+
+- Remove `ServerInfoFile.yml` of the server you want to reset
+- `/plan reload` that server to get a new UUID for the server
+- `/plan db uninstalled <old server>` to remove the old server. You can use `/plan servers` to get the IDs.
+
+## Removing data of a bot attack
+
+A bot attack usually messes up the peak calculations. Removing that data needs manual SQL query to the database.
+
+```sql
+DELETE FROM plan_tps WHERE date>{start} AND date<{end} AND players_online>{above value};
+```
+Replace the variables in `{square brackets}` (remove the brackets as well)
+- `start` is [epoch millisecond](https://currentmillis.com/) of the start time of the attack
+- `end` is [epoch millisecond](https://currentmillis.com/) of the end time of the attack
+- `above value` should be above 0, use it to further limit what data is removed.
