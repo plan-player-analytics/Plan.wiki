@@ -24,6 +24,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[Network Configuration|Bungee Configuration]]
 - [[SSL Certificate (HTTPS) Set-Up]]
 - [Commands & Permissions](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Commands-%26-Permissions)
+- [[Database management]]
 - [[PlaceholderAPI]]
 ### Customization
 - [[Localization]]
