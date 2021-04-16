@@ -39,7 +39,7 @@ Command `/plan db uninstalled <server>`, takes id, name or UUID of the server to
 
 Maybe you have multiple servers in your network so `/plan db clear` is not good (it deletes ALL data).
 
-1. Remove `ServerInfoFile.yml` of the server you want to reset
+1. Remove `/plugins/Plan/ServerInfoFile.yml` of the server you want to reset
 2. `/plan reload` that server to get a new UUID for the server
 3. `/plan db uninstalled <old server>` to remove the old server. You can use `/plan servers` to get the IDs.
 
