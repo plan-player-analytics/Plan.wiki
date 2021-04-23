@@ -57,7 +57,7 @@ After installing, it is also possible to
 
 ## Step 0: Prepare
 
-Download `Plan.jar` - If you don't have one get one from [Releases](https://github.com/plan-player-analytics/Plan/releases)
+Download `Plan.jar` - If you don't have one get one from [Releases](https://github.com/plan-player-analytics/Plan/releases/latest)
 
 ## Step 1: Install
 
