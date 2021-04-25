@@ -19,8 +19,9 @@ This article covers how to modify data in the database.
 Perhaps you want to migrate the database to MySQL.
 
 1. [Set up your MySQL](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#optional-mysql)
-2. After Plan is using MySQL run `/plan db move SQLite MySQL`
-3. `/plan reload`
+2. Keep `Database.Type` as SQLite until the move has completed
+3. After Plan is using MySQL run `/plan db move SQLite MySQL`
+4. `/plan reload`
 
 ## Backup and restore
 
