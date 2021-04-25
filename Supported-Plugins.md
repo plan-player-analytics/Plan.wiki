@@ -121,7 +121,7 @@ Page version: **5.3 build 1262**
 > **FastLogin**
 >
 > Spigot
-> - [Plugin page](https://www.spigotmc.org/resources/fastlogin.14153/)
+> - [Plugin page](https://github.com/games647/FastLogin)
 
 > **Floodgate (GeyserMc)**
 >
