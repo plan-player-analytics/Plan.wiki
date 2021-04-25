@@ -18,6 +18,8 @@ This page lists plugins that use the Plan API or Plan uses their API.
 
 For other suggestions [see the section at the bottom](https://github.com/plan-player-analytics/Plan/wiki/Supported-Plugins#is-the-plugin-youre-looking-for-not-on-the-list)
 
+Page version: **5.3 build 1262**
+
 ## The list
 
 ### A
@@ -52,14 +54,17 @@ For other suggestions [see the section at the bottom](https://github.com/plan-pl
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/askyblock.1220/)
 
+> **AuthMeReloaded**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/authmereloaded.6269/)
+
 ### B
 
 > **BanManager**
 > 
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/banmanager.21927/)
-> 
-> Plan supports versions up to 6.0.2 ([v7+ support status](https://github.com/plan-player-analytics/Plan/issues/1625))
 
 > **BentoBox**
 >
@@ -113,6 +118,11 @@ For other suggestions [see the section at the bottom](https://github.com/plan-pl
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/factionsuuid.1035/)
 
+> **FastLogin**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/fastlogin.14153/)
+
 > **Floodgate (GeyserMc)**
 >
 > - [Plugin page](https://github.com/GeyserMC/Floodgate/)
@@ -141,12 +151,30 @@ For other suggestions [see the section at the bottom](https://github.com/plan-pl
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/jobs-reborn.4216/)
 
+### K
+
+> **KingdomsX**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/kingdomsx.77670/)
+
+
 ### L
+
+> **Lands**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-nations-wars-1-16-support.53313/)
 
 > **Litebans**
 >
 > Spigot, BungeeCord
 > - [Plugin page](https://www.spigotmc.org/resources/litebans.3715/)
+
+> **LogBlock**
+>
+> Spigot
+> - [Plugin page](https://github.com/LogBlock/LogBlock)
 
 > **LuckPerms**
 >
@@ -154,6 +182,11 @@ For other suggestions [see the section at the bottom](https://github.com/plan-pl
 > - [Plugin page](https://luckperms.net/)
 
 ### M
+
+> **Marriage Master**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-16.19273/)
 
 > **mcMMO (Modern & Classic)**
 >
@@ -167,6 +200,11 @@ For other suggestions [see the section at the bottom](https://github.com/plan-pl
 > - [Plugin page](https://www.spigotmc.org/resources/minigameslib.1899/)
 >
 > Support for each gamemode added separately
+
+> **MyPet (Legacy)**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/mypet-legacy.12725/)
 
 ### N
 
@@ -182,10 +220,23 @@ For other suggestions [see the section at the bottom](https://github.com/plan-pl
 
 ### P
 
+> **ProtectionStones**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/protectionstones-updated-for-1-13-1-16-wg7.61797/)
+
 > **ProtocolSupport**
 >
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/protocolsupport.7201/)
+
+### Q
+
+> **Quests**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/quests.3711/)
+
 
 ### R
 
@@ -227,10 +278,8 @@ For other suggestions [see the section at the bottom](https://github.com/plan-pl
 
 > **ViaVersion**
 >
-> Spigot, Sponge, BungeeCord
+> Spigot, Sponge, BungeeCord, Velocity
 > - [Plugin page](https://www.spigotmc.org/resources/viaversion.19254/)
->
-> Velocity support needs some way to register plugin listeners
 
 ## Is the plugin you're looking for not on the list?
 
