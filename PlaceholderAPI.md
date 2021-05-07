@@ -9,7 +9,7 @@ Plan has some placeholders.
 > Plan fetches data from database for the placeholders - if server thread is used, the values are cached on the first run and so **the placeholder needs to be replaced *twice* before it appears.**  
 > This is to not crash the server.
 
-Page version: **5.2 build 1068**
+Page version: **5.3 build 1284**
 
 ## List of Placeholders
 
@@ -40,18 +40,30 @@ player_lastseen
 player_registered
 
 player_time_active
+player_time_active_raw
 player_time_afk
+player_time_afk_raw
 player_time_total
+player_time_total_raw
 player_time_day
+player_time_day_raw
 player_time_week
+player_time_week_raw
 player_time_month
+player_time_month_raw
 
 player_server_time_active
+player_server_time_active_raw
 player_server_time_afk
+player_server_time_afk_raw
 player_server_time_total
+player_server_time_total_raw
 player_server_time_day
+player_server_time_day_raw
 player_server_time_week
+player_server_time_week_raw
 player_server_time_month
+player_server_time_month_raw
 
 player_favorite_server
 player_activity_index
@@ -110,19 +122,31 @@ server_name
 server_uuid
 
 sessions_play_time_total
+sessions_play_time_total_raw
 sessions_play_time_day
+sessions_play_time_day_raw
 sessions_play_time_week
+sessions_play_time_week_raw
 sessions_play_time_month
+sessions_play_time_month_raw
 
 sessions_active_time_total
+sessions_active_time_total_raw
 sessions_active_time_day
+sessions_active_time_day_raw
 sessions_active_time_week
+sessions_active_time_week_raw
 sessions_active_time_month
+sessions_active_time_month_raw
 
 sessions_afk_time_total
+sessions_afk_time_total_raw
 sessions_afk_time_day
+sessions_afk_time_day_raw
 sessions_afk_time_week
+sessions_afk_time_week_raw
 sessions_afk_time_month
+sessions_afk_time_month_raw
 
 sessions_unique_players_total
 sessions_unique_players_today
