@@ -14,7 +14,7 @@ Page version: **5.2 build 1147**
 
 # Permissions
 
-Permission | Default | Description
+Permission | Default (on spigot) | Description
 -- | -- | --
 `plan.server`|op|Access `/plan server` command
 `plan.servers`|op|Access `/plan servers` command
