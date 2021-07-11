@@ -96,6 +96,9 @@ softdepend:
 - Plan
 # nukkit
 softdepend: ["Plan"]
+# bungee
+softDepends:
+- Plan
 ```
 
 ### Sponge & Velocity (Plugin annotation)
