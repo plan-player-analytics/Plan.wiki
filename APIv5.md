@@ -14,7 +14,8 @@ Plan API is distributed via [Jitpack](https://jitpack.io/#plan-player-analytics/
 <dependency>
     <groupId>com.github.plan-player-analytics</groupId>
     <artifactId>Plan</artifactId>
-    <version>5.3.1284</version>
+    <version>5.4.1366</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
