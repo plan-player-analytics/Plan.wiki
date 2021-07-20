@@ -176,7 +176,7 @@ Here is how the level is determined and what they can access:
 Level | Can access | Permission
 -- | -- | --
 0 | Every page | `plan.server`
-1 | /players page and /player/name pages | `plan.player.other`
+1 | `/players`, `/query` and /player/name pages | `plan.player.other`
 2 | `/player/<linked user>` page | `plan.player.self`
 100 | nothing | If player has none of the permissions they are given this level
 
