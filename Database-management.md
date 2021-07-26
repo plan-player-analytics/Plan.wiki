@@ -23,6 +23,8 @@ Perhaps you want to migrate the database to MySQL.
 3. After Plan is using MySQL run `/plan db move SQLite MySQL`
 4. `/plan reload`
 
+Same works in reverse for MySQL to SQLite!
+
 ## Backup and restore
 
 - To back up the current database run `/plan db backup`
