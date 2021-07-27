@@ -284,5 +284,5 @@ Page version: **5.3 build 1262**
 ## Is the plugin you're looking for not on the list?
 
 - [Add support for it with Plan API](https://github.com/plan-player-analytics/Plan/wiki/APIv5)
-- [See if it has been suggested](https://github.com/plan-player-analytics/Plan/issues?q=is%3Aissue+is%3Aopen+label%3ADataExtensions+label%3A%22New+Feature%22)
+- [See if it has been suggested](https://github.com/plan-player-analytics/Plan/issues?q=is%3Aissue+label%3ADataExtensions+label%3A%22New+Data%22+is%3Aopen+)
 - [Open a new plugin suggestion](https://github.com/plan-player-analytics/Plan/issues/new?assignees=&labels=New+Feature%2C+DataExtensions%2C+Help+Wanted&template=plugin_request.md)
