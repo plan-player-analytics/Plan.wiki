@@ -55,7 +55,7 @@ maven {
 
 ### Other build tools
 
-- Add Plan API as a dependency in your build tool. (you can download it from here https://github.com/plan-player-analytics/Plan/packages/651264)
+- Add Plan API as a dependency in your build tool. (you can download it from here https://github.com/plan-player-analytics/Plan/releases)
 
 ## 1.2: Add Plan API as a dependency
 
