@@ -56,8 +56,7 @@ Table.class,    ...buildTable(() -> Table.builder()...build(), Color.BLUE);
 ```
 The lambda methods can be used for method references, conditional values (eg returning null sometimes) and for throwing `NotReadyException` for a specific value.
 
-<details>
-<summary>Example</summary>
+### Example
 
 ```java
 @DataBuilderProvider
@@ -73,10 +72,7 @@ public ExtensionDataBuilder lotsOfServerData() {
         );
 ```
 
-</details>
-
-<details>
-<summary>Clean value building example</summary>
+### Clean value building example
 
 ```java
 @DataBuilderProvider
@@ -93,8 +89,6 @@ private long getSuperheroCount() {
     return 0; // TODO implement later eh? :D
 }
 ```
-
-</details>
 
 In addition to this value builder has a lot of other methods:
 ```
