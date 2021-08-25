@@ -16,7 +16,7 @@ This article covers how to modify data in the database.
 
 ## Moving data from SQLite to MySQL
 
-Perhaps you want to migrate the database to MySQL.
+Perhaps you want to migrate the database to MySQL. Note: Moving data REMOVES ALL DATA FROM THE RECEIVING DATABASE.
 
 1. [Set up your MySQL](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#optional-mysql)
 2. Keep `Database.Type` as SQLite until the move has completed
