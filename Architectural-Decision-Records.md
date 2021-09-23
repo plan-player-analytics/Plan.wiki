@@ -3,8 +3,8 @@
 
 This page attempts to cover how the project has progressed to where it is today, decisions made along the way that have shaped the development to better or worse.
 
-This page was first written on **23.08.2018**, so decisions made before that are post fact.  
-Last Modified: **20.10.2019**
+This page was first written on **2018-08-23**, so decisions made before that are post fact.  
+Last Modified: **2019-10-20**
 
 ### 1.0.0 - 1.6.2 
 
