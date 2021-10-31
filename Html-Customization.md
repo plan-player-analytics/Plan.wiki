@@ -26,5 +26,10 @@ Afterwards you can modify the files in `/Plan/web/` (Or another folder you set t
 
 You can modify the website faster using your IDE.
 
+- (Install Plan on a local server or network)
 - Set `Customized_files.Path` to folder you have your IDE open in (For example `<absolute path to git repo>/Plan/common/src/main/resources/assets/plan/web` if you have git cloned)
 - Set `Customized_files.Enable_web_dev_mode` to `true` so that any time you refresh (F5) the page in the browser the customized files are not cached (and update immediately)
+- Reload Plan
+  - Plan will place all web files to this folder when reloaded next time.
+
+Note that this allows easier modification of existing files, but if you need to add new files you still need to recompile the plugin.
