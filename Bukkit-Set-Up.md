@@ -1,7 +1,7 @@
 ![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
 
 # Server Set-Up
-This is the set up tutorial for game server platforms; **Bukkit**, **Spigot**, **Sponge** & **Nukkit** based servers.  
+This is the set up tutorial for game server platforms; **Bukkit**, **Spigot**, **Sponge**, **Nukkit** and **Fabric** based servers.  
 Use this tutorial for proxy platforms: [Network Set-up](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up)
 
 These icons are used to aid during installation
