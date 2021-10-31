@@ -6,7 +6,7 @@ For Bukkit or Sponge see [[Bukkit Configuration]]
 
 - [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/bungeeconfig.yml)
 
-Page version: **5.2 build 1147**
+Page version: **5.4 build 1485**
 
 # Settings
 
@@ -202,7 +202,8 @@ Time | Formatted
 <details>
 <summary>World_aliases</summary>
 
-- List of Worlds and the aliases used in graph generation. You can lump worlds together by setting their alias as the same value.
+- `World_aliases.List` List of Worlds and the aliases used in graph generation. You can lump worlds together by setting their alias as the same value.
+- `World_aliases.Regex` List of regexes "Alias for world:^abc$" that replace any matching world names with the alias on the left side of `:` You can use https://regex101.com/ for testing regexes. Any matching worlds will not be added to `.List` again after they're removed.
 
 </details>
 <details>
@@ -215,5 +216,11 @@ Time | Formatted
 <summary>Plugins</summary>
 
 - If you have third party plugins installed, their analysis settings will be displayed here.
+
+</details>
+
+<summary>Customized_files</summary>
+
+- Related to [Html Customization](https://github.com/plan-player-analytics/Plan/wiki/Html-Customization) and web developer mode (see article for that).
 
 </details>
