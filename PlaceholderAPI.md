@@ -11,7 +11,7 @@ Plan has some placeholders.
 >
 > If placeholder doesn't appear with your plugin right away, but works a bit later, you can add it to `Plugins.PlaceholderAPI.Load_these_placeholders_on_join` and it will work better.
 
-Page version: **5.4 build 1330**
+Page version: **5.4 build 1485**
 
 ## List of Placeholders
 
@@ -70,7 +70,21 @@ player_server_time_month_raw
 player_favorite_server
 player_activity_index
 player_activity_group
+
+player_player_caused_deaths
+player_deaths
+player_mob_caused_deaths
+player_kdr
+player_mob_kdr
+player_recent_kill_{i}
+player_recent_death_{i}
+
+top_{category}_{timespan}_{i} // Example %plan_top_playtime_month_1%
 ```
+
+- `category`: `playtime`, `active_playtime`
+- `timespan`: `month`, `week`, `day`, `total`
+- `i`: 1 to 10
 
 ### World
 
@@ -83,7 +97,9 @@ Change `%worldname%` with the name of the world like `world_nether`
 
 ### Server
 
-These placeholders are about the server the placeholder is used on
+These placeholders are about the server the placeholder is used on.
+
+You can add `:server` to the end of the placeholder to show data about specific server, for example `%plan_server_tps_day:Lobby%` or `%plan_tps_day:ed568cd3-f5ab-4893-996b-90fa3b9a9e64%` (Use `plan servers` command for list of servers)
 
 ```
 operators_total
