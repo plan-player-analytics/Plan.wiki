@@ -11,14 +11,14 @@ This page lists plugins that use the Plan API or Plan uses their API.
 ```
 > **Plugin name**
 > 
-> Spigot, Sponge, Nukkit, BungeeCord, Velocity
+> Spigot, Sponge, Nukkit, BungeeCord, Velocity, Fabric
 > - [Plugin page](link to plugin page)
 ```
 </pre>
 
 For other suggestions [see the section at the bottom](https://github.com/plan-player-analytics/Plan/wiki/Supported-Plugins#is-the-plugin-youre-looking-for-not-on-the-list)
 
-Page version: **5.3 build 1262**
+Page version: **5.4 build 1485**
 
 ## The list
 
@@ -166,6 +166,11 @@ Page version: **5.3 build 1262**
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-nations-wars-1-16-support.53313/)
 
+> **Libertybans**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/libertybans.81063/)
+
 > **Litebans**
 >
 > Spigot, BungeeCord
@@ -220,6 +225,13 @@ Page version: **5.3 build 1262**
 
 ### P
 
+> **PlaceholderAPI**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/placeholderapi.6245/)
+>
+> - Add any placeholders you want to track to the Plan config and they appear on the player page a while after the player has joined
+
 > **ProtectionStones**
 >
 > Spigot
@@ -239,6 +251,11 @@ Page version: **5.3 build 1262**
 
 
 ### R
+
+> **React**
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/react-smart-server-performance.21057/)
 
 > **RedProtect**
 >
