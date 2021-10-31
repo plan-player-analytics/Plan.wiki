@@ -1,12 +1,12 @@
 ![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
 # Game Server Configuration
 
-This page is about the **Bukkit/Sponge/Nukkit** *config.yml* file and the various settings it provides.  
+This page is about the **Bukkit/Sponge/Nukkit/Fabric** *config.yml* file and the various settings it provides.  
 For Bungee see [[Bungee Configuration]]
 
 - [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/config.yml)
 
-Page version: **5.2 build 1147**
+Page version: **5.4 build 1485**
 
 # Settings by Section
 
@@ -53,8 +53,6 @@ MySQL.User | `root` | User for editing the database
 MySQL.Password | `minecraft` | Password of `MySQL.User`
 MySQL.Database | `Plan` | Name of the Database to use
 MySQL.Launch_options| `?rewriteBatchedStatements=true&useSSL=false` | Launch options to use
-H2.User | `root` | H2 is deprecated, this field is used due to log in the h2 file
-H2.Password | `minecraft` | H2 is deprecated, this field is used due to log in the h2 file
 
 </details>
 <details>
@@ -202,7 +200,8 @@ Time | Formatted
 <details>
 <summary>World_aliases</summary>
 
-- List of Worlds and the aliases used in graph generation. You can lump worlds together by setting their alias as the same value.
+- `World_aliases.List` List of Worlds and the aliases used in graph generation. You can lump worlds together by setting their alias as the same value.
+- `World_aliases.Regex` List of regexes "Alias for world:^abc$" that replace any matching world names with the alias on the left side of `:` You can use https://regex101.com/ for testing regexes. Any matching worlds will not be added to `.List` again after they're removed.
 
 </details>
 <details>
@@ -215,5 +214,12 @@ Time | Formatted
 <summary>Plugins</summary>
 
 - If you have third party plugins installed, their analysis settings will be displayed here.
+
+</details>
+
+<details>
+<summary>Customized_files</summary>
+
+- Related to [Html Customization](https://github.com/plan-player-analytics/Plan/wiki/Html-Customization) and web developer mode (see article for that).
 
 </details>
