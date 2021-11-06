@@ -74,10 +74,13 @@ Do the same steps as above, but instead of doing them on your server, do them on
 
 # Step 4: Creating PKCS12 from Certificate files
 
+> 🚧 **Windows users**:
+>
+> See the [Windows version of step 4](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#step-4-for-windows-users)
+
 You will need to have OpenSSL installed. 
 
 - Most linux distros ship with openssl installed.
-- [OpenSSL Windows installation tutorial](https://www.osradar.com/install-openssl-windows/)
 
 ## From .pem into PKCS12 format (.p12):
 
@@ -85,11 +88,6 @@ You will need to have OpenSSL installed.
 ```
 > touch /etc/letsencrypt/live/<domain>/pkcs.p12 
 ```
-> 🚧 **Windows users**:
-> ```
-> > fsutil file createnew C:\Certbot\live\<domain>\pkcs.p12 0
-> ```
-> If you're using windows change all `/etc/letsencrypt/live/<domain>/` to `C:\Certbot\live\<domain>\` in the commands on this page
 
 > 🚧 **FTP Client users**:  
 Creating a new file on a FTP client may create a new text file, which will cause the pkcs12 command to fail!
@@ -239,3 +237,41 @@ Self signed certificates cause browsers to display security warning:
 
 You can ignore this warning. [“Dangers” of self signed certificates, Article](https://www.globalsign.com/en/ssl-information-center/dangers-self-signed-certificates/)  
 The warning can be ignored by clicking "Advanced" -> "Continue anyway"
+
+----
+
+# Step 4 for windows users
+
+You will need to have OpenSSL installed. 
+
+- [OpenSSL Windows installation tutorial](https://www.osradar.com/install-openssl-windows/)
+- After successful installation `openssl version` command should work in `cmd.exe` (The command prompt).
+
+## From .pem into PKCS12 format (.p12):
+
+1. Create the .p12 file first 
+> ```
+> > fsutil file createnew C:\Certbot\live\<domain>\pkcs.p12 0
+> ```
+> If you're using windows change all `/etc/letsencrypt/live/<domain>/` to `C:\Certbot\live\<domain>\` in the commands on this page
+
+> 🚧 **FTP Client users**:  
+Creating a new file on a FTP client may create a new text file, which will cause the pkcs12 command to fail!
+
+2. Next, install the cert into the empty file
+```
+openssl pkcs12 -export -in C:/Users/Your/SSL/Directory/domain.cert.pem -inkey C:/Users/Your/SSL/Directory/private.key.pem -out C:/Users/Your/SSL/Directory/pkcs.p12 -name -passout pass:your -passin pass:
+```
+
+- `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
+- If the command fails put it all in one line and remove the `\` characters
+
+> 📢 **Important**
+>
+> Write the values you used in the command for settings later.
+
+> 💡 **Tip**
+>
+> You might want to write a batch-script to automate pkcs12 creation process in the future in case the certificate expires.
+
+[Back to step 4.1](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#step-41-set-plan-configuration-settings)
