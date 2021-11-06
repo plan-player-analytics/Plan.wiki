@@ -260,7 +260,7 @@ Creating a new file on a FTP client may create a new text file, which will cause
 
 2. Next, install the cert into the empty file
 ```
-openssl pkcs12 -export -in C:/Users/Your/SSL/Directory/domain.cert.pem -inkey C:/Users/Your/SSL/Directory/private.key.pem -out C:/Users/Your/SSL/Directory/pkcs.p12 -name -passout pass:your -passin pass:
+openssl pkcs12 -export -in C:/Users/Your/SSL/Directory/domain.cert.pem -inkey C:/Users/Your/SSL/Directory/private.key.pem -out C:/Users/Your/SSL/Directory/pkcs.p12 -name <your_cert_name> -passout pass:<your_pass> -passin pass:<your_pass>
 ```
 
 - `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
