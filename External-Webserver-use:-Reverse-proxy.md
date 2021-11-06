@@ -62,18 +62,55 @@ After installing HTTPS on the nginx, you can [set up proxy settings for Plan](ht
 - [Link to Apache documentation](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html)
 - [Link to ProxyPass directive documentation](https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#proxypass)
 
-Credit to **Benji** for this:
+Credit to **Benji**, [**GoedendagMC** and **Kopo**](https://github.com/plan-player-analytics/Plan/issues/2081) for Apache section.
+
 ```apache
-        ProxyPass /plan/ http://0.0.0.0:8804/
-        ProxyPassReverse /plan/ http://0.0.0.0:8804/
+<VirtualHost *:80>
+  ServerName plan.example.com
+  RewriteEngine On
+  # Traffic routed to https if it is available
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^/?(.*) https://%{SERVER_NAME}/$1 [END,NE,R]
+  ProxyPreserveHost On
+  # Prevents certbot certificate http-challenge from being proxied
+  ProxyPass /.well-known/ !
+  ProxyPass / http://0.0.0.0:8804/
+  ProxyPassReverse / http://0.0.0.0:8804/
+</VirtualHost>
+<IfModule mod_ssl.c>
+  <VirtualHost *:443>
+    ServerName plan.example.com
+    DocumentRoot "/var/www/html"
+    SSLEngine on
+    SSLCertificateFile /etc/letsencrypt/live/plan.example.com/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/plan.example.com/privkey.pem
+    ProxyPreserveHost On
+    ProxyPass / http://0.0.0.0:8804/
+    ProxyPassReverse / http://0.0.0.0:8804/
+  </VirtualHost>
+</IfModule>
 ```
-Make sure to replace 0.0.0.0:8804 with your server's ip and Plan port
 
-Note that this puts it in a subdirectory, if you want it in the main folder just change `/plan/` to `/`
+⚠️ Make sure to replace `0.0.0.0:8804` with your server's ip and Plan port (or localhost if running on same machine)
 
-Some instructions
+## Enable the config in apache
+
 - Enable the needed modules with `a2enmod proxy proxy_http`
 - Restart the apache webserver
+```
+sudo ln -s /etc/apache2/sites-available/plan.example.com.vhost /etc/apache2/sites-enabled/plan.example.com.vhost
+sudo a2enmod rewrite proxy proxy_http
+systemctl restart apache2
+```
+
+## Set up https with apache
+
+```
+sudo apt update
+sudo apt install -y certbot
+sudo apt install -y python3-certbot-apache
+certbot certonly --apache -d plan.example.com
+```
 
 After installing HTTPS on the Apache, you can [set up proxy settings for Plan](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy)
 
