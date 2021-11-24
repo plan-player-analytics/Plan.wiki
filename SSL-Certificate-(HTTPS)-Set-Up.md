@@ -264,7 +264,6 @@ openssl pkcs12 -export -in C:\Certbot\live\<domain>\fullchain.pem -inkey C:\Cert
 ```
 
 - `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
-- If the command fails put it all in one line and remove the `\` characters
 
 > 📢 **Important**
 >
