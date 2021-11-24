@@ -144,7 +144,7 @@ Config.Setting | Description
 SSL_certificate.KeyStore_path| Filename in /plugins/Plan/ folder or the absolute path to the file if the certificate is placed elsewhere.
 SSL_certificate.Key_pass| The password of the certificate (`-passin` parameter)
 SSL_certificate.Store_pass| The password of the keystore (`-passout` parameter)
-SSL_certificate.Alias | The alias of the keystore
+SSL_certificate.Alias | The alias of the keystore (`-name` parameter)
 
 > 💭 **The page doesn't work after I set the settings!**
 >
