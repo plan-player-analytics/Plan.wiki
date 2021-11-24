@@ -273,4 +273,4 @@ openssl pkcs12 -export -in C:\Certbot\live\<domain>\fullchain.pem -inkey C:\Cert
 >
 > You might want to write a batch-script to automate pkcs12 creation process in the future in case the certificate expires.
 
-[Back to step 4.1](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#step-41-set-plan-configuration-settings)
+[Continue from step 4.1](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#step-41-set-plan-configuration-settings)
