@@ -28,3 +28,7 @@
 - [External Webserver Use](https://github.com/plan-player-analytics/Plan/wiki/External-WebServer-Use)
   - [web files](https://github.com/plan-player-analytics/Plan/wiki/External-WebServer-Use#external-webserver-use-web-files)
   - [reverse-proxy](https://github.com/plan-player-analytics/Plan/wiki/External-Webserver-use:-Reverse-proxy)
+### How-to's
+- [[How to update the plugin]]
+- [[How to configure X]]
+- [[How to fix X]]
