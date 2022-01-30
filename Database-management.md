@@ -34,6 +34,10 @@ Same works in reverse for MySQL to SQLite!
 
 Command `/plan db remove <player>`, takes the name or UUID of the player to be removed.
 
+## Removing a web user
+
+Command `/plan unregister <username>`, takes the username of the web user. You can use `/plan users` to list the users and linked player names.
+
 ## Removing a server
 
 Command `/plan db uninstalled <server>`, takes id, name or UUID of the server to be removed. You can use `/plan servers` to get the IDs.
