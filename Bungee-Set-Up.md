@@ -288,4 +288,6 @@ On Pterodactyl the port Plan runs on needs to be allocated.
 
 After the steps change `Alternative_IP` settings in Plan config to point to the machine Pterodactyl is running on (in step 4).
 
+- (Optional) It is recommended to increase "tmpfs_size" config setting. See https://pterodactyl.io/wings/1.0/configuration.html#other-values, this prevents any "Disk or temporary directory is full" errors when using SQLite.
+
 [Back to step 3](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up#step-3-change-webserver-port)
