@@ -10,3 +10,7 @@ Bukkit, Spigot, Sponge, Nukkit & Fabric based servers: [Server Set-up](https://g
 ### Network Set-up
 
 BungeeCord & Velocity based servers: [Network Set-up](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up)
+
+----
+
+If you need help with the set-up there's [support available on Discord](https://discord.com/invite/yXKmjzT)
