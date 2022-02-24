@@ -4,9 +4,9 @@
 
 Follow the installation instructions to get started and you'll be reading your analytics in no time.
 
-## Game Server Set-Up
-**Bukkit**, **Spigot**, **Sponge**, **Nukkit** and **Fabric** based servers: [Server Set-up](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up)
+### Game Server Set-Up
+Bukkit, Spigot, Sponge, Nukkit & Fabric based servers: [Server Set-up](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up)
 
-## Network Set-up
+### Network Set-up
 
-**BungeeCord** & **Velocity** based servers: [Network Set-up](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up)
+BungeeCord & Velocity based servers: [Network Set-up](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up)
