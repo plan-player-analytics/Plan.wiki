@@ -31,3 +31,4 @@
 ### How-to's
 - [[How to update the plugin]]
 - [[How to configure X]]
+- [[Get Started]]
