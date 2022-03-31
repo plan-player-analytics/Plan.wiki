@@ -78,3 +78,7 @@ External_Webserver_address| Address that is used instead of the WebServer addres
 
 External_Webserver_address should be set to an address that allows appending of folder names such as /player/playername & /server etc.   
 If you export the html to a separate folder (eg. `../public_html/plan`) The setting should reflect that (`"https://www.example.address/plan"`)
+
+## Initial export
+
+- Use `plan(proxy) export players` command to render the existing players' pages after enabling the player html setting.
