@@ -37,3 +37,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 ### How-to's
 - [[How to update the plugin]]
 - [[How to configure X]]
+
+#### Project development
+
+- [[How to update supported fabric version for curseforge release-pipeline]]
