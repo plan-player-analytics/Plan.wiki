@@ -59,7 +59,7 @@ After installing, it is also possible to
 
 ## Step 0: Prepare
 
-Download `Plan.jar` - If you don't have one get one from [Releases](https://github.com/plan-player-analytics/Plan/releases/latest)
+Download `Plan.jar` (or `PlanFabric.jar` for fabric) - If you don't have one get one from [Releases](https://github.com/plan-player-analytics/Plan/releases/latest)
 
 > 🚧 **Cauldron / Thermos Users**  
 >
