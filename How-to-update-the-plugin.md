@@ -2,6 +2,10 @@
 
 # How to update the plugin?
 
+## Does the change log have database schema changes?
+
+- [[Preparation for update with database schema changes]]
+
 ## Game servers
 
 - Replace the jar file
