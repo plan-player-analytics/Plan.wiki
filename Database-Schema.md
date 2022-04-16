@@ -41,6 +41,8 @@ SHOW TABLES IN Plan;
 +------------------------------------+
 ```
 
+*You can open the diagram if you click it.*
+
 [![Database Schema](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/Database%20Schema.drawio.svg)](https://app.diagrams.net/#Hplan-player-analytics%2Fdrawio-diagrams-storage%2Fmaster%2FDatabase%20Schema.drawio.svg)
 
 ### Notes
