@@ -99,10 +99,11 @@ Creating a new file on a FTP client may create a new text file, which will cause
 -inkey /etc/letsencrypt/live/<domain>/privkey.pem \
 -out /etc/letsencrypt/live/<domain>/pkcs.p12 \
 -name <alias> \
--passout pass:<keypassword> \
--passin pass:<storepassword>
+-passout pass:<password> \
+-passin pass:<password>
 ```
 
+- Set both passwords to be the same in the config
 - `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
 - If the command fails put it all in one line and remove the `\` characters
 
