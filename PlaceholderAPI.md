@@ -80,6 +80,7 @@ player_recent_kill_{i}
 player_recent_death_{i}
 
 top_{category}_{timespan}_{i} // Example %plan_top_playtime_month_1%
+top_{category}_{timespan}_{i}_value // Example %plan_top_playtime_month_1_value%
 ```
 
 - `category`: `playtime`, `active_playtime`
