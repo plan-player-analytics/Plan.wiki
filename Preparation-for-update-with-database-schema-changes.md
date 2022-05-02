@@ -6,6 +6,7 @@ If an update has backwards incompatible database schema changes it is mentioned 
 
 - Backup your database
 - Stop all servers
+- Update all servers
 - Start one server with Plan and wait until Patching has completed (`"All database patches applied successfully."`)
 - Start rest of the servers
 
