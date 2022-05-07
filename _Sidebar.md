@@ -17,7 +17,7 @@
 - [[Network Set-up|Bungee Set-Up]]
 - [[Game server Configuration|Bukkit Configuration]]
 - [[Network Configuration|Bungee Configuration]]
-- [[SSL Certificate (HTTPS) Set-Up]]
+- [Login / HTTPS Set-Up](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up)
 - [Commands & Permissions](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Commands-%26-Permissions)
 - [[Database management]]
 - [[PlaceholderAPI]]
