@@ -3,7 +3,7 @@
 
 This tutorial attempts to guide you through setting up HTTPS on Plan.  
 
-**Benefits**: Secure transmission of data & User login is enabled
+**Benefits**: User login is enabled & data is encrypted during transmit
 
 These icons are used to aid during installation
 
