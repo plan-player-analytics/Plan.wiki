@@ -47,11 +47,10 @@ From the build order, the dependencies between the modules should be apparent.
 
 ## Level 3: Package level overview
 
-### Structure outline of `common`-module
 
 ![Overview](https://raw.githubusercontent.com/plan-player-analytics/Plan/master/Plan_architecture_overview.png)
 
-#### Package structure
+### Structure outline of `common`-module
 
 Below are *packages* that are in package `common/src/java/com.djrapitops.plan`
 
@@ -95,7 +94,6 @@ Package | Role
 `utilities.java` | Java language extending utilities
 `utilities.logging` | Error logging code
 `version` | System that checks for new version
-
 
 ### Dagger & Dependency Injection
 
