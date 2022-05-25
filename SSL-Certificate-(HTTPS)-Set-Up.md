@@ -104,7 +104,7 @@ Creating a new file on a FTP client may create a new text file, which will cause
 ```
 
 <details>
-<summary>Example use</summary>
+<summary>Example use (click to expand)</summary>
 
 ```
 openssl pkcs12 -export \
