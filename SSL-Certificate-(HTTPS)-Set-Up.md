@@ -1,5 +1,5 @@
 ![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
-# SSL Certificate (HTTPS) Set-Up
+# Login / HTTPS Set-Up
 
 This tutorial attempts to guide you through setting up HTTPS on Plan.  
 
