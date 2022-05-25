@@ -103,8 +103,23 @@ Creating a new file on a FTP client may create a new text file, which will cause
 -passin pass:<password>
 ```
 
+<details>
+<summary>Example use</summary>
+
+```
+openssl pkcs12 -export \
+-in /etc/letsencrypt/live/plan.myawesomedomain.com/fullchain.pem \
+-inkey /etc/letsencrypt/live/plan.myawesomedomain.com/privkey.pem \
+-out /etc/letsencrypt/live/plan.myawesomedomain.com/pkcs.p12 \
+-name beans \
+-passout pass:MySuperAwesomePassword98437987439 \
+-passin pass:MySuperAwesomePassword98437987439
+```
+
+</details>
+
 - Set both passwords to be the same in the config
-- `alias` is required by java so that it can get the correct certificate. A single word with only lowercase letters is recommended.
+- `alias`: A single word with only lowercase letters. It is required by java so that it can get the correct certificate from the file. 
 - If the command fails put it all in one line and remove the `\` characters
 
 > 📢 **Important**
