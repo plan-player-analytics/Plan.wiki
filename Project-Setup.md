@@ -3,7 +3,7 @@
 
 Page version: **5.4 build 1760**
 
-0. Install JDK for Java 17 so that you can compile the project. Note that the plugin is compiled to Java 11, Plan API to Java 8 and Fabric-plugin to 17 - so newer language features are unavailable in some modules.
+0. Install JDK for Java 17 so that you can compile the project. If you want to develop the React part of the project install node.js 16.14.2 or above. (node.js is not required for building the project)
 
 1. Fork the Plan repository & Clone that repository to your workstation.  
 Here is a [Tutorial](https://help.github.com/articles/fork-a-repo/).
@@ -13,27 +13,6 @@ Most IDEs will sync the workspace and you can start working on the project.
 
 If you're having issues join [Discord](discord.gg/yXKmjzT) or open an issue and I'll help you out.
 
-## Building
-
-The project is split into 8 modules.
-
-Module | Description
--- | --
-`api` | Easily available API that is distributed via a maven repository
-`extension` | Module for registering built in extensions that use DataExtension API
-`common` | System related abstractions and main logic is in this package. Most work is done here.
-`bukkit` | Bukkit/Spigot/Paper related classes
-`bungee` | BungeeCord related classes
-`sponge` | Sponge related classes
-`velocity` | Velocity related classes
-`plugin` | Module for shading all other modules into a single jar
-`fabric` | Fabric related classes, independent jar from other platforms
-
-Plan uses [Dagger](https://google.github.io/dagger/) for dependency injection.  
-
-Your IDE may be complaining about `DaggerPlanBukkitComponent` or another `Dagger###Component` class not being available.  
-Make sure that `/<module>/build/generated/` is included as a Generated Sources root.
-
 # Building and testing
 
 To build a new plugin artifact to use on servers, use
@@ -42,9 +21,9 @@ To build a new plugin artifact to use on servers, use
 ```
 The artifact will be placed in `/repo_root/Plan/builds/`
 
-To run tests, use
+To skip tests and only build new jar, use
 ```
-./gradlew test
+./gradlew shadowJar
 ```
 
 To run CheckStyle checks run
@@ -56,9 +35,63 @@ To run CheckStyle checks run
 > `mavenLocal()` is not included in the repositories of main build.gradle.  
 > If you need locally installed dependencies, add it to the main build.gradle for test builds.
 
+## Testing
+
+To run tests, use
+```
+./gradlew test
+```
+
+- If you want to run MySQL tests, set up MySQL on localhost and set following environment variables: `MYSQL_DB`: Database name, `MYSQL_USER`: username, `MYSQL_PASS`: password, `MYSQL_PORT`: port of mysql server
+- If you want to run Selenium tests, set up Chromedriver and set `CHROMEDRIVER` environment variable as the absolute file path to the chromedriver executable (`C:\chromedriver.exe` for example).
+
+
+## Modules
+
+The project is split into 8 modules.
+
+Module | Description | Java Version
+-- | --
+`api` | Easily available API that is distributed via a maven repository | Java 8
+`extension` | Module for registering built in extensions that use DataExtension API | Java 11
+`common` | System related abstractions and main logic is in this package. Most work is done here. | Java 11
+`bukkit` | Bukkit/Spigot/Paper related classes | Java 11
+`bungee` | BungeeCord related classes | Java 11
+`sponge` | Sponge related classes | Java 11
+`velocity` | Velocity related classes | Java 11
+`plugin` | Module for shading all other modules into a single jar | Java 11
+`fabric` | Fabric related classes, independent jar from other platforms | Java 17
+
+Plan uses [Dagger](https://google.github.io/dagger/) for dependency injection.  
+
+Your IDE may be complaining about `DaggerPlanBukkitComponent` or another `Dagger###Component` class not being available.  
+Make sure that `/<module>/build/generated/` is included as a Generated Sources root.
+
 ## Web Dev
 
-You can enable [Web developer mode](https://github.com/plan-player-analytics/Plan/wiki/Html-Customization#web-developer-mode) on the plugin to get your changes to browser when refeshing the page.
+React project used for frontend is in `/repo_root/Plan/react/dashboard`. You can set up the project with
+```
+yarn install
+```
+
+[Install Plan on a game/proxy server](https://github.com/plan-player-analytics/Plan/wiki/Get-Started) and change `package.json` `"proxy"` property to match the address to the Plan webserver (so that backend requests go there). After that you can start React dev-server with
+```
+yarn start
+```
+
+Plan builds the React project with yarn via gradle-node-plugin during the build process and includes it in the jar automatically when you run `./gradlew build` or `./gradlew shadowJar`.
+
+If you need new endpoints from Plan Webserver build a new jar, install it and restart the game/proxy server.
+
+Swagger documentation will be available at `<plan address>/docs` when everything is running (After https://github.com/plan-player-analytics/Plan/pull/2470 is merged).
+
+### Old html files
+
+Previously frontend used .html files. To edit these live you also need Plan running.
+
+Enable [Web developer mode](https://github.com/plan-player-analytics/Plan/wiki/Html-Customization#web-developer-mode) on the plugin to get your changes to browser when refeshing the page.
+
+Web developer mode doesn't affect the React frontend.
 
 # More
 
@@ -71,6 +104,12 @@ The following sections are documentation for different one-time set-up steps for
 Some tests need additional resources to be run, such as MySQL test or Selenium tests. It is not expected for devs to set these up on their own machines, but they should run on the CI.
 
 The resource information is set using environmental variables. Those can be found from https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/test/java/utilities/CIProperties.java
+
+## Reposilite publish set-up
+
+In order to publish artifacts to `https://repo.playeranalytics.net` use environment variable `REPOSILITE_TOKEN`.
+
+- How to generate new tokens https://v2.reposilite.com/docs/authorization
 
 ## ~~Bintray publish set-up~~ (Bintray has shut down)
 
