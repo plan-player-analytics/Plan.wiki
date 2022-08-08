@@ -22,7 +22,7 @@ Most configurations work out of the box - Please note that 5.0 is **backwards in
 >
 > Here is an image of the curve where y is the activity index and x is playtime per week divided by threshold.
 >
-> ![image](https://cdn.discordapp.com/attachments/372499591670530059/599206711806394390/unknown.png)
+> ![image](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/activity-index-plot.png)
 >
 > - If someone plays as much as threshold every week, they are given activity index ~3
 > - Very active is ~2x the threshold
