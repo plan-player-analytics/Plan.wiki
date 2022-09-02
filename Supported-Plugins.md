@@ -75,12 +75,9 @@ Page version: **5.4 build 1485**
 
 ### C
 
-> **CoreProtect**
+> **CoreProtect** (No longer supported)
 > 
-> ⚠️ Support disabled due to crash issues when using the API
->
-> Spigot
-> - [Plugin page](https://www.spigotmc.org/resources/coreprotect.8631/)
+> ⚠️ Support disabled due to server crash issues when using the API due to too high memory usage.
 
 ### D
 
