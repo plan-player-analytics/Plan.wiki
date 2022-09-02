@@ -51,7 +51,7 @@ To run tests, use
 The project is split into 8 modules.
 
 Module | Description | Java Version
--- | --
+-- | -- | --
 `api` | Easily available API that is distributed via a maven repository | Java 8
 `extension` | Module for registering built in extensions that use DataExtension API | Java 11
 `common` | System related abstractions and main logic is in this package. Most work is done here. | Java 11
