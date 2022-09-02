@@ -83,7 +83,7 @@ Plan builds the React project with yarn via gradle-node-plugin during the build 
 
 If you need new endpoints from Plan Webserver build a new jar, install it and restart the game/proxy server.
 
-Swagger documentation will be available at `<plan address>/docs` when everything is running (After https://github.com/plan-player-analytics/Plan/pull/2470 is merged).
+Swagger documentation is available at `<plan address>/docs` when everything is running
 
 ### Old html files
 
