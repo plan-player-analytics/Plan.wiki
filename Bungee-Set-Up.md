@@ -209,9 +209,9 @@ Find the address in the Plan enable log on the console like in the previous step
 
 ## Step 7: Set-up Plan on game servers
 
-1. Place Plan.jar to the plugin folder and restart the game server (Bukkit / Sponge / Nukkit). ⚠️ **DON'T COPY `/Plan/ServerInfoFile.yml` BETWEEN SERVERS!**
+1. Place Plan.jar to the plugin folder and restart the game server. ⚠️ **DON'T COPY `/Plan/ServerInfoFile.yml` BETWEEN SERVERS!**
 
-2. Set the Database settings in the Plan config on that server to match the proxy (Bungee / Velocity)
+2. Set the Database settings in the Plan config on that server (Make sure to also change `Database.Type`)
 
 ```yml
 Database:
