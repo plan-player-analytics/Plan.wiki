@@ -64,22 +64,26 @@ maven {
 
 ### Maven
 
+[![](https://jitpack.io/v/plan-player-analytics/Plan.svg)](https://jitpack.io/#plan-player-analytics/Plan)  
+
 - Add Plan API as a dependency to your `<dependencies>`-block in in `pom.xml` of your project
 ```xml
 <dependency>
   <groupId>com.github.plan-player-analytics</groupId>
   <artifactId>Plan</artifactId>
-  <version>...</version> <!-- Add the version number here -->
+  <version>{jitpack version}</version> <!-- Add the version number here -->
   <scope>provided</scope>
 </dependency>
 ```
 
 ### Gradle
 
+[![](https://jitpack.io/v/plan-player-analytics/Plan.svg)](https://jitpack.io/#plan-player-analytics/Plan)  
+
 - Add Plan API as a compile & test compile time dependency to your `dependencies`-block in `build.gradle` of your project.
 ```groovy
-compileOnly 'com.github.plan-player-analytics:Plan:...'
-testCompileOnly 'com.github.plan-player-analytics:Plan:...'
+compileOnly 'com.github.plan-player-analytics:Plan:{jitpack version}'
+testCompileOnly 'com.github.plan-player-analytics:Plan:{jitpack version}'
 ```
 
 ### Other
