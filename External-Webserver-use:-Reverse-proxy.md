@@ -53,6 +53,8 @@ server {
 }
 ```
 
+❗ On Pterodactyl `proxy_pass` needs to be network local address (eg. `http://172.18.0.1:8804`), and the port needs to be allocated to `127.0.0.1`
+
 Note that this example has installed a certificate with [certbot](https://certbot.eff.org/). It is rather painless to install certificate on nginx after the HTTP example one has been set up.
 
 After installing HTTPS on the nginx, you can [set up proxy settings for Plan](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy)
