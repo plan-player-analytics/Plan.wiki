@@ -141,6 +141,13 @@ Page version: **5.4 build 1485**
 >
 > Spigot (discontinued)
 
+### H
+
+> **HuskHomes**
+> 
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/huskhomes.83767/)
+
 ### J
 
 > **Jobs Reborn**
