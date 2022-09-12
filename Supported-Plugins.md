@@ -148,6 +148,11 @@ Page version: **5.4 build 1485**
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/huskhomes.83767/)
 
+> **HuskSync**
+> 
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/husksync.97144/)
+
 ### J
 
 > **Jobs Reborn**
