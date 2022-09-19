@@ -2,7 +2,7 @@
 # Html Customization
 
 > a File difference tool branch can be used for diffs on GitHub: 
-> [View the HTML branch](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/html/Plan/src/main/resources)
+> [View the HTML branch](https://github.com/plan-player-analytics/Plan/tree/html)
 
 The web pages of the plugin can be completely customized.
 
