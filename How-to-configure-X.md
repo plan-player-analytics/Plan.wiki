@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # How to configure ___?
 
 This page has some frequently asked configuration/customization how-to's listed. They are optional.
