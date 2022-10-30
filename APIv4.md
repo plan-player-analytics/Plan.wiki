@@ -1,10 +1,10 @@
-![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Plan API
 
-> **Deprecation notice**
+> **:warning: Deprecation notice :warning:**
 > 
 > This part of the API is deprecated, and some of it's functionality may not be present in a future version.
-> Last non deprecated version with this API is 4.7.2 and above that it is deprecated.
+> Last non deprecated version with this API is 4.7.2 and above that it is deprecated, and does not function.
 > 
 > The users of PluginData API are encouraged to migrate to [DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API) as soon as possible. PluginData API has been decommissioned and will no-op if one tries to register one.
 
@@ -14,10 +14,10 @@ API can be called on Bukkit & Bungee.
 
 ### Important Classes
 - [PlanAPI](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/api/PlanAPI.java)
-- [PluginData](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/common/src/main/java/com/djrapitops/plan/data/plugin/PluginData.java)
-- [BanData (interface)](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/common/src/main/java/com/djrapitops/plan/data/plugin/BanData.java)
-- [InspectContainer](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/common/src/main/java/com/djrapitops/plan/data/element/InspectContainer.java)
-- [AnalysisContainer](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/data/element/AnalysisContainer.java)
+- [PluginData](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/data/plugin/PluginData.java)
+- [BanData (interface)](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/data/plugin/BanData.java)
+- [InspectContainer](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/data/element/InspectContainer.java)
+- [AnalysisContainer](https://github.com/plan-player-analytics/Plan/blob/master/Plan/src/main/java/com/djrapitops/plan/data/element/AnalysisContainer.java)
 
 ## Accessing API
 Install the Plan.jar as a local dependency if you're using Maven. Add soft-depend or depend in the plugin.yml
@@ -118,12 +118,10 @@ If you want your plugin to show up even without data add a dummy value with "No 
 
 InspectContainer is where you place your data about a single player. The UUID of the player is given in the method, and it is up to you to place your data inside the container.
 
-If you would like to see examples right away or later, check out the [Supported Plugins' Classes](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/PlanPluginBridge/src/main/java/com/djrapitops/pluginbridge/plan)
-
 InspectContainer supports single row values, tables & custom html.
 - Values are parsed as `<p>label: value</p>`  
 - Html is added as it is
-- Tables are made with [TableContainer](https://github.com/Rsl1122/Plan-PlayerAnalytics/blob/master/Plan/src/main/java/com/djrapitops/plan/data/element/TableContainer.java). More on TableContainer later.
+- Tables are made with [TableContainer](https://github.com/plan-player-analytics/Plan/blob/master/Plan/src/main/java/com/djrapitops/plan/data/element/TableContainer.java). More on TableContainer later.
 
 **Adding values:**
 ```
@@ -148,7 +146,6 @@ public InspectContainer getPlayerData(UUID uuid, InspectContainer inspectContain
     return inspectContainer;
 }
 ```
-Examples of Plugins adding custom Html: Factions, Towny, Kingdoms ([Supported Plugins' Classes](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/PlanPluginBridge/src/main/java/com/djrapitops/pluginbridge/plan))
 
 **Adding Tables (TableContainer):**
 ```
@@ -169,7 +166,6 @@ public InspectContainer getPlayerData(UUID uuid, InspectContainer inspectContain
 
 > If tableContainer.addRow(Serializable... values) has less values than table header, a dash - is added instead. If too many values are given the overflowing ones are ignored.
 
-Examples of Plugins adding Tables: LiteBans, ViaVersion ([Supported Plugins' Classes](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/PlanPluginBridge/src/main/java/com/djrapitops/pluginbridge/plan))
 
 ## AnalysisContainer (PluginData)
 
@@ -198,8 +194,6 @@ addPlayerTableValues supports all maps with Map<UUID, ? extends Serializable>, s
 > If you're adding double values to the table, it is recommended to cut the decimals with FormatUtils.cutDecimals(double)
 
 > It doesn't matter if you add values to map with an UUID Plan doesn't know, it will not show up in the playerlist nor cause any issues.
-
-Examples of Plugins adding Tables: ASkyBlock, AdvancedAchievements, Factions, Towny, Kingdoms, SuperbVote, Vault, ViaVersion ([Supported Plugins' Classes](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/PlanPluginBridge/src/main/java/com/djrapitops/pluginbridge/plan))
 
 ## BanData (PluginData)
 
@@ -231,4 +225,3 @@ Define Banned status:
         return new HashSet<>();
     }
 ```
-Examples of Plugins implementing BanData: BanManager, LiteBans ([Supported Plugins' Classes](https://github.com/Rsl1122/Plan-PlayerAnalytics/tree/master/PlanPluginBridge/src/main/java/com/djrapitops/pluginbridge/plan))
