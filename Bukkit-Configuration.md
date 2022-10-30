@@ -1,4 +1,4 @@
-![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Game Server Configuration
 
 This page is about the **Bukkit/Sponge/Nukkit/Fabric** *config.yml* file and the various settings it provides.  
