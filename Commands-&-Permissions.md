@@ -1,4 +1,4 @@
-![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Commands & Permissions
 
 - [Plugin.yml (Bukkit permissions, ignore grouped permissions for other platforms)](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/plugin.yml#L39)
