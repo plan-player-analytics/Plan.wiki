@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Architectural Decision Records
 
 This page attempts to cover how the project has progressed to where it is today, decisions made along the way that have shaped the development to better or worse.
@@ -14,9 +14,6 @@ Last Modified: **2019-10-20**
 > Project began on December 1st as a first Java project for Rsl.
 >
 > The plugin would display information about a single player combined from different plugins in one command. No data was stored on Plan.
->
-> Example of `/plan inspect Rsl1122`:  
-> ![Example](https://puu.sh/sNNK5/a1cb38fc9b.jpg)
 >
 > The plugin also calculated averages for different values with `OfflinePlayer` list.
 
