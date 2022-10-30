@@ -1,4 +1,4 @@
-# ![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
+# ![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 
 Here you can find the documentation, examples and tutorials about the usage of Plan.
 
@@ -23,7 +23,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[Game server Configuration|Bukkit Configuration]]
 - [[Network Configuration|Bungee Configuration]]
 - [Login / HTTPS Set-Up](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up)
-- [Commands & Permissions](https://github.com/Rsl1122/Plan-PlayerAnalytics/wiki/Commands-%26-Permissions)
+- [Commands & Permissions](https://github.com/plan-player-analytics/Plan/wiki/Commands-%26-Permissions)
 - [[Database management]]
 - [[PlaceholderAPI]]
 ### Customization
