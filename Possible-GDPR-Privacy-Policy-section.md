@@ -2,7 +2,7 @@
 
 This page is a suggestion to add to your Privacy Policy in order to disclose what data is being gathered about a user under GDPR. Plan no longer stores any personal information, so this addition is not required.
 
-Page version: **5.4 build 1985**
+Page version: **5.5 build 1985**
 
 ## Draft
 
