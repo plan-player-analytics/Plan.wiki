@@ -1,8 +1,8 @@
-# ![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
+# ![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 
 This page is a suggestion to add to your Privacy Policy in order to disclose what data is being gathered about a user under GDPR. Plan no longer stores any personal information, so this addition is not required.
 
-Page version: **5.0 build 292**
+Page version: **5.4 build 1985**
 
 ## Draft
 
@@ -26,6 +26,7 @@ What Player Analytics gathers about you (Linked to UUID):
 - Date you first joined the server
 - Sessions
   - Join and Leave dates when you have been on the server to calculate Playtime
+  - The IP/address that you joined the server with (eg. play.server.com)
   - Time information about time spent in each World and GameMode.
   - Time information about being AFK
   - How many mobs were killed
