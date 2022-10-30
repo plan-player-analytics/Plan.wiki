@@ -1,4 +1,4 @@
-![Plan Header](http://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Localization
 
 This article will tell you how you can change the messages seen in the plugin.
@@ -21,6 +21,6 @@ To change the messages, only change the parts on the right, left ones are identi
 ## End
 If you want to help me out with localizing the plugin to your language, you can translate the locale file to your language and send the contents to me in one way:
 - Do a pull request 
-- [Open an issue](https://github.com/Rsl1122/Plan-PlayerAnalytics/issues) 
-- [Send me private message on spigot](https://www.spigotmc.org/members/rsl1122.122894/)
+- [Open an issue](https://github.com/plan-player-analytics/Plan/issues) 
+- [Send me private message on spigot](https://www.spigotmc.org/members/aurorals3.122894/)
 - [Discord Support](https://discord.gg/ZejAmkU)
