@@ -1,4 +1,4 @@
-![Plan Header](https://puu.sh/AXSg7/5f2f78c06c.jpg)
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 
 # Server Set-Up
 This is the set up tutorial for game server platforms; **Bukkit**, **Spigot**, **Sponge**, **Nukkit** and **Fabric** based servers.  
