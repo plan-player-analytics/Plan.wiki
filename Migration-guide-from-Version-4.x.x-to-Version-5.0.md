@@ -1,3 +1,4 @@
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Migration guide from Version 4.x.x to Version 5
 
 The new version comes with a fully redesigned interface. This page details steps to take to ensure compatibility.
