@@ -10,6 +10,10 @@ See [APIv5](https://github.com/plan-player-analytics/Plan/wiki/APIv5#plan-api-ve
 
 - [Getting started with Query API](https://github.com/plan-player-analytics/Plan/wiki/Query-API-Getting-started)
 
+> 💭 **What is this API for?**
+>
+> Query API is for accessing the Plan database from within your plugin. This can be used to store data in the database, or to write custom queries against the database.
+
 ### Table of contents
 
 - Obtaining QueryService
