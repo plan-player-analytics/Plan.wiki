@@ -48,9 +48,9 @@ boolean hasColumn = queryService.getCommonQueries().doesDBHaveTableColumn(tableN
 
 Any method called in `CommonQueries` blocks the thread.
 
-In order to perform queries in the correct SQL dialect, you might need the following code. Please note that H2 has MySQL compatibility mode engaged.
+In order to perform queries in the correct SQL dialect, you might need the following code.
 ```java
-String dbType = queryService.getDBType(); // H2, SQLITE, MYSQL
+String dbType = queryService.getDBType(); // SQLITE, MYSQL
 ```
 
 ## Performing queries
