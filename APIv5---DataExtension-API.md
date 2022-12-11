@@ -8,7 +8,7 @@ This API requires `DATA_EXTENSION_VALUES` capability.
 
 See [APIv5](https://github.com/plan-player-analytics/Plan/wiki/APIv5#plan-api-version-5) for dependency information
 
-[Getting Started with DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/DataExtension-API---Getting-started)
+- [Getting Started with DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/DataExtension-API---Getting-started)
 
 > 💭 **What is this API for?**
 >
