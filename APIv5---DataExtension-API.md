@@ -8,6 +8,12 @@ This API requires `DATA_EXTENSION_VALUES` capability.
 
 See [APIv5](https://github.com/plan-player-analytics/Plan/wiki/APIv5#plan-api-version-5) for dependency information
 
+[Getting Started with DataExtension API](https://github.com/plan-player-analytics/Plan/wiki/DataExtension-API---Getting-started)
+
+> 💭 **What is this API for?**
+>
+> DataExtension API is for adding data from your plugin to Plan so that it can be displayed on the Plan website.
+
 ### Table of contents
 
 - DataExtension API
