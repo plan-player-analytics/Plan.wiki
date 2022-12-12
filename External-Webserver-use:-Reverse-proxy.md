@@ -55,7 +55,8 @@ server {
 }
 ```
 
-❗ On Pterodactyl `proxy_pass` needs to be network local address (eg. `http://172.18.0.1:8804`), and the port needs to be allocated to `172.18.0.1`
+❗ On Pterodactyl `proxy_pass` needs to be network local address (eg. `http://172.18.0.1:8804`), and the port needs to be allocated to `172.18.0.1` 
+![image](https://user-images.githubusercontent.com/24460436/207121796-5f6226df-ad6d-4cca-a76b-b3637a1494ee.png)
 
 Note that this example has installed a certificate with [certbot](https://certbot.eff.org/). It is rather painless to install certificate on nginx after the HTTP example one has been set up.
 
