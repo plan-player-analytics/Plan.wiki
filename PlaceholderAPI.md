@@ -11,7 +11,7 @@ Plan has some placeholders.
 >
 > If placeholder doesn't appear with your plugin right away, but works a bit later, you can add it to `Plugins.PlaceholderAPI.Load_these_placeholders_on_join` setting in the Plan config and it will work better.
 
-Page version: **5.4 build 1690**
+Page version: **5.5 build 2164**
 
 ## List of Placeholders
 
@@ -70,7 +70,13 @@ player_server_time_week
 player_server_time_week_raw
 player_sessions_count
 player_time_active
+player_time_active_day
+player_time_active_day_raw
+player_time_active_month
+player_time_active_month_raw
 player_time_active_raw
+player_time_active_week
+player_time_active_week_raw
 player_time_afk
 player_time_afk_raw
 player_time_day
@@ -99,7 +105,6 @@ Change `%worldname%` with the name of the world like `world_nether`
 These placeholders are about the server the placeholder is used on.
 
 You can add `:server` to the end of the placeholder to show data about specific server, for example `%plan_server_tps_day:Lobby%` or `%plan_tps_day:ed568cd3-f5ab-4893-996b-90fa3b9a9e64%` (Use `plan servers` command for list of servers)
-
 ```
 network_players_registered_day
 network_players_registered_month
@@ -213,6 +218,14 @@ top_active_playtime_total_{n}
 top_active_playtime_total_{n}_value
 top_active_playtime_week_{n}
 top_active_playtime_week_{n}_value
+top_player_kills_day_{n}
+top_player_kills_day_{n}_value
+top_player_kills_month_{n}
+top_player_kills_month_{n}_value
+top_player_kills_total_{n}
+top_player_kills_total_{n}_value
+top_player_kills_week_{n}
+top_player_kills_week_{n}_value
 top_playtime_day_{n}
 top_playtime_day_{n}_value
 top_playtime_month_{n}
