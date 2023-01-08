@@ -23,7 +23,7 @@ Use placeholders like this: `%plan_<placeholder>%`
 
 These placeholders are about the player who sees the placeholder. 
 
-You can add `:player` to the end of the placeholder to show data about specific player, for example `%player_activity_group:AuroraLS3%` or `%player_activity_group:ed568cd3-f5ab-4893-996b-90fa3b9a9e64%`. If the player is not found the placeholder is not replaced.
+You can add `:player` to the end of the placeholder to show data about specific player, for example `%plan_player_activity_group:AuroraLS3%` or `%plan_player_activity_group:ed568cd3-f5ab-4893-996b-90fa3b9a9e64%`. If the player is not found the placeholder is not replaced.
 
 ```
 player_activity_group
