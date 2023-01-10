@@ -13,7 +13,7 @@ Inside the plugin there are multiple locale files.
 ### Generating a locale file
 
 - Set `Logging.Create_new_locale_file_on_next_enable` to `true` and `/plan reload`
-- `locale.txt` should appear in `/plugins/Plan`
+- `locale.yml` should appear in `/plugins/Plan`
 - This file will be used for locale when present.
 
 To change the messages, only change the parts on the right, left ones are identifiers.
