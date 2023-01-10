@@ -17,8 +17,6 @@ Inside the plugin there are multiple locale files.
 - `locale.yml` should appear in `/plugins/Plan`
 - This file will be used for locale when present.
 
-To change the messages, only change the parts on the right, left ones are identifiers.
-
 ## End
 If you want to help me out with localizing the plugin to your language, you can translate the locale file to your language and send the contents to me in one way:
 - Do a pull request 
