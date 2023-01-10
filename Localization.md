@@ -12,6 +12,7 @@ Inside the plugin there are multiple locale files.
 
 ### Generating a locale file
 
+- Set the locale to one you want to customize (FI will create locale.yml with the Finnish locale as base) 
 - Set `Logging.Create_new_locale_file_on_next_enable` to `true` and `/plan reload`
 - `locale.yml` should appear in `/plugins/Plan`
 - This file will be used for locale when present.
