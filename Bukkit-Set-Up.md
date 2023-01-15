@@ -18,7 +18,7 @@ There is also a [video tutorial for a simple installation](https://www.youtube.c
 ## ✔️ Requirements
 
 - An unused open port for Plan webserver on your Minecraft server machine
-- Java 11 (If you don't meet this requirement install older version [5.4 build 1722](https://github.com/plan-player-analytics/Plan/releases/tag/5.4.1722))
+- Java 11 (If you don't meet this requirement install older version [5.4 build 1722](https://github.com/plan-player-analytics/Plan/releases/tag/5.4.1722.1))
 
 ----
 
