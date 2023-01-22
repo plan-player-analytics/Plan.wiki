@@ -153,6 +153,11 @@ Page version: **5.4 build 1485**
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/husksync.97144/)
 
+> **HuskTowns**
+> 
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/husktowns.92672/)
+
 ### J
 
 > **Jobs Reborn**
