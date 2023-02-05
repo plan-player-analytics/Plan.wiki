@@ -100,8 +100,6 @@ A browser will open with localhost:3000 as the address. Any changes you make to 
 
 ⚠️ **Important** After you're done with your changes do steps 2.1 - 2.2 to get your new react bundle into use!
 
-> 🐞 Bug in current dev tools: After you stop the `devServer` program you need to manually kill `node` through Task Manager on Windows or `kill` on linux
-
 ### Updating your files when updating Plan
 
 When Plan updates the html files can change. You can use git to update your files to newest version.
