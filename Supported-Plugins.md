@@ -263,6 +263,10 @@ Page version: **5.5 build 2172**
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/quests.3711/)
 
+> **QuickShop-Hikari**
+> 
+> Spigot
+> - [Plugin page](https://github.com/Ghost-chu/QuickShop-Hikari)
 
 ### R
 
