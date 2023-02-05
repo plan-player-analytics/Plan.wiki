@@ -75,11 +75,11 @@ Copy files inside `Plan/react/dashboard/build` to `/plugins/Plan/public_html`
 
 This will override the default bundle inside Plan.jar
 
-## 👓 3.0 Development tools to help see what you're doing
+## 👓 Development tools to help see what you're doing
 
 Development tooling is still being improved, but this should get you started.
 
-### ⚙️ 3.1 Configure Plan address for development
+### ⚙️ Configure Plan address for development
 
 Open `Plan/react/dashboard/package.json` and change `"proxy"` to the address of your Plan webserver
 
@@ -87,7 +87,7 @@ Open `Plan/react/dashboard/package.json` and change `"proxy"` to the address of 
 
 The webserver can be anywhere (Even on your currently running Plan instance)
 
-### 3.2 Start react development server
+### Start react development server
 
 in the folder `Plan/react` run:
 ```
@@ -102,7 +102,7 @@ A browser will open with localhost:3000 as the address. Any changes you make to 
 
 > 🐞 Bug in current dev tools: After you stop the `devServer` program you need to manually kill `node` through Task Manager on Windows or `kill` on linux
 
-### 3.3 Updating your files when updating Plan
+### Updating your files when updating Plan
 
 When Plan updates the html files can change. You can use git to update your files to newest version.
 
