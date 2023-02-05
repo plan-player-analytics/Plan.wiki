@@ -147,7 +147,7 @@ git status
 
 ## Changing color scheme
 
-- All colors are stored in style.css  
+- Most colors are stored in style.css  
 ![image](https://user-images.githubusercontent.com/24460436/216810335-91947e83-73f5-4912-996c-9c230228ec90.png)
 
 ## Something else?
