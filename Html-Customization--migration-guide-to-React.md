@@ -56,6 +56,8 @@ cd ../Plan/Plan/react
 
 ## 🏗️ 2.0 Using a new customized bundle
 
+After you have made your modifications to the react bundle, you need to build it and place it to the Plan public_html folder so that it is used by Plan.
+
 ### 2.1 Build a new React-bundle
 
 in the folder `Plan/react` run:
@@ -67,7 +69,10 @@ or on Windows you can click `buildBundle.bat`
 
 ### 2.2 Copy the new bundle to Plan public_html folder
 
-On your server with Plan installed, there is a `/plugins/Plan/public_html` folder (Configurable with `Webserver.Public_html_directory` config setting). If this folder has not been created, access the webserver or create it manually.
+- The built bundle should now be in `Plan/react/dashboard/build`
+- On your server there is a `/plugins/Plan/public_html` folder.
+  - This folder is configurable with `Webserver.Public_html_directory` config setting
+  - If this folder has not been created, create it manually.
 
 Copy files inside `Plan/react/dashboard/build` to `/plugins/Plan/public_html`  
 ![image](https://user-images.githubusercontent.com/24460436/216809059-8cf9bef8-9f39-4aa0-b570-dee613d4fd31.png) ➡️ 
@@ -77,7 +82,7 @@ This will override the default bundle inside Plan.jar
 
 ## 👓 Development tools to help see what you're doing
 
-Development tooling is still being improved, but this should get you started.
+These tools help you make modifications to the React bundle by opening a browser window that updates every time you change the files.
 
 ### ⚙️ Configure Plan address for development
 
@@ -94,15 +99,14 @@ in the folder `Plan/react` run:
 ./devServer.sh
 ```
 or on Windows you can click `devServer.bat`  
-![image](https://user-images.githubusercontent.com/24460436/216808917-baa07bcb-c369-49d8-b676-f950232ac870.png)
 
 A browser will open with localhost:3000 as the address. Any changes you make to the react files will automatically be visible here.
 
-⚠️ **Important** After you're done with your changes do steps 2.1 - 2.2 to get your new react bundle into use!
+⚠️ **Important** After you're done with your modifications, do steps 2.1 - 2.2 to get your new react bundle into use!
 
 ### Updating your files when updating Plan
 
-When Plan updates the html files can change. You can use git to update your files to newest version.
+When Plan updates, the files can change. You can use git to update your files to newest version while preserving your modifications.
 
 in the folder `Plan/react` run:
 ```
