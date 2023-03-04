@@ -4,7 +4,7 @@
 > React version of the frontend is currently enabled through `Plugin.Frontend_BETA` configuration setting.  
 > After the new frontend is feature-complete the configuration setting and old frontend will be removed.
 
-The principles behind using plain .html, .css and .js files and React-bundle are completely different, so it makes sense that Html Customization had to be completely revamped. This may increase level to entry for those new to web development, but several steps have been taken to try make customization easier.
+The principles behind using plain .html, .css and .js files and React-bundle are completely different, so Html Customization had to be completely revamped. This may increase level to entry for those new to web development, but several steps have been taken to try make customization easier.
 
 ### Table of contents
 
