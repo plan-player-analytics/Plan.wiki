@@ -17,6 +17,8 @@ The principles behind using plain .html, .css and .js files and React-bundle are
 
 ## 🏁 Goals of the new Customization environment
 
+These goals were kept in mind when implementing the new customization system
+
 - Allow anything to be changed
 - Allow you to keep your customized files up-to-date with latest Plan changes, using git
 
