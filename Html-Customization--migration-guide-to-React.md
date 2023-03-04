@@ -47,8 +47,6 @@ Run this on the terminal to get the React-bundle
 ```
 git clone https://github.com/plan-player-analytics/Plan.git
 ```
-(If you want to propose your changes for merging to Plan later, fork 
-![image](https://user-images.githubusercontent.com/24460436/216810623-653558c2-a62a-4d1b-86e8-0995259e5279.png) and clone the fork instead)
 
 The react files will be placed in `{command execution directory}/Plan/Plan/react`.  
 Navigate there using
