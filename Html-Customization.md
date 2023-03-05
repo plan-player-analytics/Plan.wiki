@@ -55,7 +55,7 @@ git clone https://github.com/plan-player-analytics/Plan.git
 The react files will be placed in `{command execution directory}/Plan/Plan/react`.  
 Navigate there using
 ```
-cd ../Plan/Plan/react
+cd ./Plan/Plan/react
 ```
 
 ## 🏗️ 2.0 Using a new customized bundle
