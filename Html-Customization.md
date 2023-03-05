@@ -31,8 +31,8 @@ These goals were kept in mind when implementing the new customization system
 
 Following software needs to be installed before you can start customizing
 
-- Java Runtime 
-  - https://www.oracle.com/java/technologies/downloads/
+- Java Runtime (Minimum Java 17)
+  - https://openjdk.org/
 - Git
   - https://git-scm.com/downloads
 
