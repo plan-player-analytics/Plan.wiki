@@ -10,6 +10,8 @@ This means that you can add a links to important pages related to your server, c
 
 Page version: **5.5 build 2265**
 
+There is [a video that covers the steps in this wiki article](https://www.youtube.com/watch?v=DPSgzkoxVw8)
+
 ### Table of contents
 
 - 🏁 Goals
