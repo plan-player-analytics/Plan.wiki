@@ -32,7 +32,7 @@ These goals were kept in mind when implementing the new customization system
 Following software needs to be installed before you can start customizing
 
 - Java Runtime (Minimum Java 17)
-  - https://openjdk.org/
+  - https://jdk.java.net/
 - Git
   - https://git-scm.com/downloads
 
