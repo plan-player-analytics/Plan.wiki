@@ -32,8 +32,7 @@ These goals were kept in mind when implementing the new customization system
 Following software needs to be installed before you can start customizing
 
 - Java Runtime 
-  - https://www.java.com/en/download/
-  - https://www.java.com/en/download/manual.jsp
+  - https://www.oracle.com/java/technologies/downloads/
 - Git
   - https://git-scm.com/downloads
 
