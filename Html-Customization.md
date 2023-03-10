@@ -40,7 +40,7 @@ Following software needs to be installed on the PC you're editing the files with
 
 > 💭 **Why is this software needed?**
 > 
-> - Java 17 is needed to run Gradle, which runs and downloads all other dev tools so that you don't need to install node or yarn
+> - Java 17 is needed to run Gradle, which runs and downloads all tools needed for building the React bundle, so that you don't need to install any of them.
 > - Git is needed to easily get latest version of the source files so you can edit them
 
 ## ⚙️ 1.0 Prepare for modifying the React-bundle
