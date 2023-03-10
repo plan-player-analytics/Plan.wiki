@@ -31,7 +31,7 @@ These goals were kept in mind when implementing the new customization system
 
 ## ✔️ Requirements
 
-Following software needs to be installed on the PC you're editing the files before you can start customizing
+Following software needs to be installed on the PC you're editing the files with before you can start customizing
 
 - Java Runtime (Minimum Java 17)
   - https://jdk.java.net/
