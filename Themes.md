@@ -12,7 +12,7 @@ Page version: **5.2 build 1068**
 ## Default sidebar color or night mode
 
 - Change `DefaultColor` in `theme.yml` to the name of the color you want to use for the sidebar (The color names are listed in theme.yml).
-- Change `DefaultColor`to `"night"` if you want the panel to appear in night-mode by default
+- Change `Display_options.Theme` in config.yml to `"night"` if you want the panel to appear in night-mode by default
 - Reload Plan
 - Clear browser cache if you have accessed the page to see default.
 
