@@ -324,7 +324,7 @@ Page version: **5.5 build 2172**
 > Spigot, Sponge, BungeeCord, Velocity
 > - [Plugin page](https://www.spigotmc.org/resources/viaversion.19254/)
 
-> **Vulkan Anticheat**
+> **Vulcan Anticheat**
 > 
 > Not in Plan.jar: Requires building add-on plugin manually with Maven
 >
