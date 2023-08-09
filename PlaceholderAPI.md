@@ -239,3 +239,32 @@ worlds_playtime_total_{worldname}
 ```
 
 - `{n}`: replace this with 1-10
+
+# How to apply different formatting to playtime values
+
+*Credit to Benji on Discord*
+
+you can use the JavaScript expansion for papi and do something like this for only full hours:
+
+Download the expansion:
+Placeholder expansion has to be downloaded from https://api.extendedclip.com/expansions/javascript/ and put in the `PlaceholderAPI/expansions/` folder
+`/papi reload`
+
+PlaceholderAPI/javascripts/milli_to_hours.js:
+```js
+function milli_to_hours(duration) {
+    if (isNaN(duration)) return "Loading..."
+
+    return "" + Math.floor((duration / (1000 * 60 * 60)));
+}
+
+milli_to_hours(Number(args[0]));
+```
+PlaceholderAPI/javascript_placeholders.yml:
+```yml
+milli_to_hours:
+  file: milli_to_hours.js
+```
+then reload papi with `/papi reload` and then use the placeholders like this: `%javascript_milli_to_hours_{plan_player_time_total_raw}%`
+
+If you want different formatting change the javascript to give something else - `duration` is in milliseconds.
