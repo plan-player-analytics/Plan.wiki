@@ -23,6 +23,7 @@ Here you can find the documentation, examples and tutorials about the usage of P
 - [[Game server Configuration|Bukkit Configuration]]
 - [[Network Configuration|Bungee Configuration]]
 - [Login / HTTPS Set-Up](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up)
+  - [[Web permissions]]
 - [Commands & Permissions](https://github.com/plan-player-analytics/Plan/wiki/Commands-%26-Permissions)
 - [[Database management]]
 - [[PlaceholderAPI]]
