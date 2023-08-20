@@ -178,6 +178,12 @@ SSL_certificate.Alias | The alias of the keystore (`-name` parameter)
 
 ## Registering users after HTTPS is enabled
 
+> ✔️ **Version 5.6 onwards**
+>
+> 5.6 introduces web permission management with more granular access control. See [[Web permissions]] if you have 5.6 installed.
+
+Below is for version 5.5 and older.
+
 To access the web page after enabling HTTPS, you need a Web user.
 
 Web users are registered via the Register page (You can find a link from login page or via `/plan register`-command)
