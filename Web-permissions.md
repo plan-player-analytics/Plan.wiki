@@ -1,7 +1,7 @@
 ![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Web permissions
 
-> **Upcoming feature**
+> ⚠️ **Upcoming feature**
 >
 > This page includes documentation for an upcoming feature as part of the 5.6 update.
 
