@@ -330,7 +330,7 @@ Page version: **5.5 build 2172**
 >
 > Spigot
 > - [Plugin page](https://www.spigotmc.org/resources/vulcan-anti-cheat-advanced-cheat-detection-1-7-1-19-3.83626/)
-> - Add-on: https://github.com/Scot-Survivor/Plan-Vulcan-Addon
+> - Add-on: https://github.com/Scot-Survivor/Plan-Vulcan-Extension
 
 ## Is the plugin you're looking for not on the list?
 
