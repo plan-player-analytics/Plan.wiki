@@ -40,6 +40,8 @@ You can limit visibility to specific elements by only giving permission for that
 
 You should give `access.___` permission for anything you give `page.__` permission for - otherwise 403 Forbidden is shown.
 
+Version: **5.6 build 2574**
+
 Permission|Description
 --|--
 access|Controls access to pages
@@ -65,6 +67,7 @@ page.network.join.addresses.graphs.pie|See Latest Join Addresses graph
 page.network.join.addresses.graphs.time|See Join Addresses over time graph
 page.network.overview|See Network Overview -tab
 page.network.overview.graphs|See Network Overview graphs
+page.network.overview.graphs.calendar|See Network calendar
 page.network.overview.graphs.day.by.day|See Day by Day graph
 page.network.overview.graphs.hour.by.hour|See Hour by Hour graph
 page.network.overview.graphs.online|See Players Online graph
@@ -74,6 +77,7 @@ page.network.playerbase|See Playerbase Overview -tab
 page.network.playerbase.graphs|See Playerbase Overview graphs
 page.network.playerbase.overview|See Playerbase Overview numbers
 page.network.players|See Player list -tab
+page.network.plugin.history|See Plugin History across the network
 page.network.plugins|See Plugins tab of Proxy
 page.network.retention|See Player Retention -tab
 page.network.server.list|See list of servers
@@ -116,6 +120,7 @@ page.server.playerbase|See Playerbase Overview -tab
 page.server.playerbase.graphs|See Playerbase Overview graphs
 page.server.playerbase.overview|See Playerbase Overview numbers
 page.server.players|See Player list -tab
+page.server.plugin.history|See Plugin History
 page.server.plugins|See Plugins -tabs of servers
 page.server.retention|See Player Retention -tab
 page.server.sessions|See Sessions tab
