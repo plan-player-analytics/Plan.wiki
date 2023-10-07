@@ -17,6 +17,13 @@ Inside the plugin there are multiple locale files.
 - `locale.yml` should appear in `/plugins/Plan`
 - This file will be used for locale when present.
 
+### Updating old locale files
+
+- (Optional) Set `Logging.Create_new_locale_file_on_next_enable` to `true` and `/plan reload`
+  - New lines will be added without modifying old ones
+- Set `Logging.Log_untranslated_locale_keys` to `true` and `/plan reload`
+  - Keys with default values will be printed on the console.
+
 ## End
 If you want to help me out with localizing the plugin to your language, you can translate the locale file to your language and send the contents to me in one way:
 - Do a pull request 
