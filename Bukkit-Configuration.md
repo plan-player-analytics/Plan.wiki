@@ -6,7 +6,7 @@ For Bungee see [[Bungee Configuration]]
 
 - [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/config.yml)
 
-Page version: **5.4 build 1485**
+Page version: **5.6 build 2574**
 
 # Settings by Section
 
