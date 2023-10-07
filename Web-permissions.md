@@ -20,7 +20,7 @@ You can change the group after registration with `/plan setgroup {username} {gro
 
 ### Permission editor
 
-After login is enabled, the `admin` group has `manage.groups` web permission, which allows access to the `/manage` page on the website.
+After [login is enabled](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up), the `admin` group has `manage.groups` web permission, which allows access to the `/manage` page on the website. After you `/plan setgroup {username} admin`, that user can use the Navigation Item at the top of the sidebar to go to Manage page.
 
 ![image](https://github.com/plan-player-analytics/Plan/assets/24460436/5a085176-930c-4111-8dd5-72590e3280c3)
 
