@@ -18,7 +18,7 @@ This page lists plugins that use the Plan API or Plan uses their API.
 
 For other suggestions [see the section at the bottom](https://github.com/plan-player-analytics/Plan/wiki/Supported-Plugins#is-the-plugin-youre-looking-for-not-on-the-list)
 
-Page version: **5.5 build 2172**
+Page version: **5.6 build 2574**
 
 ## The list
 
