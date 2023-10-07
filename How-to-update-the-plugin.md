@@ -4,6 +4,7 @@
 
 Sometimes manual steps are required when updating - these guides are linked in the change log of specific version's change log if they are required.
 
+- [5.6 migration guide for web user permissions](https://github.com/plan-player-analytics/Plan/wiki/Web-permissions#legacy-permission-level-groups)
 - [[Html Customization -migration guide to React]]
 - [Migration guide from Version 5.1 build 657 to 5.1 build 768](https://github.com/plan-player-analytics/Plan/wiki/Migration-guide-to-Version-5.1-build-768)
 - [[Migration guide from Version 4.x.x to Version 5.0]]
