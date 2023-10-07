@@ -30,6 +30,8 @@ This allows you to edit permissions of each group, delete groups and add new gro
 >
 > If you accidentally lose all groups with `manage.groups` web permission, do `/plan reload` and `admin` group will be added back or given all permissions again if it exists.
 
+If you're updating from Plan version 5.5 see https://github.com/plan-player-analytics/Plan/wiki/Web-permissions#legacy-permission-level-groups
+
 ## List of web permissions
 
 Higher level permission grants all lower level permissions if given, eg `access` gives `access.docs`, `access.network`, etc.
