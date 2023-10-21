@@ -178,17 +178,18 @@ SSL_certificate.Alias | The alias of the keystore (`-name` parameter)
 
 ## Registering users after HTTPS is enabled
 
-> ✔️ **Version 5.6 onwards**
->
-> 5.6 introduces web permission management with more granular access control. See [[Web permissions]] if you have 5.6 installed.
-
-Below is for version 5.5 and older.
-
 To access the web page after enabling HTTPS, you need a Web user.
 
 Web users are registered via the Register page (You can find a link from login page or via `/plan register`-command)
 
 Before the user registration is complete a command needs to be run to link the user to a player or to the console.
+
+See [[Web permissions]] how to set up web permissions for web groups.
+
+<details>
+<summary>Old info for old versions</summary>
+
+This mini-section is for version 5.5 or older.
 
 What pages a user can access depends on the permission level of the user.
 Here is how the level is determined and what they can access:
@@ -201,6 +202,8 @@ Level | Can access | Permission
 100 | nothing | If player has none of the permissions they are given this level
 
 There is also a legacy way to register users via `/plan register <password> <user> <permission level>` that requires `plan.register.other` permission to use
+
+</details>
 
 # Alternatives
 
