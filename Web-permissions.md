@@ -1,10 +1,6 @@
 ![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Web permissions
 
-> ⚠️ **Upcoming feature**
->
-> This page includes documentation for an upcoming feature as part of the 5.6 update.
-
 Web permissions determine what a web user can see on the Plan website. Logging in and changing permissions requires Authentication to be enabled, which requires [HTTPS to be set up](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up)
 
 ## How permissions are determined
