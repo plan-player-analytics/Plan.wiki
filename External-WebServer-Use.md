@@ -12,10 +12,11 @@ If your webserver is on another machine it gets a lot more difficult to set thin
 # External Webserver Use: Web files
 
 > :warning: **Limited support notice** :warning:  
-> Not all features in Plan are available on the exported web files, because it is not possible to have them without internal webserver.
+> Not all features in Plan are available on the exported web files, because it is not possible to have them without internal webserver:
 > 
-> - Login functionality is not available
-> - Query-page is not available
+> - Login & Access control functionality
+> - Query-page & 'Click to see'
+> - Plugin version history
 
 ## Enabling HTML Export
 
