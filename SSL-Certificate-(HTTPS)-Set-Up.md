@@ -3,7 +3,10 @@
 
 This tutorial attempts to guide you through setting up HTTPS on Plan.  
 
-**Benefits**: User login is enabled & data is encrypted during transmit
+**Benefits**: 
+
+- User login is enabled & data is encrypted during transmit
+- Plugin Version history data becomes visible
 
 These icons are used to aid during installation
 
