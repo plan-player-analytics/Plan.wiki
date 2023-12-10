@@ -69,7 +69,7 @@ Make sure that `/<module>/build/generated/` is included as a Generated Sources r
 
 ## Web Dev
 
-React project used for frontend is in `/repo_root/Plan/react/dashboard`. You can set up the project with
+React project used for frontend is in `/repo_root/Plan/react/dashboard`. Node 20 is used. You can set up the project with
 ```
 yarn install
 ```
@@ -84,14 +84,6 @@ Plan builds the React project with yarn via gradle-node-plugin during the build 
 If you need new endpoints from Plan Webserver build a new jar, install it and restart the game/proxy server.
 
 Swagger documentation is available at `<plan address>/docs` when everything is running
-
-### Old html files
-
-Previously frontend used .html files. To edit these live you also need Plan running.
-
-Enable [Web developer mode](https://github.com/plan-player-analytics/Plan/wiki/Html-Customization#web-developer-mode) on the plugin to get your changes to browser when refeshing the page.
-
-Web developer mode doesn't affect the React frontend.
 
 # More
 
