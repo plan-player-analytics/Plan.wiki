@@ -73,6 +73,13 @@ Page version: **5.6 build 2574**
 >
 > Support for each gamemode is coded separately. Currently supports AcidIsland, BSkyBlock, CaveBlock, SkyGrid
 
+> **Bug Report**
+> 
+> Built into the Bug Report -plugin
+>
+> Spigot
+> - [Plugin page](https://www.spigotmc.org/resources/bug-report.110732/)
+
 ### C
 
 > **CoreProtect** (No longer supported)
