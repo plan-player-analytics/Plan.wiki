@@ -11,7 +11,7 @@ Plan has some placeholders.
 >
 > If placeholder doesn't appear with your plugin right away, but works a bit later, you can add it to `Plugins.PlaceholderAPI.Load_these_placeholders_on_join` setting in the Plan config and it will work better.
 
-Page version: **5.5 build 2164**
+Page version: **5.6 build 2816**
 
 ## List of Placeholders
 
@@ -34,8 +34,10 @@ player_current_session_length_raw
 player_death_count
 player_deaths
 player_favorite_server
+player_geolocation
 player_is_afk
 player_is_afk_badge
+player_join_address
 player_kdr
 player_kick_count
 player_kill_death_ratio
@@ -106,6 +108,10 @@ These placeholders are about the server the placeholder is used on.
 
 You can add `:server` to the end of the placeholder to show data about specific server, for example `%plan_server_tps_day:Lobby%` or `%plan_tps_day:ed568cd3-f5ab-4893-996b-90fa3b9a9e64%` (Use `plan servers` command for list of servers)
 ```
+network_ping_day
+network_ping_month
+network_ping_total
+network_ping_week
 network_players_registered_day
 network_players_registered_month
 network_players_registered_total
@@ -114,11 +120,54 @@ network_players_unique_day
 network_players_unique_month
 network_players_unique_total
 network_players_unique_week
+network_regular_players
+network_sessions_active_time_day
+network_sessions_active_time_day_raw
+network_sessions_active_time_month
+network_sessions_active_time_month_raw
+network_sessions_active_time_total
+network_sessions_active_time_total_raw
+network_sessions_active_time_week
+network_sessions_active_time_week_raw
+network_sessions_afk_time_day
+network_sessions_afk_time_day_raw
+network_sessions_afk_time_month
+network_sessions_afk_time_month_raw
+network_sessions_afk_time_total
+network_sessions_afk_time_total_raw
+network_sessions_afk_time_week
+network_sessions_afk_time_week_raw
+network_sessions_average_session_length_day
+network_sessions_average_session_length_month
+network_sessions_average_session_length_total
+network_sessions_average_session_length_week
+network_sessions_average_unique_players_day
+network_sessions_average_unique_players_month
+network_sessions_average_unique_players_total
+network_sessions_average_unique_players_week
+network_sessions_new_players_day
+network_sessions_new_players_month
+network_sessions_new_players_total
+network_sessions_new_players_week
+network_sessions_play_time_day
+network_sessions_play_time_day_raw
+network_sessions_play_time_month
+network_sessions_play_time_month_raw
+network_sessions_play_time_total
+network_sessions_play_time_total_raw
+network_sessions_play_time_week
+network_sessions_play_time_week_raw
+network_sessions_unique_players_day
+network_sessions_unique_players_month
+network_sessions_unique_players_today
+network_sessions_unique_players_total
+network_sessions_unique_players_week
 operators_total
 ping_day
 ping_month
 ping_total
 ping_week
+regular_players
 server_average_free_disk_day
 server_average_free_disk_month
 server_average_free_disk_week
@@ -218,6 +267,22 @@ top_active_playtime_total_{n}
 top_active_playtime_total_{n}_value
 top_active_playtime_week_{n}
 top_active_playtime_week_{n}_value
+top_network_active_playtime_day_{n}
+top_network_active_playtime_day_{n}_value
+top_network_active_playtime_month_{n}
+top_network_active_playtime_month_{n}_value
+top_network_active_playtime_total_{n}
+top_network_active_playtime_total_{n}_value
+top_network_active_playtime_week_{n}
+top_network_active_playtime_week_{n}_value
+top_network_playtime_day_{n}
+top_network_playtime_day_{n}_value
+top_network_playtime_month_{n}
+top_network_playtime_month_{n}_value
+top_network_playtime_total_{n}
+top_network_playtime_total_{n}_value
+top_network_playtime_week_{n}
+top_network_playtime_week_{n}_value
 top_player_kills_day_{n}
 top_player_kills_day_{n}_value
 top_player_kills_month_{n}
@@ -234,8 +299,6 @@ top_playtime_total_{n}
 top_playtime_total_{n}_value
 top_playtime_week_{n}
 top_playtime_week_{n}_value
-worlds_playtime_total
-worlds_playtime_total_{worldname}
 ```
 
 - `{n}`: replace this with 1-10
