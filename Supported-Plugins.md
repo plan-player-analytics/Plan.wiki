@@ -209,6 +209,13 @@ Page version: **5.6 build 2574**
 
 ### M
 
+> **Marcely's Bedwars**
+> 
+> Spigot
+> - [Plugin page (SpigotMC)](https://www.spigotmc.org/resources/13622/)
+> - [Plugin page (BuiltByBit)](https://builtbybit.com/resources/18827/)
+> - [Wiki page explaining Plan support](https://wiki.mbedwars.com/en/Extensions/PlayerAnalytics)
+
 > **Marriage Master**
 >
 > Spigot
