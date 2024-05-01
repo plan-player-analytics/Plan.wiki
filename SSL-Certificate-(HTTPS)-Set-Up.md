@@ -100,8 +100,9 @@ certbot certonly --manual --preferred-challenges dns -d your.domain.here
 If you have set up a [Reverse-Proxy](https://github.com/plan-player-analytics/Plan/wiki/External-Webserver-use:-Reverse-proxy), you can use it with Certbot. In this option certbot verifies you own the domain by accessing the reverse proxy, and then installs the certificate settings for you to your nginx configuration.
 
 ```sh
-# Use only the one you have installed
 certbot --nginx
+```
+```sh
 certbot --apache
 ```
 
@@ -328,7 +329,7 @@ You will need to have OpenSSL installed, if you didn't do this already. (This is
 
 1. Create the .p12 file first 
 > ```
-> > fsutil file createnew C:\Certbot\live\<domain>\pkcs.p12 0
+> fsutil file createnew C:\Certbot\live\<domain>\pkcs.p12 0
 > ```
 > If you're using windows change all `/etc/letsencrypt/live/<domain>/` to `C:\Certbot\live\<domain>\` in the commands on this page
 
