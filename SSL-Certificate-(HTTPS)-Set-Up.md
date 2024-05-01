@@ -17,9 +17,11 @@ These icons are used to aid during installation
 
 ## Alternatives:
 
-- If you're using a **reverse-proxy with https**, you can set up [Proxy-settings](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy) to transmit in http internally.
+Before getting started with the tutorial, here are some alternatives to this tutorial.
+
+- If you're **already using a reverse-proxy with https**, you can set up [Proxy-settings](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy) to transmit in http internally.
 - If you're not able to obtain a certificate, you can [use **self-signed certificate**](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-youre-unable-to-obtain-a-certificate) (Will show a warning when the page is opened)
-- If you can't set up https in any way but still want to secure your website, you can use the built in **IP whitelist**
+- If you can't set up https in any way but still want to secure your website, you can use the built in **IP whitelist**, which supports listing IPs, CIDR, or Dynamic DNS addresses.
 
 ----
 
@@ -35,45 +37,90 @@ These icons are used to aid during installation
 Here are the goals the tutorial aims to guide you through.  
 At the end of this tutorial you will have
 
-- .. obtained a free certificate from Let's Encrypt
-  - .. done a HTTP or DNS challenge to prove ownership of domain (Let's Encrypt guides through this.)
+- .. obtained a free certificate from Let's Encrypt with Certbot
 - .. (or obtained a certificate from elsewhere)
-- .. turned the certificate files into a PKCS12 file `.p12`
-  - .. installed OpenSSL
+- .. turned the certificate files into a PKCS12 file `.p12` with OpenSSL
+- .. (or installed the certificate on your reverse-proxy)
 - .. Secured Plan with HTTPS & Login
 
 After installation it is also possible to
 
 - .. register users for Plan
+- .. modify what users can see on the website
 
-# Step 1-3: Obtain Free Certificate from Let's Encrypt
+# Step 1: Install Certbot
 
-Let's Encrypt is a free certificate authority that allows you to get a certificate for you domain easily.
+Let's Encrypt is a free certificate authority that allows you to get a certificate for you domain easily. They maintain Certbot which allows them to verify that you own a domain, and generate the certificate files for you.
 
-You will be able to obtain `.pem` certificate files from them using Certbot.
+You will be able to obtain `.pem` certificate files with Certbot. Let's install it.
 
-Please have a read through: https://letsencrypt.org/getting-started/
+> 💡 **Advanced Users**
+>
+> Certbot documentation can be found from https://eff-certbot.readthedocs.io/en/latest/
 
 ## If you have terminal access on your server
 
-> 📢 **Important**
->
-> Please read through the 5 steps below before continuing.
-
 1. Open [Certbot tutorial](https://certbot.eff.org/)
-2. Select 'None of the Above' and Operating System of **your server** (or OS of your PC if your server has no terminal access).
-![example](https://media.discordapp.net/attachments/364111201346781195/712904579075014686/unknown.png)
-3. Scroll down to 'default' / 'wildcard *' and select one. Wildcard cert is for all subdomains eg. `*.domain.com`.
-4. Follow the steps in the *Certbot tutorial* until the step "Install your certificate" and continue *this tutorial*.
-5. After completing *this tutorial*, go back to finish rest of the steps in *Certbot tutorial*.
+2.Select 'Other' and Operating System of **your server**.
+3. Scroll down to 'default' / 'wildcard *' and select 'wildcard *'.
+4. Follow installation instructions for Certbot.
+5. **Return to this tutorial after you have a command prompt / terminal open with working certbot command**:
+```
+certbot --help
+```
 
 ## If you don't have terminal access
 
-Do the same steps as above, but instead of doing them on your server, do them on **your computer**.
+1. Open [Certbot tutorial](https://certbot.eff.org/)
+2. Select 'Other' and Operating System of **your computer**.
+3. Scroll down to 'default' / 'wildcard *' and select 'wildcard *'.
+4. Follow installation instructions for Certbot.
+5. **Return to this tutorial after you have a command prompt / terminal open with working certbot command**:
+```
+certbot --help
+```
+6. With this setup, you should use Option A in Step 2.
 
-> 💭 **I can't open a port on my router for certbot**
-> 
-> Consider an alternative certificate provider or use a self-signed certificate.
+# Step 2: Run certbot to obtain .pem certificate files
+
+In this step you run the certbot command to get the certificate files. Follow the instructions the certbot command gives when you execute it.
+
+## Option A: DNS Challenge
+
+In this option you will add a TXT record to your DNS which verifies you own the domain, so that Let's Encrypt can issue the certificate.
+
+```sh
+certbot certonly --manual --preferred-challenges dns -d your.domain.here
+```
+
+## Option B: Reverse proxy based HTTP challenge
+
+If you have set up a [Reverse-Proxy](https://github.com/plan-player-analytics/Plan/wiki/External-Webserver-use:-Reverse-proxy), you can use it with Certbot. In this option certbot verifies you own the domain by accessing the reverse proxy, and then installs the certificate settings for you to your nginx configuration.
+
+```sh
+# Use only the one you have installed
+certbot --nginx
+certbot --apache
+```
+
+With this option you don't need to renew certificates manually, as certbot will do that in the background.
+
+After completing this option you can skip to [Proxy-settings](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-behind-a-proxy). Rest of the steps are not needed with reverse-proxy.
+
+## Option C: HTTP Challenge (Advanced users only)
+
+This requires your machine and network to have port 80 open so that Certbot can verify the domain using http. The domain needs an A record that points to your machine. Because that can be complicated, this is not recommended unless you know what you're doing.
+
+```
+certbot certonly --manual -d your.domain.here
+```
+
+# Step 3: Install OpenSSL
+
+- Most linux distros ship with openssl installed.
+- [OpenSSL Windows installation tutorial](https://www.osradar.com/install-openssl-windows/)
+
+After successful installation `openssl version` command should work in terminal, or `cmd.exe` (The command prompt) on Windows.
 
 # Step 4: Creating PKCS12 from Certificate files
 
@@ -81,15 +128,11 @@ Do the same steps as above, but instead of doing them on your server, do them on
 >
 > See the [Windows version of step 4](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#step-4-for-windows-users)
 
-You will need to have OpenSSL installed. 
-
-- Most linux distros ship with openssl installed.
-
 ## From .pem into PKCS12 format (.p12):
 
 1. Create the .p12 file first 
 ```
-> touch /etc/letsencrypt/live/<domain>/pkcs.p12 
+touch /etc/letsencrypt/live/<domain>/pkcs.p12 
 ```
 
 > 🚧 **FTP Client users**:  
@@ -97,13 +140,13 @@ Creating a new file on a FTP client may create a new text file, which will cause
 
 2. Next, install the cert into the empty file
 ```
-> openssl pkcs12 -export \
--in /etc/letsencrypt/live/<domain>/fullchain.pem \
--inkey /etc/letsencrypt/live/<domain>/privkey.pem \
--out /etc/letsencrypt/live/<domain>/pkcs.p12 \
--name <alias> \
--passout pass:<password> \
--passin pass:<password>
+openssl pkcs12 -export \
+  -in /etc/letsencrypt/live/<domain>/fullchain.pem \
+  -inkey /etc/letsencrypt/live/<domain>/privkey.pem \
+  -out /etc/letsencrypt/live/<domain>/pkcs.p12 \
+  -name <alias> \
+  -passout pass:<password> \
+  -passin pass:<password>
 ```
 
 <details>
@@ -111,12 +154,12 @@ Creating a new file on a FTP client may create a new text file, which will cause
 
 ```
 openssl pkcs12 -export \
--in /etc/letsencrypt/live/plan.myawesomedomain.com/fullchain.pem \
--inkey /etc/letsencrypt/live/plan.myawesomedomain.com/privkey.pem \
--out /etc/letsencrypt/live/plan.myawesomedomain.com/pkcs.p12 \
--name beans \
--passout pass:MySuperAwesomePassword98437987439 \
--passin pass:MySuperAwesomePassword98437987439
+  -in /etc/letsencrypt/live/plan.myawesomedomain.com/fullchain.pem \
+  -inkey /etc/letsencrypt/live/plan.myawesomedomain.com/privkey.pem \
+  -out /etc/letsencrypt/live/plan.myawesomedomain.com/pkcs.p12 \
+  -name beans \
+  -passout pass:MySuperAwesomePassword98437987439 \
+  -passin pass:MySuperAwesomePassword98437987439
 ```
 
 </details>
@@ -135,12 +178,16 @@ openssl pkcs12 -export \
 
 > 💡 **Tip**
 >
-> You might want to write a bash-script to automate pkcs12 creation process in the future in case the certificate expires.
+> You might want to put the commands down in a text file or a bash-script to automate pkcs12 creation process in the future. Let's Encrypt certificates expire after 90 days.
 
-## From .crt and .key into PKCS12 format (.p12) (Alternative) 
+## Alternative: .crt and .key into PKCS12 format (.p12)
+
+This section is for CloudFlare Origin Certificates and certificates from other certificate providers.
 
 <details>
 <summary>Click to open</summary>
+
+You can replace my.crt with your certificate file, and my.key with your key file. The extension they have may differ based on where you obtained it from.
 
 ```
 > openssl pkcs12 -export \
@@ -154,9 +201,9 @@ openssl pkcs12 -export \
 
 </details>
 
-# Step 4.1: Set Plan Configuration Settings:
+# Step 5: Set Plan Configuration Settings:
 
-- Place the `.p12` file in the /plugins/Plan/ folder or specify the full path to the file.
+- Place the `.p12` file in the `/plugins/Plan/` folder or specify the full path to the file.
 
 Config.Setting | Description
 ------------------- | ---------------
@@ -172,10 +219,6 @@ SSL_certificate.Alias | The alias of the keystore (`-name` parameter)
 > 💭 **I got 'keystore password was incorrect' error after I set Plan settings**
 >
 > Try the command in previous step without `-passout` and `-passin` parameters and enter the passwords manually.
-
-# Step 5: Finish Certbot tutorial
-
-- [Back to certbot tutorial](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#if-you-have-terminal-access-on-your-server)
 
 # What next?
 
@@ -270,7 +313,7 @@ The warning can be ignored by clicking "Advanced" -> "Continue anyway"
 
 # Step 4 for windows users
 
-You will need to have OpenSSL installed. 
+You will need to have OpenSSL installed, if you didn't do this already. (This is mentioned since this section can be linked to directly)
 
 - [OpenSSL Windows installation tutorial](https://www.osradar.com/install-openssl-windows/)
 - After successful installation `openssl version` command should work in `cmd.exe` (The command prompt).
@@ -299,6 +342,6 @@ openssl pkcs12 -export -in C:\Certbot\live\<domain>\fullchain.pem -inkey C:\Cert
 
 > 💡 **Tip**
 >
-> You might want to write a batch-script to automate pkcs12 creation process in the future in case the certificate expires.
+> You might want to write the commands to a text file or a batch-script to automate pkcs12 creation process in the future. Let's Encrypt certificates expire after 90 days.
 
-[Continue from step 4.1](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#step-41-set-plan-configuration-settings)
+[Continue from step 5](https://github.com/plan-player-analytics/Plan/wiki/SSL-Certificate-%28HTTPS%29-Set-Up#step-5-set-plan-configuration-settings)
