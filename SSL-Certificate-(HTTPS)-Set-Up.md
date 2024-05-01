@@ -119,6 +119,10 @@ certbot certonly --manual -d your.domain.here
 
 # Step 3: Install OpenSSL
 
+You should now have 2 .pem files that are your certificate. The locations of these files are listed by the certbot command when it runs.
+
+Next we'll want to convert the files to a format Plan can read, with OpenSSL.
+
 - Most linux distros ship with openssl installed.
 - [OpenSSL Windows installation tutorial](https://www.osradar.com/install-openssl-windows/)
 
