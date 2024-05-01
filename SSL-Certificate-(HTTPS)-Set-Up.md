@@ -88,6 +88,10 @@ In this step you run the certbot command to get the certificate files.
 
 **Follow the instructions the certbot command gives when you execute it.**
 
+> 💡 **Tip**
+>
+> You might want to write the commands down in a text file or a script. Let's Encrypt certificates expire after 90 days.
+
 ## Option A: DNS Challenge
 
 In this option you will add a TXT record to your DNS which verifies you own the domain, so that Let's Encrypt can issue the certificate.
@@ -186,7 +190,7 @@ openssl pkcs12 -export \
 
 > 💡 **Tip**
 >
-> You might want to put the commands down in a text file or a bash-script to automate pkcs12 creation process in the future. Let's Encrypt certificates expire after 90 days.
+> You might want to write the commands down in a text file or a bash-script to automate pkcs12 creation process in the future. Let's Encrypt certificates expire after 90 days.
 
 ## Alternative: .crt and .key into PKCS12 format (.p12)
 
