@@ -69,6 +69,8 @@ You will be able to obtain `.pem` certificate files with Certbot. Let's install 
 certbot --help
 ```
 
+(Running the command needs sudo on Linux or CMD/Powershell open as Adminstrator)
+
 ## If you don't have terminal access
 
 1. Open [Certbot tutorial](https://certbot.eff.org/)
@@ -79,6 +81,9 @@ certbot --help
 ```
 certbot --help
 ```
+
+(Running the command needs sudo on Linux or CMD/Powershell open as Adminstrator)
+
 6. With this setup, you should use Option A in Step 2.
 
 # Step 2: Run certbot to obtain .pem certificate files
