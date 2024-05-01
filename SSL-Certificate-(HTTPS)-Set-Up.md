@@ -83,7 +83,9 @@ certbot --help
 
 # Step 2: Run certbot to obtain .pem certificate files
 
-In this step you run the certbot command to get the certificate files. Follow the instructions the certbot command gives when you execute it.
+In this step you run the certbot command to get the certificate files. 
+
+**Follow the instructions the certbot command gives when you execute it.**
 
 ## Option A: DNS Challenge
 
