@@ -61,7 +61,7 @@ You will be able to obtain `.pem` certificate files with Certbot. Let's install 
 ## If you have terminal access on your server
 
 1. Open [Certbot tutorial](https://certbot.eff.org/)
-2.Select 'Other' and Operating System of **your server**.
+2. Select 'Other' and Operating System of **your server**.
 3. Scroll down to 'default' / 'wildcard *' and select 'wildcard *'.
 4. Follow installation instructions for Certbot.
 5. **Return to this tutorial after you have a command prompt / terminal open with working certbot command**:
