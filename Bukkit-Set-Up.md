@@ -70,6 +70,10 @@ Download `Plan.jar` (or `PlanFabric.jar` for fabric) - If you don't have one get
 >
 > ASM 5 is required, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#cauldron--thermos--kcauldron) on how to update the library before getting started.
 
+> 🚧 **Folia Users**  
+>
+> Folia doesn't support `PlayerChangedWorldEvent` at the time of writing (2024-05-18), so sessions will contain incorrect world usage data in Plan.
+
 ## Step 1: Install
 
 Place Plan.jar to the plugin directory (`/plugins/` or `/mods/`) and restart the server.  
