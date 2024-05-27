@@ -58,7 +58,7 @@ You will be able to obtain `.pem` certificate files with Certbot. Let's install 
 >
 > Certbot documentation can be found from https://eff-certbot.readthedocs.io/en/latest/
 
-## If you have terminal access on your server
+## Option A: If you can install on your host
 
 1. Open [Certbot tutorial](https://certbot.eff.org/)
 2. Select 'Other' and Operating System of **your server**.
@@ -69,7 +69,9 @@ You will be able to obtain `.pem` certificate files with Certbot. Let's install 
 certbot --help
 ```
 
-## If you don't have terminal access
+## Option B: If you can't install on your host
+
+I'm this option you will install on your own PC and transfer cert to your server later. 
 
 1. Open [Certbot tutorial](https://certbot.eff.org/)
 2. Select 'Other' and Operating System of **your computer**.
