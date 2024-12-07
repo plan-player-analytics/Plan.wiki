@@ -6,7 +6,17 @@ For Bukkit or Sponge see [[Bukkit Configuration]]
 
 - [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/bungeeconfig.yml)
 
-Page version: **5.6 build 2574**
+Page version: **5.6 build 2883**
+## Configuring with environment variables
+
+You can configure Plan using environment variables. This can be useful for those running servers in docker environments. 
+
+Examples:
+
+* Plugin.ServerName -> PLAN_PLUGIN_SERVERNAME
+* Database.MySQL.Password -> PLAN_DATABASE_MYSQL_PASSWORD
+* ServerInfoFile.yml is also supported, eg. PLAN_SERVER_ID, PLAN_SERVER_UUID to have specific servers keep their identity if your server destroys all files on shutdown.
+* With string lists variable needs to be format "- One\n- Two" where \n is newline
 
 # Settings
 
@@ -93,13 +103,20 @@ External_Webserver_address| `https://www.example.address` | Address to give to u
 <details>
 <summary>Data_gathering</summary>
 
+
 Setting | Default | Description
 -- | -- | --
 Geolocations | `true` | Enable Geolocation gathering
 Accept_GeoLite2_EULA | `false` | Allow downloading GeoLite2 Database (Better for geolocation)
+Geolocation_Download_URL | `"https://geodb.playeranalytics.net/GeoLite2-Country.mmdb"` | Maxmind Geolite2-Country database download location.
 Ping | `true` | Enable ping gathering
 Disk_space | `true` | Enable free disk space gathering
-Preserve_join_address_case | `false` | Case sensitive join address storage
+Commands.Log_unknown| `false` | Log commands that are not registered, e.g. /bremobmreb (Currenly not in use)
+Commands.Log_aliases_as_main_command | `true` | Combines command aliases to the main command, e.g. /i to /give (Currenly not in use)
+Join_addresses.Enabled | `true` | Enable/Disable join address gathering
+Join_addresses.Preserve_case | `false` | Case sensitive join address storage
+Join_addresses.Preserve_invalid | `false` | Keep non IP address or DNS domain join addresses
+Join_addresses.Filter_out_from_data | `- play.example.com` | Hide specific addresses from data (e.g. if cloudflare hidden IP is gathered)
 
 </details>
 
