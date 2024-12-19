@@ -1,11 +1,11 @@
 ![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Project Set-Up
 
-Page version: **5.4 build 1760**
+Page version: **5.6**
 
-0. Install JDK for Java 17 so that you can compile the project. If you want to develop the React part of the project install node.js 16.14.2 or above. (node.js is not required for building the project)
+0. Install JDK for Java 21 so that you can compile the project. If you want to develop the React part of the project install newest node.js. (node.js is not required for building the project)
 
-1. Fork the Plan repository & Clone that repository to your workstation.  
+1. Fork the Plan repository & Clone that repository to your workstation with `git clone`.  
 Here is a [Tutorial](https://help.github.com/articles/fork-a-repo/).
 
 2. Open `/Plan/` project folder inside the repository you just downloaded in your favorite IDE.  
