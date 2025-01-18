@@ -6,7 +6,7 @@ For Bungee see [[Bungee Configuration]]
 
 - [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/config.yml)
 
-Page version: **5.6 build 2883**
+Page version: **5.6 build 2959**
 
 ## Configuring with environment variables
 
@@ -63,7 +63,7 @@ MySQL.Port | `3306` |
 MySQL.User | `root` | User for editing the database
 MySQL.Password | `minecraft` | Password of `MySQL.User`
 MySQL.Database | `Plan` | Name of the Database to use
-MySQL.Launch_options| `?rewriteBatchedStatements=true&useSSL=false` | Launch options to use
+MySQL.Launch_options| `?rewriteBatchedStatements=true` | Launch options to use
 MySQL.Max_Lifetime | `25 MINUTES` | How long HikariCP will keep connection in the pool. Reduce this if you are getting connection timeout errors.
 
 </details>
