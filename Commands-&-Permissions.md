@@ -5,7 +5,7 @@
 - [Permissions Enum](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/settings/Permissions.java)
 
 This page is an in depth documentation of all permissions & commands.  
-Page version: **5.6 build 2574**
+Page version: **5.6 build 2959**
 
 ### Contents
 
@@ -16,6 +16,7 @@ Page version: **5.6 build 2574**
 
 Permission | Default (on spigot) | Description
 -- | -- | --
+`plan.command`|op|Access `/plan` command
 `plan.server`|op|Access `/plan server` command
 `plan.servers`|op|Access `/plan servers` command
 `plan.network`|op|Access `/plan network` command
@@ -56,6 +57,7 @@ Permission | Default (on spigot) | Description
 <summary>List of permissions for convenience</summary>
 
 ```
+- plan.command
 - plan.server
 - plan.servers
 - plan.network
@@ -98,11 +100,11 @@ On proxy platforms (Bungeecord, Velocity) `/plan` command is `/planproxy` to all
 The permissions are the same and all subcommands are available on all platforms.
 
 ### `/plan`
-> **Permission**: none  
+> **Permission**: `plan.command`  
 > Main command, only shows subcommands that are permitted.
 
 ### `/planproxy`
-> **Permission**: none  
+> **Permission**: `plan.command`  
 > Main command on proxy platforms, only shows subcommands that are permitted.  
 > Aliases `planbungee, planvelocity`
 
