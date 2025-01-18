@@ -6,7 +6,7 @@ For Bukkit or Sponge see [[Bukkit Configuration]]
 
 - [Default Config](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/resources/assets/plan/bungeeconfig.yml)
 
-Page version: **5.6 build 2883**
+Page version: **5.6 build 2959**
 ## Configuring with environment variables
 
 You can configure Plan using environment variables. This can be useful for those running servers in docker environments. 
