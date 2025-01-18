@@ -8,7 +8,7 @@ The web pages of the plugin can be completely customized.
 
 This means that you can add a links to important pages related to your server, change layout to some extent and more customization than bare config settings allow.
 
-Page version: **5.6 build 2847**
+Page version: **5.6 build 2959**
 
 There is [a video that covers the steps in this wiki article](https://www.youtube.com/watch?v=DPSgzkoxVw8)
 
