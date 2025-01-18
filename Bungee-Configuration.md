@@ -68,7 +68,7 @@ MySQL.Port | `3306` |
 MySQL.User | `root` | User for editing the database
 MySQL.Password | `minecraft` | Password of `MySQL.User`
 MySQL.Database | `Plan` | Name of the Database to use
-MySQL.Launch_options| `?rewriteBatchedStatements=true&useSSL=false` | Launch options to use
+MySQL.Launch_options| `?rewriteBatchedStatements=true` | Launch options to use
 MySQL.Max_Lifetime | `25 MINUTES` | How long HikariCP will keep connection in the pool. Reduce this if you are getting connection timeout errors.
 
 </details>
@@ -142,7 +142,7 @@ Setting | Default (Unit) | Description
 AFK_threshold | `3` (`MINUTES`) | Idle time before Plan considers a player afk
 Activity_index.Playtime_threshold | `30` (`MINUTES`) | Playtime/Week to be considered Active by Activity Index
 Remove_inactive_player_data_after | `180` (`DAYS`) | How many days player has to not log in to be removed from the database
-Remove_time_series_data_after | `90` (`DAYS`) | How many days Players online & Performance data is stored
+Remove_time_series_data_after | `3650` (`DAYS`) | How many days Players online & Performance data is stored
 Remove_ping_data_after | `14` (`DAYS`) | How many days Ping data is stored
 Remove_disabled_extension_data_after | `2` (`DAYS`) | How many days data of disabled Extensions in stored
 
