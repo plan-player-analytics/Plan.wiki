@@ -11,7 +11,7 @@ Plan has some placeholders.
 >
 > If placeholder doesn't appear with your plugin right away, but works a bit later, you can add it to `Plugins.PlaceholderAPI.Load_these_placeholders_on_join` setting in the Plan config and it will work better.
 
-Page version: **5.6 build 2816**
+Page version: **5.6 build 2959**
 
 ## List of Placeholders
 
@@ -107,11 +107,13 @@ Change `%worldname%` with the name of the world like `world_nether`
 These placeholders are about the server the placeholder is used on.
 
 You can add `:server` to the end of the placeholder to show data about specific server, for example `%plan_server_tps_day:Lobby%` or `%plan_tps_day:ed568cd3-f5ab-4893-996b-90fa3b9a9e64%` (Use `plan servers` command for list of servers)
+
 ```
 network_ping_day
 network_ping_month
 network_ping_total
 network_ping_week
+network_players_online
 network_players_registered_day
 network_players_registered_month
 network_players_registered_total
@@ -187,6 +189,7 @@ server_min_free_disk_day
 server_min_free_disk_month
 server_min_free_disk_week
 server_name
+server_players_online
 server_players_registered_day
 server_players_registered_month
 server_players_registered_total
@@ -201,6 +204,7 @@ server_ram_week
 server_tps_day
 server_tps_month
 server_tps_week
+server_uptime
 server_uuid
 sessions_active_time_day
 sessions_active_time_day_raw
@@ -261,44 +265,64 @@ sessions_unique_players_total
 sessions_unique_players_week
 top_active_playtime_day_{n}
 top_active_playtime_day_{n}_value
+top_active_playtime_day_{n}_value_raw
 top_active_playtime_month_{n}
 top_active_playtime_month_{n}_value
+top_active_playtime_month_{n}_value_raw
 top_active_playtime_total_{n}
 top_active_playtime_total_{n}_value
+top_active_playtime_total_{n}_value_raw
 top_active_playtime_week_{n}
 top_active_playtime_week_{n}_value
+top_active_playtime_week_{n}_value_raw
 top_network_active_playtime_day_{n}
 top_network_active_playtime_day_{n}_value
+top_network_active_playtime_day_{n}_value_raw
 top_network_active_playtime_month_{n}
 top_network_active_playtime_month_{n}_value
+top_network_active_playtime_month_{n}_value_raw
 top_network_active_playtime_total_{n}
 top_network_active_playtime_total_{n}_value
+top_network_active_playtime_total_{n}_value_raw
 top_network_active_playtime_week_{n}
 top_network_active_playtime_week_{n}_value
+top_network_active_playtime_week_{n}_value_raw
 top_network_playtime_day_{n}
 top_network_playtime_day_{n}_value
+top_network_playtime_day_{n}_value_raw
 top_network_playtime_month_{n}
 top_network_playtime_month_{n}_value
+top_network_playtime_month_{n}_value_raw
 top_network_playtime_total_{n}
 top_network_playtime_total_{n}_value
+top_network_playtime_total_{n}_value_raw
 top_network_playtime_week_{n}
 top_network_playtime_week_{n}_value
+top_network_playtime_week_{n}_value_raw
 top_player_kills_day_{n}
 top_player_kills_day_{n}_value
+top_player_kills_day_{n}_value_raw
 top_player_kills_month_{n}
 top_player_kills_month_{n}_value
+top_player_kills_month_{n}_value_raw
 top_player_kills_total_{n}
 top_player_kills_total_{n}_value
+top_player_kills_total_{n}_value_raw
 top_player_kills_week_{n}
 top_player_kills_week_{n}_value
+top_player_kills_week_{n}_value_raw
 top_playtime_day_{n}
 top_playtime_day_{n}_value
+top_playtime_day_{n}_value_raw
 top_playtime_month_{n}
 top_playtime_month_{n}_value
+top_playtime_month_{n}_value_raw
 top_playtime_total_{n}
 top_playtime_total_{n}_value
+top_playtime_total_{n}_value_raw
 top_playtime_week_{n}
 top_playtime_week_{n}_value
+top_playtime_week_{n}_value_raw
 ```
 
 - `{n}`: replace this with 1-10
