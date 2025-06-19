@@ -19,7 +19,7 @@ These icons are used to aid during installation
 
 - An unused open port for Plan webserver on your Minecraft server machine
 - MySQL Database
-- Java 11
+- Java 11 or higher
 
 > 💭 **I'm using a host, how do I get an open port?**  
 >
