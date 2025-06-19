@@ -83,10 +83,6 @@ Place Plan.jar to the plugin directory (`/plugins/` or `/mods/`) and restart the
 > Plan has a built in webserver.  
 > Extra web-hosting is not required if you have an open port.
 
-> 🚧 **Pterodactyl Panel Users**  
->
-> Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#pterodactyl-panel) to do so. <ins>Server needs to be restarted for the port allocation to be applied!</ins>
-
 Default Webserver Port is **8804**.  
 If 8804 is not available or you want to use another port, change `Webserver.Port` to another value in the Plan config:
 
@@ -97,10 +93,17 @@ Webserver:
 
 Reload the plugin after changing the port with `/plan reload` to apply changes.  
 
-> 📢 **Important**  
+> 🚧 **Pterodactyl Panel Users**  
 >
-> Make sure to use a Port that is *not* designated for a non HTTP protocol like FTP.  
-> You can find list of well-known ports [on Wikipedia](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers) if necessary. (Generally, don't use ports below 1024.)
+> Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#pterodactyl-panel) to do so. <ins>Server needs to be restarted for the port allocation to be applied!</ins>
+
+> 🚧 **Cloudflare Users**  
+>
+> Cloudflare limits which ports can be used if used in Orange cloud -mode. See https://developers.cloudflare.com/fundamentals/reference/network-ports/
+
+> 💭 **Can I use ports below 1024?**  
+>
+> Ports below 1024 require *root user privileges* and some ports are reserved. It is better to use a higher port number to avoid this. *Don't use your FTP port.*
 
 > 💭 **Failed to bind port, what now?**  
 >
