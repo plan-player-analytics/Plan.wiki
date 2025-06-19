@@ -133,10 +133,6 @@ Example of the error: `Failed to initialize pool: Public Key Retrieval is not al
 > Plan has a built in webserver.  
 > Extra web-hosting is not required if you have an open port.
 
-> 🚧 **Pterodactyl Panel Users**  
->
-> Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up#pterodactyl-panel) to do so. <ins>Server needs to be restarted for the port allocation to be applied!</ins>
-
 Default Webserver Port is **8804**.  
 If 8804 is not available or you want to use another port, change `Webserver.Port` to another value in the Plan config:
 
@@ -146,6 +142,14 @@ Webserver:
 ```
 
 Reload the plugin after changing the port with `/planproxy reload` to apply changes.  
+
+> 🚧 **Pterodactyl Panel Users**  
+>
+> Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up#pterodactyl-panel) to do so. <ins>Server needs to be restarted for the port allocation to be applied!</ins>
+
+> 🚧 **Cloudflare Users**  
+>
+> Cloudflare limits which ports can be used if used in Orange cloud -mode. See https://developers.cloudflare.com/fundamentals/reference/network-ports/
 
 > 💭 **Failed to bind port, what now?**  
 >
