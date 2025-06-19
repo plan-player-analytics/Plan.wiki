@@ -19,7 +19,7 @@ These icons are used to aid during installation
 
 - An unused open port for Plan webserver on your Minecraft server machine
 - MySQL Database
-- Java 11 (If one of the servers doesn't meet this requirement install older version [5.4 build 1722](https://github.com/plan-player-analytics/Plan/releases/tag/5.4.1722.1))
+- Java 11
 
 > 💭 **I'm using a host, how do I get an open port?**  
 >
