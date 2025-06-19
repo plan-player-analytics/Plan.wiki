@@ -62,10 +62,6 @@ After installing, it is also possible to
 
 Download `Plan.jar` (or `PlanFabric.jar` for fabric) - If you don't have one get one from [Releases](https://github.com/plan-player-analytics/Plan/releases/latest)
 
-> 🚧 **Pterodactyl Panel Users**  
->
-> Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#pterodactyl-panel) to do so.
-
 > 🚧 **Cauldron / Thermos Users**  
 >
 > ASM 5 is required, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#cauldron--thermos--kcauldron) on how to update the library before getting started.
@@ -86,6 +82,10 @@ Place Plan.jar to the plugin directory (`/plugins/` or `/mods/`) and restart the
 >
 > Plan has a built in webserver.  
 > Extra web-hosting is not required if you have an open port.
+
+> 🚧 **Pterodactyl Panel Users**  
+>
+> Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#pterodactyl-panel) to do so. <ins>Server needs to be restarted for the port allocation to be applied!</ins>
 
 Default Webserver Port is **8804**.  
 If 8804 is not available or you want to use another port, change `Webserver.Port` to another value in the Plan config:
@@ -291,4 +291,4 @@ Instructions for updating to ASM5:
 5. Rename the jar file you just copied to SpecialSource-1.7-SNAPSHOT.jar
 ```
 
-[Back to step 0](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#step-0-prepare)
+[Back to step 2](https://github.com/plan-player-analytics/Plan/wiki/Bukkit-Set-Up#step-2-change-webserver-port)
