@@ -18,7 +18,7 @@ There is also a [video tutorial for a simple installation](https://www.youtube.c
 ## ✔️ Requirements
 
 - An unused open port for Plan webserver on your Minecraft server machine
-- Java 11
+- Java 11 or higher
 
 ----
 
