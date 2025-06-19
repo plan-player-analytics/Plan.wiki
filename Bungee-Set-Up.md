@@ -60,10 +60,6 @@ After installing, it is also possible to
 
 Download `Plan.jar` - If you don't have one get one from [Releases](https://github.com/plan-player-analytics/Plan/releases/latest)
 
-> 🚧 **Pterodactyl Panel Users**  
->
-> Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up#pterodactyl-panel) to do so.
-
 ## Step 1: Install
 
 Place Plan.jar to the plugin directory (`/plugins/`) and restart the server.  
@@ -136,6 +132,10 @@ Example of the error: `Failed to initialize pool: Public Key Retrieval is not al
 >
 > Plan has a built in webserver.  
 > Extra web-hosting is not required if you have an open port.
+
+> 🚧 **Pterodactyl Panel Users**  
+>
+> Port needs to be allocated before it can be used, see [this section](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up#pterodactyl-panel) to do so. <ins>Server needs to be restarted for the port allocation to be applied!</ins>
 
 Default Webserver Port is **8804**.  
 If 8804 is not available or you want to use another port, change `Webserver.Port` to another value in the Plan config:
@@ -289,10 +289,10 @@ On Pterodactyl the port Plan runs on needs to be allocated.
 - On the right side in `Assign New Allocations`, put your IP Address (Alias is not necessary) & fill in the port(s) you wish to reserve.
 - Next, Choose a server from http(s)://panel.domain.fr/`admin/servers` & navigate to `Build Configuration` > `Allocation Management`
 - Click on `Assign Additional Ports` and choose what port(s) you wish to assign to this server. Click `Update Build Configuration` to save changes.
-- **Restart docker container to apply changes to the build config**
+- <ins>Restart server</ins> - If the server is not restarted the port allocations are not applied.
 
 After the steps change `Alternative_IP` settings in Plan config to point to the machine Pterodactyl is running on (in step 4).
 
 - (Optional) It is recommended to increase "tmpfs_size" pterodactyl setting. See https://pterodactyl.io/wings/1.0/configuration.html#other-values, this prevents any "Disk or temporary directory is full" errors when using SQLite.
 
-[Back to step 0](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up#step-0-prepare)
+[Back to step 3](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up#step-3-change-webserver-port)
