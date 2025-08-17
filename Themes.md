@@ -12,9 +12,13 @@ Themes can be swapped from the Theme Select marked by the Color Palette icon.
 
 Theme color options decide the theme color. Since theme editor can reference theme color, this increases customization possibilities, e.g. monochromatic theme uses theme color for every icon.
 
+## Default theme option
+
+You can change the default theme users see by setting Display_options.Theme value to name of a theme. If the theme is later deleted and this setting is not changed, it will default to 'default' theme on the browser.
+
 ## Theme storage
 
-Themes are stored in `/plugins/Plan/web_themes` folder and change colors of different elements on the website.
+Themes are stored in `/plugins/Plan/web_themes` folder and change colors of different elements on the website. Default themes are included in the Plan.jar.
 
 In HTTP mode or on an Exported site, themes can be edited and they will be stored in browser local storage. They can also be downloaded, so that you can place them to web_themes -folder manually.
 
@@ -37,6 +41,11 @@ If you wish to delete a theme, you can go to 'Delete themes' inside the Theme ed
 <img alt="image" src="https://github.com/user-attachments/assets/fe55ad23-8a3d-4e59-8947-a871a0f6e794" />
 
 If in HTTP mode or in HTTPS mode without `manage.themes` permission, the user can only delete themes that are stored in their local storage.
+
+Edge cases:
+
+- If you have `manage.themes` permission, and a locally stored copy of a theme, the locally stored copy can be deleted first without worry that the file on disk is deleted.
+- If you have made modifications to default themes, and such a file exists in web_files, deleting the theme will delete the file in web_files, but the default inside the jar will remain available.
 
 ## Editing themes
 
@@ -109,7 +118,7 @@ Any changes undone by the Undo button will disappear if you do another action
 
 #### Saving the theme
 
-Once satisified with the changes you can press Save
+Once satisfied with the changes you can press Save. **When you save, the Change history will be applied and you can no longer Undo.**
 
 <img width="396" height="70" alt="image" src="https://github.com/user-attachments/assets/511651b8-5ede-446a-aaef-0100fdb9ad56" />
 
