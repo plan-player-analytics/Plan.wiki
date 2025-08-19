@@ -2,7 +2,7 @@
 # Themes
 
 <details>
-<summary>Click to view documentation for 5.6 build 3116 onwards..</summary>
+<summary>Click to view documentation for 5.7 onwards..</summary>
 
 Page version: **5.6 build 3116**
 
@@ -123,6 +123,14 @@ Once satisfied with the changes you can press Save. **When you save, the Change 
 <img width="396" height="70" alt="image" src="https://github.com/user-attachments/assets/511651b8-5ede-446a-aaef-0100fdb9ad56" />
 
 You will not be redirected, but the theme can then be taken into use.
+
+## Technical details
+
+This section covers how it all works under the hood, if the words Cascading Style Sheets doesn't say anything to you, you can safely ignore this section.
+
+Everything on the theme page produces a CSS variable based on the name. As an example, adding a color called 'red' adds a css-variable `--color-red` with the value in the color form. The use cases then produce further css variables that reference the css variables, e.g. `--color-forms-input-background: var(--color-white);`. Everything also produces a contrast color `--contrast-color-{name}` variable that is either `#000` or `#fff`. The use-case variables are then used in the actual code, since they can not be deleted or renamed like the other variables.
+
+The night mode colors and use cases override any values in the colors and use case section if they're defined. All colors in colors section are unsaturated by 30% and added as `--color-{name}` variables in a `.night-mode-colors`-block. This allows switching any and all colors with a single class change.
 
 </details>
 
