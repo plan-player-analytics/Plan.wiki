@@ -1,7 +1,7 @@
 ![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Project Set-Up
 
-Page version: **5.6**
+Page version: **5.7**
 
 0. Install JDK for Java 21 so that you can compile the project. If you want to develop the React part of the project install newest node.js. (node.js is not required for building the project)
 
@@ -23,7 +23,7 @@ The artifact will be placed in `/repo_root/Plan/builds/`
 
 To skip tests and only build new jar, use
 ```
-./gradlew shadowJar
+./gradlew -x test build
 ```
 
 To run CheckStyle checks run
@@ -48,7 +48,7 @@ To run tests, use
 
 ## Modules
 
-The project is split into 8 modules.
+The project is split into multiple modules. Shadowjar is utilized to keep Java 11 runtime compatibility even though higher Java versions are packaged in.
 
 Module | Description | Java Version
 -- | -- | --
@@ -56,11 +56,12 @@ Module | Description | Java Version
 `extension` | Module for registering built in extensions that use DataExtension API | Java 11
 `common` | System related abstractions and main logic is in this package. Most work is done here. | Java 11
 `bukkit` | Bukkit/Spigot/Paper related classes | Java 11
+`folia` | Folia related classes | Java 17
 `bungee` | BungeeCord related classes | Java 11
-`sponge` | Sponge related classes | Java 11
+`sponge` | Sponge related classes | Java 21
 `velocity` | Velocity related classes | Java 11
 `plugin` | Module for shading all other modules into a single jar | Java 11
-`fabric` | Fabric related classes, independent jar from other platforms | Java 17
+`fabric` | Fabric related classes, independent jar from other platforms | Java 21
 
 Plan uses [Dagger](https://google.github.io/dagger/) for dependency injection.  
 
