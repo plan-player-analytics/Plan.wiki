@@ -14,7 +14,7 @@ You can configure Plan using environment variables. This can be useful for those
 
 Examples:
 
-* Plugin.ServerName -> PLAN_PLUGIN_SERVERNAME
+* Server.ServerName -> PLAN_SERVER_SERVERNAME
 * Database.MySQL.Password -> PLAN_DATABASE_MYSQL_PASSWORD
 * ServerInfoFile.yml is also supported, eg. PLAN_SERVER_ID, PLAN_SERVER_UUID to have specific servers keep their identity if your server destroys all files on shutdown.
 * With string lists variable needs to be format "- One\n- Two" where \n is newline
