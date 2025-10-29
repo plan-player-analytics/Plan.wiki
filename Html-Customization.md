@@ -160,6 +160,8 @@ git status
 
 ## Changing color scheme
 
+Version 5.7 onwards, the theme system can be used to change colors and this is no longer required: https://github.com/plan-player-analytics/Plan/wiki/Themes
+
 - Most colors are stored in style.css  
 ![image](https://user-images.githubusercontent.com/24460436/216810335-91947e83-73f5-4912-996c-9c230228ec90.png)
 
