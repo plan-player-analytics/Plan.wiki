@@ -73,11 +73,13 @@ certbot --help
 
 I'm this option you will install on your own PC and transfer cert to your server later. 
 
+**If you're using Windows**, certbot needs to be installed on WSL (Windows subsystem for linux). [How to install WSL](https://learn.microsoft.com/en-us/windows/wsl/install). Install Ubuntu/Debian/Distro of your choice on WSL and use that to run the certbot specific commands.
+
 1. Open [Certbot tutorial](https://certbot.eff.org/)
 2. Select 'Other' and Operating System of **your computer**.
 3. Scroll down to 'default' / 'wildcard *' and select 'wildcard *'.
 4. Follow installation instructions for Certbot.
-5. **Continue to step 2 after you have a command prompt / terminal open with working certbot command**: (Running the command needs sudo on Linux or CMD/Powershell open as Adminstrator)
+5. **Continue to step 2 after you have a command prompt / terminal open with working certbot command**: (Running the command needs sudo on Linux)
 ```
 certbot --help
 ```
