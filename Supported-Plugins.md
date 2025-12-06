@@ -49,6 +49,12 @@ Page version: **5.6 build 2574**
 > - [Plugin page (BungeeCord)](https://www.spigotmc.org/resources/anti-vpn-bungee.58716/)
 > - [Plugin page (Velocity)](https://forums.velocitypowered.com/t/anti-vpn-get-the-best-save-money-on-overpriced-plugins-and-block-vpn-users/207)
 
+> **AuraSkills** (with addon)
+> 
+> Spigot
+> - [AuraSkills](https://github.com/Archy-X/AuraSkills)
+> - [Addon](https://gitlab.com/Grandpie/AuraSkillPlan)
+
 > **ASkyBlock**
 >
 > Spigot
