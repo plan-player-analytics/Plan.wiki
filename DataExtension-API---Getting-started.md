@@ -165,7 +165,7 @@ public class PlanHook {
                 // Register DataExtension again
                 if (isPlanEnabled) registerDataExtension();
             }
-        )
+        );
     }
 }
 ```
