@@ -1,7 +1,7 @@
 ![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Themes
 
-Page version: **5.6 build 3116**
+Page version: **5.7 build 3247**
 
 Themes can be swapped from the Theme Select marked by the Color Palette icon.
 
