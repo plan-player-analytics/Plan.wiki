@@ -1,9 +1,6 @@
 ![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
 # Themes
 
-<details>
-<summary>Click to view documentation for 5.7 onwards..</summary>
-
 Page version: **5.6 build 3116**
 
 Themes can be swapped from the Theme Select marked by the Color Palette icon.
@@ -132,7 +129,8 @@ Everything on the theme page produces a CSS variable based on the name. As an ex
 
 The night mode colors and use cases override any values in the colors and use case section if they're defined. All colors in colors section are unsaturated by 30% and added as `--color-{name}` variables in a `.night-mode-colors`-block. This allows switching any and all colors with a single class change.
 
-</details>
+<details>
+<summary>Click to view documentation for 5.6 or older</summary>
 
 # Older versions
 
@@ -208,3 +206,5 @@ Piecharts require multiple colors so they're all defined in a single row.
 The colors are placed on worlds in alphabetical order.
 
 Format: `'"#0099C6", "#66AA00", "#316395", "#994499", "#22AA99", "#AAAA11", "#6633CC", "#E67300", "#329262", "#5574A6"'`
+
+</details>
