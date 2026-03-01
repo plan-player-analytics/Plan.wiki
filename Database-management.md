@@ -17,12 +17,13 @@ This article covers how to modify data in the database.
 
 ## Moving data from SQLite to MySQL
 
-Perhaps you want to migrate the database to MySQL. Note: Moving data REMOVES ALL DATA FROM THE RECEIVING DATABASE.
+Perhaps you want to migrate the database to MySQL.
 
 1. [Set up your MySQL](https://github.com/plan-player-analytics/Plan/wiki/Bungee-Set-Up#step-2-create-a-mysql-database-for-plan)
 2. Set `Database.Type` back as SQLite until the move has completed, make sure your MySQL works before this.
-3. Run `/plan db move SQLite MySQL`
-4. `/plan reload`
+3. Decide if you want to MOVE or MERGE the data Note: Moving data REMOVES ALL DATA FROM THE RECEIVING DATABASE.
+4. Run `/plan db move SQLite MySQL` or `/plan db merge SQLite MySQL`. Follow instructions if prompted.
+5. `/plan reload`
 
 Same works in reverse for MySQL to SQLite!
 
