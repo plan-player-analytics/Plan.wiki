@@ -5,7 +5,7 @@
 - [Permissions Enum](https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/settings/Permissions.java)
 
 This page is an in depth documentation of all permissions & commands.  
-Page version: **5.6 build 2959**
+Page version: **5.7 build 3247**
 
 ### Contents
 
@@ -39,6 +39,7 @@ Permission | Default (on spigot) | Description
 `plan.data.backup`|op|Access `/plan db backup` command
 `plan.data.restore`|op|Access `/plan db restore` command
 `plan.data.move`|op|Access `/plan db move` command
+`plan.data.merge`|op|Access `/plan db merge` command
 `plan.data.hotswap`|op|Access `/plan db hotswap` command
 `plan.data.clear`|op|Access `/plan db clear` command
 `plan.data.remove.player`|op|Access `/plan db remove` command
@@ -80,6 +81,7 @@ Permission | Default (on spigot) | Description
 - plan.data.backup
 - plan.data.restore
 - plan.data.move
+- plan.data.merge
 - plan.data.hotswap
 - plan.data.clear
 - plan.data.remove.player
@@ -219,6 +221,10 @@ The permissions are the same and all subcommands are available on all platforms.
 ### `/plan db move`
 > **Permission**: `plan.data.move`  
 > Move data from one Plan database to another, overwriting old data in the process
+
+### `/plan db merge`
+> **Permission**: `plan.data.merge`  
+> Merge data from one Plan database to another, combining data in the process if possible.
 
 ### `/plan db hotswap`
 > **Permission**: `plan.data.hotswap`  
