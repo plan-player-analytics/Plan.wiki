@@ -121,9 +121,10 @@ public CallEvents[] callExtensionMethodsOn() {
 - Explanations
   - Empty array: Plan will not call the methods automatically, see below for manual calls.
   - `PLAYER_JOIN`: Plan calls player methods after a Join event (Bukkit/Bungee: MONITOR, Sponge: POST)
+  - `PLAYER_PERIODICAL`: Plan calls player methods periodically via an async task
   - `PLAYER_LEAVE`: Plan calls player methods after a Quit event (Bukkit/Bungee: NORMAL, Sponge: DEFAULT)
   - `SERVER_EXTENSION_REGISTER` Plan calls server methods after registering the `DataExtension`
-  - `SERVER_PERIODICAL` Plan calls server methods periodically via a task
+  - `SERVER_PERIODICAL` Plan calls server methods periodically via an async task
 
 </details>
 <details>
