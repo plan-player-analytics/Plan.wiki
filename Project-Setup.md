@@ -59,7 +59,7 @@ Module | Description | Java Version
 `folia` | Folia related classes | Java 17
 `bungee` | BungeeCord related classes | Java 11
 `sponge` | Sponge related classes | Java 21
-`velocity` | Velocity related classes | Java 11
+`velocity` | Velocity related classes | Java 21
 `plugin` | Module for shading all other modules into a single jar | Java 11
 `fabric` | Fabric related classes, independent jar from other platforms | Java 21
 
