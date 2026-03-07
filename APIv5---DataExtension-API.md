@@ -109,6 +109,7 @@ T method(Group group);       // The value is about a Group a player is in
 public CallEvents[] callExtensionMethodsOn() {
     return new CallEvents[]{
            CallEvents.PLAYER_JOIN, 
+           CallEvents.PLAYER_PERIODICAL,
            CallEvents.PLAYER_LEAVE,
            CallEvents.SERVER_EXTENSION_REGISTER,
            CallEvents.SERVER_PERIODICAL
