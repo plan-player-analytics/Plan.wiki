@@ -3,7 +3,7 @@
 
 Page version: **5.7**
 
-0. Install JDK for Java 21 so that you can compile the project. If you want to develop the React part of the project install newest node.js. (node.js is not required for building the project)
+0. Install JDK for Java 25 (https://jdk.java.net/) so that you can compile the project. If you want to develop the React part of the project install newest node.js. (node.js is not required for building the project)
 
 1. Fork the Plan repository & Clone that repository to your workstation with `git clone`.  
 Here is a [Tutorial](https://help.github.com/articles/fork-a-repo/).
