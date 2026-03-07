@@ -149,7 +149,8 @@ Remove_disabled_extension_data_after | `2` (`DAYS`) | How many days data of disa
 Setting | Default (Unit) | Description
 -- | -- | --
 Check_DB_for_server_config_files_every | `1` (`MINUTES`) | How often database is checked for updated config file
-Extension_data_refresh_every | `1` (`HOURS`) | How often server data for DataExtensions is updated
+Extension_server_data_refresh_every | `1` (`HOURS`) | How often server data for DataExtensions is updated
+Extension_player_data_refresh_every | `15` (`MINUTES`) | How often player data for DataExtensions is updated
 Clean_Database_every | `1` (`HOURS`) | How often database is cleaned of old data.
 
 </details>
