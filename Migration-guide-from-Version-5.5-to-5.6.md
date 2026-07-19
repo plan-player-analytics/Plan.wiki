@@ -44,3 +44,7 @@ Old frontend files are removed in 5.6 so old html customization no longer works.
 ## Fabric
 
 5.6 only supports Fabric 1.20.2 so you may need to update Fabric before updating.
+
+# Older versions
+
+- [Migration guide from Version 5.1 build 657 to 5.1 build 768](https://github.com/plan-player-analytics/Plan/wiki/Migration-guide-to-Version-5.1-build-768)
