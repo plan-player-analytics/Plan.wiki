@@ -33,6 +33,16 @@ Following endpoints are deprecated in favor of the new /v1/datapoint endpoint:
 
 Accessing the deprecated endpoints will print a warning on the console (Due to performance impact).
 
+If you are using data from these, any data in them is available through /v1/datapoint in more efficient manner.
+
+#### How to use /v1/datapoint
+
+This endpoint takes in after/afterMillisAgo, before/beforeMillisAgo and server or player parameters. server parameter can take in multiple server uuids comma separated. The endpoint returns 200, 302 (cached by browser) or 400 (invalid type). Please use ETag for caching if calling this endpoint from program code.
+
+Example /v1/datapoint?type=PLAYTIME&afterMillisAgo=86400000&server=uuid will get you playtime for last 24h on a server.
+
+All the supported datapoint types can be found from https://github.com/plan-player-analytics/Plan/blob/master/Plan/common/src/main/java/com/djrapitops/plan/delivery/rendering/json/datapoint/DatapointType.java
+
 # Older versions
 
 [[Migration guide from Version 5.6 to 5.7]]
