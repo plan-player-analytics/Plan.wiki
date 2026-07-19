@@ -11,3 +11,7 @@
 ## If you use night mode by default
 
 - Default behavior for night mode is now set in the config under `Display_options.Night_mode` rather than having `night` as default color. With this setting as `true`, any new users will see the website in night mode when they first open it. Set `Display_options.Theme` to `default` if you have it set as `night`
+
+# Older versions
+
+- [[Migration guide from Version 5.5 to 5.6]]
