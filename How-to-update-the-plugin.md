@@ -4,6 +4,7 @@
 
 Sometimes manual steps are required when updating - these guides are linked in the change log of specific version's change log if they are required.
 
+- [[Migration guide from Version 5.7 to 5.8]]
 - [[Migration guide from Version 5.6 to 5.7]]
 - [[Migration guide from Version 5.5 to 5.6]]
 - [[Html Customization -migration guide to React]]
