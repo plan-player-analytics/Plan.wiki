@@ -1,0 +1,23 @@
+![Plan Header](https://raw.githubusercontent.com/plan-player-analytics/drawio-diagrams-storage/master/image/header/main-header-Plan.jpg)
+
+# Migration guide from Version 5.7 to 5.8
+
+5.8 does not necessarily need manual steps for update.
+
+5.8 removes `plan_settings` table from the database, which may cause older versions to fail config database storage task. This will cause an error, but the error can be ignored.
+
+### New web permissions
+
+5.8 introduces data.player, data.server and data.network web permissions. They impact individual datapoints that can be viewed on the website.
+
+These web permissions are automatically granted based on existing web permissions to retain previous functionality in 5.7:
+
+- access.network -> group is given data.network
+- access.server -> group is given data.server
+- access.player -> group is given data.player
+
+When something checks for data.player, it also checks access.player and access.player.self permissions.
+
+# Older versions
+
+[[Migration guide from Version 5.6 to 5.7]]
