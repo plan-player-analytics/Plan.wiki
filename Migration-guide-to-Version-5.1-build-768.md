@@ -49,3 +49,7 @@ plan.manage|plan.json.self|true|Access /plan json command, download own Plan dat
 plan.manage|plan.json.other|op|download anyone's Plan data as .json
 plan.ignore.commanduse|plan.ignore.commanduse|false|Commands used by this player are ignored
 plan.ignore.commanduse|plan.ignore.afk|false|AFK Time not calculated for this player
+
+# Older versions
+
+- [[Migration guide from Version 4.x.x to Version 5.0]]
