@@ -4,6 +4,8 @@
 
 5.8 does not necessarily need manual steps for update.
 
+Standard update procedure can be used https://github.com/plan-player-analytics/Plan/wiki/How-to-update-the-plugin#how-to-update-the-plugin
+
 5.8 removes `plan_settings` table from the database, which may cause older versions to fail config database storage task. This will cause an error, but the error can be ignored.
 
 ### New web permissions
