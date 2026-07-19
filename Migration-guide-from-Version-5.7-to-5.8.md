@@ -18,6 +18,21 @@ These web permissions are automatically granted based on existing web permission
 
 When something checks for data.player, it also checks access.player and access.player.self permissions.
 
+### Deprecated endpoints
+
+This section is only relevant if you have custom software calling Plan webserver endpoints.
+
+Following endpoints are deprecated in favor of the new /v1/datapoint endpoint:
+- /v1/serverOverview
+- /v1/network/overview
+- /v1/network/servers
+- /v1/onlineOverview
+- /v1/sessionOverview
+- /v1/performanceOverview
+- /v1/network/performanceOverview
+
+Accessing the deprecated endpoints will print a warning on the console (Due to performance impact).
+
 # Older versions
 
 [[Migration guide from Version 5.6 to 5.7]]
