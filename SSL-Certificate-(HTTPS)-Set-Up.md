@@ -284,6 +284,7 @@ Webserver:
     Security:
         SSL_certificate:
             KeyStore_path: proxy
+        Use_X-Forwarded-For_Header: true
 ```
 
 ## Using a self-signed certificate
