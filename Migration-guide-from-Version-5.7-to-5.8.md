@@ -8,6 +8,10 @@ Standard update procedure can be used https://github.com/plan-player-analytics/P
 
 5.8 removes `plan_settings` table from the database, which may cause older versions to fail config database storage task. This will cause an error, but the error can be ignored.
 
+### Some reverse-proxy setups
+
+`Webserver.Security.Use_X-Forwarded-For_Header: false` needs to be set to `true` if Plan is being proxied through multiple IPs (Like Cloudflare)
+
 ### New web permissions
 
 5.8 introduces data.player, data.server and data.network web permissions. They impact individual datapoints that can be viewed on the website.
