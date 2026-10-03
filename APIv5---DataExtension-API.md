@@ -510,7 +510,67 @@ public ExtensionDataBuilder lotsOfData(UUID playerUUID) {
 
 **Speciality:** Graphs.
 
-This will be implemented later.
+- Requires `DATA_EXTENSION_GRAPH_API` capability
+
+<details>
+<summary>Limitations</summary>
+
+- All graphs are append only.
+- All values and metadata should be *order consistent* - If you add a series to index 0, values and metadata for it will need to remain in index 0.
+- Graph method names are case-insensitive and two method names should not be the same when lowercased, or they'll be the same graph.
+- Sample rates have minimum values that can't be reduced because of the amount of data it would produce: server - 5 seconds, player - 30 seconds. It's recommended to calculate good sample rate based on data you're storing (Formula in javadocs)
+- Throwing an error from getSeriesMetadata will fail registration of the graph.
+
+</details>
+<details>
+<summary>Usage & Parameters</summary>
+
+```java
+@GraphProvider(
+        displayName = "Balance over time", // Always required
+        sampleInterval = 1, sampleIntervalUnit = TimeUnit.MINUTES,
+        priority = 0,
+        iconName = "chart-line",
+        iconFamily = Family.SOLID,
+        iconColor = Color.GREEN,
+        xAxisType = XAxisType.DATE_MILLIS,
+        xAxisSoftMin = 0, // Disabled if not given
+        xAxisSoftMax = 2, // Disabled if not given
+        yAxisSoftMin = 0,
+        yAxisSoftMax = 2,
+        supportsStacking = false,
+        strategy = HistoryStrategy.NO_HISTORY,
+        supportedAggregateFunctions = {MAX_PEAK, MAX_PEAK_OVER_TIME}
+)
+public PlayerGraphDataSource playerBalanceOverTime() {
+    return new PlayerGraphDataSource() {
+        @Override
+        public Optional<DataPoint> getPoint(long currentTimestamp, UUID playerUUID, String playerName) {
+            return Optional.of(new DataPoint(currentTimestamp, List.of(1.0)));
+        }
+
+        @Override // This method is called during registration and if DataPoint list increases length
+        public List<SeriesMetadata> getSeriesMetadata() {
+            return List.of(new SeriesMetadata(eco.currencyNamePlural(), null, GraphFormatType.NONE, GraphColors.GREEN));
+        }
+
+        @Override // This method is not called (or required) with HistoryStrategy.NO_HISTORY
+        public List<DataPoint> getPointHistory(long currentTimestamp) {
+            return List.of();
+        }
+    };
+}
+```
+
+- `displayName` - Text that appears above the graph
+- `iconName` - Icon names can be found from https://fontawesome.com/icons?d=gallery&m=free
+- `iconFamily` - Icon family should match details on the site above
+- `iconColor` - Color of the icon that appears near the graph
+- For other parameters see the documentation linked below
+
+</details>
+
+- [More about graph API here](https://github.com/plan-player-analytics/Plan/wiki/DataExtension-API-Graphs)
 
 ## 📐 Extra annotations
 
