@@ -11,7 +11,7 @@ DataExtension Graph APIs require `DATA_EXTENSION_GRAPH_API` capability.
 
 Example use cases: 
 - [Cumulative Payment history](https://github.com/plan-player-analytics/Extension-Tebex/blob/master/src/main/java/net/playeranalytics/extension/tebex/BuycraftExtension.java#L129-L152)
-- [Player economy balance over time](https://github.com/plan-player-analytics/Extension-Vault/blob/master/src/main/java/net/playeranalytics/extension/vault/EconomyExtension.java#L77-L90)
+- [Player economy balance over time](https://github.com/plan-player-analytics/Extension-Vault/blob/master/src/main/java/net/playeranalytics/extension/vault/EconomyExtension.java#L72-L91)
 
 Usage:
 
