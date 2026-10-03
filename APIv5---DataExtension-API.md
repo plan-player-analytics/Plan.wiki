@@ -551,10 +551,31 @@ public PlayerGraphDataSource playerBalanceOverTime() {
 
         @Override // This method is called during registration and if DataPoint list increases length
         public List<SeriesMetadata> getSeriesMetadata() {
-            return List.of(new SeriesMetadata(eco.currencyNamePlural(), null, GraphFormatType.NONE, GraphColors.GREEN));
+            return List.of(new SeriesMetadata(eco.currencyNamePlural(), "$", GraphFormatType.NONE, GraphColors.GREEN));
         }
 
         @Override // This method is not called (or required) with HistoryStrategy.NO_HISTORY
+        public List<DataPoint> getPointHistory(long currentTimestamp, UUID playerUUID, String playerName) {
+            return List.of();
+        }
+    };
+}
+```
+```java
+@GraphProvider(...)
+public ServerGraphDataSource serverGraph() {
+    return new ServerGraphDataSource() {
+        @Override
+        public Optional<DataPoint> getPoint(long currentTimestamp) {
+            return Optional.of(new DataPoint(currentTimestamp, List.of(1.0)));
+        }
+
+        @Override
+        public List<SeriesMetadata> getSeriesMetadata() {
+            return List.of(new SeriesMetadata("Example", "cm", GraphFormatType.NONE, GraphColors.GREEN));
+        }
+
+        @Override
         public List<DataPoint> getPointHistory(long currentTimestamp) {
             return List.of();
         }
