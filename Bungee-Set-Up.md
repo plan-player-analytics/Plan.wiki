@@ -187,7 +187,8 @@ You can change the address with `Webserver.Alternative_IP` settings.
 Point the address to your server:
 ```yml
 Webserver:
-    Alternative_IP: true
+    Alternative_IP:
+        Enabled: true
         Address: "play.address.net:%port%"
 ```
 
