@@ -504,6 +504,8 @@ public String[] playerJobs(UUID playerUUID) {
 
 > If you want to display a table that lists how many players are using something (or data about groups), eg. Players on each version, use `@GroupProvider` (and `Group` parameter methods) instead.
 
+> If you want to display numeric statistical data such as numbers of specific actions, use `@StatisticsProvider` instead.
+
 </details>
 
 <details>
