@@ -23,7 +23,9 @@ See [APIv5](https://github.com/plan-player-analytics/Plan/wiki/APIv5#plan-api-ve
   - 📏 [Provider Annotations](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#-provider-annotations)
   - 🔨 [Special Provider Annotations](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#-special-provider-annotations)
     - 👥 [`@GroupProvider`](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#groupprovider)
+    - 🔠 [`@TableProvider`](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#tableprovider)
     - 🧰 [`@DataBuilderProvider`](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#databuilderprovider-annotation), dynamic definition of data at runtime instead of provider annotations
+    - 📈 [`@GraphProvider`](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#graphprovider)
   - 📐 [Extra annotations](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#-extra-annotations)
   - ❕ [Preventing runtime errors](https://github.com/plan-player-analytics/Plan/wiki/APIv5---DataExtension-API#-preventing-runtime-errors)
     - Implementation violations
