@@ -266,6 +266,51 @@ public long banDate(UUID playerUUID) {...}
 
 </details>
 
+### `@StatisticsProvider`
+
+**Speciality:** Numeric statistics, many key-number pairs, grouping values together
+
+<details>
+<summary>Usage & Parameters</summary>
+
+```java
+@StatisticsProvider(
+    iconName = "square-poll-horizontal",
+    iconFamily = Family.SOLID,
+    tableColor = Color.NONE
+)
+public Statistics jobLevels(UUID playerUUID) {
+    return Statistics.create()
+               .put("job_levels:Woodcutter", 5)
+               .put("job_levels:Miner", 10);
+}
+```
+
+- `iconName` - Icon names can be found from https://fontawesome.com/icons?d=gallery&m=free
+- `iconFamily` - Icon family should match details on the site above
+- `tableColor` - Color of the table header for these statistics
+
+Statistics can be grouped by 1 level with a group:statistic. Example data will appear as a table like this (ignore the _ they represent whitespace):
+
+{icon} Statistic|_
+--|--
+Job levels|_
+__Woodcutter|5
+__Miner|10
+
+</details>
+
+<details>
+<summary>Formatting by statistic name</summary>
+
+Keyword|applied formatting|applied math
+--|--|--
+`damage_`|Hearts|value/2 (1 represents half a heart
+`_cm`|Blocks|value/10
+`time`|Same as playtime|value * 1000 / 20 (=Ticks to milliseconds conversion)
+
+</details>
+
 ### `@DoubleProvider`
 
 **Speciality:** Floating point numbers
