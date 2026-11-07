@@ -17,3 +17,6 @@ All /v1/ endpoints that included snake_case variables have been renamed to use c
 
 If you're using Plan data and addressing some variable with a `_` in it, change it to camelCase. Commit with the changed variable names can be found from https://github.com/plan-player-analytics/Plan/commit/0b2f43eba5186add46c81872206967611af9283d
 
+# Older versions
+
+[[Migration guide from Version 5.7 to 5.8]]
