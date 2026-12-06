@@ -100,7 +100,7 @@ Methods can have 4 different parameters (**But only one**):
 T method();                  // The value is about the server as a whole
 T method(UUID playerUUID);   // The value is about a player
 T method(String playerName); // The value is about a player
-T method(Group group);       // The value is about a Group a player is in
+T method(Group group);       // The value is about a Group a player is in (See @GroupProvider)
 ```
 
 <details>
@@ -114,7 +114,9 @@ public CallEvents[] callExtensionMethodsOn() {
            CallEvents.PLAYER_PERIODICAL,
            CallEvents.PLAYER_LEAVE,
            CallEvents.SERVER_EXTENSION_REGISTER,
-           CallEvents.SERVER_PERIODICAL
+           CallEvents.SERVER_PERIODICAL,
+           CallEvents.GROUP_EXTENSION_REGISTER,
+           CallEvents.GROUP_PERIODICAL
     };
 }
 ```
@@ -218,6 +220,33 @@ public boolean hasLinkedAccount(UUID playerUUID) {...}
 
 - If `hidden` is `true`, the `conditionName` parameter is required.  
 - "Yes" / "No" for this method will not appear on the web panel.
+
+</details>
+
+### `@FlagsProvider`
+
+Specialty: Boolean statuses (Yes / No / Unknown) for dynamic set (think: Achievements completed)
+
+<details>
+<summary>Usage & Parameters</summary>
+
+```java
+@FlagsProvider(text = "Account status", tableColor = Color.AMBER)
+public Flags getAccountFlags(UUID playerUUID) {
+    return Flags.create()
+            .put("Verified", true)
+            .put("Banned", false)
+            .put("Review pending", null);
+}
+```
+
+Each key in `Flags` is a flag name. A value of `true` or `false` represents that flag's state; `null` represents a
+missing/unknown value, not `false`.
+
+- `text` (required) - Text that appears next to the value, for example "Has Island: No"
+- `iconName` - Icon names can be found from https://fontawesome.com/icons?d=gallery&m=free
+- `iconFamily` - Icon family should match details on the site above
+- `tableColor` - Preferred color for the table header.
 
 </details>
 
@@ -486,6 +515,39 @@ public String[] playerJobs(UUID playerUUID) {
 - `iconName` - Icon names can be found from https://fontawesome.com/icons?d=gallery&m=free
 - `iconFamily` - Icon family should match details on the site above
 
+
+</details>
+<details>
+<summary>Group as method parameter</summary>
+
+`Group` is a provider-method parameter for supplying values about a group name.
+
+First a player gets assigned groups via GroupProvider:
+
+```java
+@GroupProvider(text = "Jobs")
+public String[] getJobs(UUID playerUUID) {
+    return new String[]{"Miner", "Woodcutter"};
+}
+```
+
+Provider methods can then accept a `Group` parameter. Plan calls these methods for group names already known
+from `@GroupProvider`. For example:
+
+```java
+@StringProvider(text = "Job")
+public String getJobName(Group group) {
+    return group.getGroupName();
+}
+
+@FlagsProvider(text = "Job flags")
+public Flags getJobFlags(Group group) {
+    return Flags.create()
+            .put("is_miner", "Miner".equals(group.getGroupName()));
+}
+```
+
+Group parametered methods don't support Conditional-annotaition
 
 </details>
 
