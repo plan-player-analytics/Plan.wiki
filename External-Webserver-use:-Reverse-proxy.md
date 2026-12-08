@@ -168,7 +168,7 @@ Credit to [**Person0z**](https://github.com/plan-player-analytics/Plan/issues/33
 To keep stuff that relies on IP of the requester functional behind reverse-proxy. This may not be supported by Cloudflare.
 
 - Make sure reverse-proxy is passing request IP in `X-Forwarded-For` header
-- Make sure Plan can't be accessed without connecting through reverse proxy
+- ⚠️ **Make sure Plan can't be accessed without connecting through reverse proxy**
 - Enable X-Forwarded-For support under Webserver settings in Plan config
 
 # Debugging step-list for determening connection issue source
